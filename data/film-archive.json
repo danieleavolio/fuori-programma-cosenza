@@ -100,7 +100,7 @@
     "hash": "8ebabe4539d09911"
   },
   "balcanica-2026": {
-    "id": "13",
+    "id": "12",
     "title": "Balcanica",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114581/standard_b81c51cc-96d4-4af0-8c9a-1173af4a3207.jpg",
@@ -116,8 +116,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-25T23:58:09.226Z",
-    "changedAt": "2026-11-27T02:37:12.112Z",
-    "hash": "39472eb188ca672e"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "f8d286690eeeb514"
   },
   "clayface-3": {
     "id": "3",
@@ -277,7 +277,7 @@
     "hash": "5a70974701b34f2b"
   },
   "dune-parte-tre-2026": {
-    "id": "11",
+    "id": "10",
     "title": "Dune - Parte Tre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
@@ -292,8 +292,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-25T23:58:09.226Z",
-    "hash": "e4f0029bc1e8d205",
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "9a642e1f9c7ac32c",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -315,13 +315,13 @@
     "title": "E' Andata Cosi'",
     "poster": "https://cdn.cinemagarden.net/E",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-11-25T23:58:09.226Z",
-    "changedAt": "2026-11-25T23:58:09.226Z",
-    "hash": "d99fff6ec317af26"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "57d4fc21455c828f"
   },
   "e-andata-cosi-16": {
     "id": "16",
@@ -575,8 +575,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "183063c2cfa77f5e"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "18fb3e217c21c66d"
   },
   "hope-13": {
     "id": "13",
@@ -665,8 +665,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "5ca7cce8f1773f6a"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "745e72908d6b1074"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -700,7 +700,7 @@
     "hash": "a552915aaebb6c86"
   },
   "il-fuoco-che-ti-porti-dentro-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Il Fuoco Che Ti Porti Dentro",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93974/standard_9d9069ee-c953-4a92-b635-67b60ac8c313.jpg",
@@ -717,8 +717,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "80cbc845e0a2d821"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "0b0fafeb7eb57975"
   },
   "il-gatto-col-cappello-11": {
     "id": "11",
@@ -920,7 +920,7 @@
     "hash": "2bcd30e3304c536b"
   },
   "ken-il-guerriero-il-film-40-anniversario-v-o-1986": {
-    "id": "10",
+    "id": "8",
     "title": "Ken il Guerriero - Il Film (40° Anniversario) V.O.",
     "year": "1986",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96449/standard_f8fa009e-558d-4f08-8861-e3b17423de6b.jpg",
@@ -938,8 +938,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-24T19:18:21.672Z",
-    "changedAt": "2026-11-25T23:58:09.226Z",
-    "hash": "daf1beb0b59cd7ab"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "aed95b2803936581"
   },
   "kontinental-25-13": {
     "id": "13",
@@ -1035,7 +1035,7 @@
     "hash": "19a887937a846cab"
   },
   "la-notte-delle-fragole-2026": {
-    "id": "4",
+    "id": "5",
     "title": "La Notte delle Fragole",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
@@ -1053,8 +1053,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "107496f6205aa3b1"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "4a0e576c8149f587"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1109,7 +1109,7 @@
     "hash": "0ad5605aa69c699c"
   },
   "look-back-2026": {
-    "id": "14",
+    "id": "13",
     "title": "Look Back",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/111644/standard_ea3bb910-ddff-40d0-ba0a-d2a7f547d08f.jpg",
@@ -1125,8 +1125,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "66bf5b10d3ec3a38"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "46f911764a260613"
   },
   "lorenzo-l-incredibile-avventura-di-jovanotti-2026": {
     "id": "6",
@@ -1146,8 +1146,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-29T12:53:28.726Z",
-    "hash": "926193beac696f21"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "6032f622d037b113"
   },
   "ragione-e-sentimento-18": {
     "id": "18",
@@ -1226,8 +1226,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "4d26acdbc022f628"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "947df1e89e376ab4"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1261,7 +1261,7 @@
     "hash": "c1a2ac5608ed21dd"
   },
   "se-domani-non-torno-2026": {
-    "id": "12",
+    "id": "11",
     "title": "Se Domani Non Torno",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/107122/standard_15589e01-6711-4cea-9183-f250f1d72e5d.jpg",
@@ -1280,8 +1280,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-29T01:00:19.246Z",
-    "hash": "0bdee357971c0b5d"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "d4ca36645b6eb367"
   },
   "se-domani-non-torno-4": {
     "id": "4",
@@ -1386,7 +1386,7 @@
     "hash": "3bdae79a11b59a04"
   },
   "spider-man-brand-new-day-v-o-2026": {
-    "id": "15",
+    "id": "14",
     "title": "Spider-Man: Brand New Day - V. O.",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
@@ -1402,8 +1402,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-24T04:35:28.000Z",
-    "changedAt": "2026-11-27T02:37:12.112Z",
-    "hash": "dd9dc74912e7f05a"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "c8864f77b5561fc7"
   },
   "ti-presento-i-fotter-2026": {
     "id": "2",
@@ -1424,8 +1424,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-29T12:53:28.726Z",
-    "hash": "437cb7a57704c9a6"
+    "changedAt": "2026-11-29T22:27:36.398Z",
+    "hash": "3cfc83e40c86020a"
   },
   "un-tranquillo-funerale-di-famiglia-2026": {
     "id": "9",
