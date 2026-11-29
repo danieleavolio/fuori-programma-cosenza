@@ -333,8 +333,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-26T18:04:08.689Z",
-    "changedAt": "2026-11-27T23:53:58.746Z",
-    "hash": "7723ce2b91097b17"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "cc7257b9b75421b1"
   },
   "e-andata-cosi-19": {
     "id": "19",
@@ -575,8 +575,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "003c904a64f578e5"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "183063c2cfa77f5e"
   },
   "hope-13": {
     "id": "13",
@@ -644,7 +644,7 @@
     "hash": "925e7a677ac0f7ca"
   },
   "hunger-games-l-alba-sulla-mietitura-2026": {
-    "id": "5",
+    "id": "7",
     "title": "Hunger Games l'Alba sulla Mietitura",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/92557/standard_638e102f-e18a-423c-8d41-077b7a0a3223.jpg",
@@ -665,8 +665,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "ea4ed8efaa8b068f"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "5ca7cce8f1773f6a"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -700,7 +700,7 @@
     "hash": "a552915aaebb6c86"
   },
   "il-fuoco-che-ti-porti-dentro-2026": {
-    "id": "9",
+    "id": "5",
     "title": "Il Fuoco Che Ti Porti Dentro",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93974/standard_9d9069ee-c953-4a92-b635-67b60ac8c313.jpg",
@@ -717,8 +717,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "6105c1b45d02fc1e"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "80cbc845e0a2d821"
   },
   "il-gatto-col-cappello-11": {
     "id": "11",
@@ -1035,12 +1035,12 @@
     "hash": "19a887937a846cab"
   },
   "la-notte-delle-fragole-2026": {
-    "id": "8",
+    "id": "4",
     "title": "La Notte delle Fragole",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
     "director": "Alessandro Genovesi",
-    "duration": "1h 30m",
+    "duration": "1h 31m",
     "genres": [
       "Commedia"
     ],
@@ -1053,8 +1053,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "d6653da65734a94c"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "107496f6205aa3b1"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1125,11 +1125,11 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-27T23:53:58.746Z",
-    "hash": "06cb0af30eb0dfb3"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "66bf5b10d3ec3a38"
   },
   "lorenzo-l-incredibile-avventura-di-jovanotti-2026": {
-    "id": "4",
+    "id": "6",
     "title": "Lorenzo - L'Incredibile Avventura di Jovanotti",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93909/standard_9c14f7c1-f312-43e9-8e70-f1bdd2c7ea63.jpg",
@@ -1146,8 +1146,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "855e60854197b045"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "14153e30acc9adbe"
   },
   "ragione-e-sentimento-18": {
     "id": "18",
@@ -1207,7 +1207,7 @@
     "hash": "6fc28b222d98a8ce"
   },
   "scrooge-e-gli-spiriti-del-natale-2026": {
-    "id": "7",
+    "id": "9",
     "title": "Scrooge e gli Spiriti del Natale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
@@ -1226,8 +1226,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "17934f53150cb80e"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "4d26acdbc022f628"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1280,8 +1280,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-27T23:53:58.746Z",
-    "hash": "5f33c8db7defbe6a"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "0bdee357971c0b5d"
   },
   "se-domani-non-torno-4": {
     "id": "4",
@@ -1424,8 +1424,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-27T23:53:58.746Z",
-    "hash": "f13b2a416ad11515"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "c5fb41242d2ef576"
   },
   "un-tranquillo-funerale-di-famiglia-2026": {
     "id": "9",
@@ -1466,7 +1466,7 @@
     "synopsis": "Nel giorno del funerale del patriarca della famiglia Mancuso, i due figli Daria e Riccardo si ritrovano a fare i conti con rancori mai sopiti e segreti inconfessati. Quella che dovrebbe essere una solenne cerimonia di commiato si trasforma presto in un imprevedibile susseguirsi di rivelazioni inattese ed equivoci grotteschi, destinati a far emergere tutte le fragilità e le contraddizioni di una famiglia tutt'altro che perfetta."
   },
   "un-weekend-artificiale-2026": {
-    "id": "6",
+    "id": "8",
     "title": "Un Weekend Artificiale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/90344/standard_74acad47-c983-4eeb-97e2-1c881eedf2e4.jpeg",
@@ -1483,8 +1483,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-11-28T16:34:51.223Z",
-    "hash": "b3715bb50b778f6f"
+    "changedAt": "2026-11-29T01:00:19.246Z",
+    "hash": "efe679a770cb656d"
   },
   "wild-horse-nine-14": {
     "id": "14",
