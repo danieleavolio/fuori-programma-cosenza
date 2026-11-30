@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:27:09.524799+00:00",
+  "updatedAt": "2026-11-30T04:28:24.358177+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -386,22 +386,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "20:15",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/52b667f1-2a50-4a3a-a169-cad6bedaeac5#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/e1baaed1-b4ab-4688-af22-663e9b4bfa50#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "01/12/2026",
           "shows": [
             {
@@ -419,22 +403,6 @@
               "time": "17:30",
               "room": "",
               "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/114580/7f312d6b-423d-43b9-b80f-5df0d6ecbb69#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/114580/ba104770-0079-45c0-9662-120e1f3398b8#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/114580/3ec1c4e9-333e-4e98-a3c8-7eefe25566f0#theater-init"
             }
           ],
           "venue": "cinema-teatro-italia"
@@ -576,22 +544,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/1178a096-6646-4791-8857-221f4b120799#theater-init"
-            },
-            {
-              "time": "19:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/d465b365-2e11-42c7-a256-206c96199a05#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "01/12/2026",
           "shows": [
             {
@@ -609,22 +561,6 @@
         },
         {
           "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "29/11/2026",
           "shows": [
             {
               "time": "16:30",
@@ -957,27 +893,6 @@
           "venue": "garden"
         },
         {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "20:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "30/11/2026",
           "shows": [
             {
@@ -1099,22 +1014,6 @@
               "time": "21:30",
               "room": "Sala 2",
               "url": "https://unical.cosenzacinema.18tickets.it/film/114118/85d65c64-cc6b-47d4-9948-94e046d5bbfa#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "20:00",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/114118/d200c32e-1399-4b9b-89c7-125fb750373c#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/114118/228c4ac5-f84d-45d4-813d-0aba4ea1482b#theater-init"
             }
           ],
           "venue": "unical"
@@ -1266,17 +1165,6 @@
         },
         {
           "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27133"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "29/11/2026",
           "shows": [
             {
               "time": "21:15",
@@ -1527,32 +1415,11 @@
           "venue": "garden"
         },
         {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "30/11/2026",
           "shows": [
             {
               "time": "16:30",
               "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
               "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
             }
           ],
@@ -1628,8 +1495,7 @@
         "Scuole"
       ],
       "venueUrls": {
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/107122",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/107122"
       },
       "genres": [
         "Dramma"
@@ -1651,50 +1517,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "01/12/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "30/11/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            }
-          ],
-          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -1943,22 +1765,6 @@
           "venue": "garden"
         },
         {
-          "date": "29/11/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "30/11/2026",
           "shows": [
             {
@@ -1977,27 +1783,64 @@
       ],
       "announcedDates": [],
       "firstSeenAt": "2026-11-24T19:18:13.672687+00:00"
+    },
+    {
+      "id": "16",
+      "title": "SE DOMANI NON TORNO - oggi sospeso",
+      "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182",
+      "duration": "",
+      "tags": [],
+      "venueUrls": {
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
+      },
+      "genres": [],
+      "director": "",
+      "year": "",
+      "language": "",
+      "cast": "",
+      "trailer": "",
+      "synopsis": "",
+      "shows": [
+        {
+          "date": "01/12/2026",
+          "shows": [
+            {
+              "time": "20:20",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "02/12/2026",
+          "shows": [
+            {
+              "time": "20:20",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "30/11/2026",
+          "shows": [
+            {
+              "time": "20:20",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27182"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-30T04:28:24.358177+00:00"
     }
   ],
   "comingSoon": [
-    {
-      "title": "BELLISSIMA (ED. REST.)",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96878/standard_85be4da5-82e5-412a-8ca8-b7d3cb1e7bd1.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96878",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-11-30"
-    },
-    {
-      "title": "KEN IL GUERRIERO - IL FILM (40°ANNIVERSARIO)",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95591/standard_88eb293a-a402-4888-a694-3e6fdc649572.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95591",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-11-30"
-    },
     {
       "title": "BUDDY",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
@@ -2266,30 +2109,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "29/11/2026",
-      "title": "TI PRESENTO I FOTTER"
-    },
-    {
-      "type": "carried-over",
-      "venue": "citrigno",
-      "date": "29/11/2026",
-      "title": "HEXE: IL REGNO DELLE STREGHE"
-    },
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "29/11/2026",
-      "title": "TI PRESENTO I FOTTER (FOCKER-IN-LAW)"
-    },
-    {
-      "type": "carried-over",
-      "venue": "unical",
-      "date": "29/11/2026",
-      "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI"
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
