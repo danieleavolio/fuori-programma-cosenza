@@ -314,7 +314,7 @@
   },
   "eandatacosi:": {
     "data": {},
-    "retryAt": "2026-11-30T12:53:18.529774+00:00"
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
   },
   "balcanica:": {
     "data": {
@@ -345,5 +345,50 @@
   "sedomaninontornooggisospeso:": {
     "data": {},
     "retryAt": "2026-12-01T04:28:24.358541+00:00"
+  },
+  "spidermanbrandnewbrandnewday:2026": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "kenilguerrieroilfilm40anniversario:1986": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "shrek25anniversario:2001": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "ilredeirelapiugrandestoriamairaccontata:2026": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "succederaquestanotte:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
+      "rating": 4.13,
+      "reviewCount": 10,
+      "criticsRating": 4.25,
+      "releaseDateIT": "2026-12-03",
+      "checkedAt": "2026-11-30T20:45:15.020428+00:00"
+    },
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "behemothunavitadaricomporre:2026": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "unaltranotteviolentaesilenziosa:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/unaltra-notte-violenta-e-silenziosa/",
+      "releaseDateIT": "2026-12-03",
+      "checkedAt": "2026-11-30T20:45:15.020428+00:00"
+    },
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
+  },
+  "buddy:2026": {
+    "data": {},
+    "retryAt": "2026-12-01T20:45:15.020428+00:00"
   }
 }

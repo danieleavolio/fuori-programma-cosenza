@@ -119,6 +119,48 @@
     "changedAt": "2026-11-29T22:27:36.398Z",
     "hash": "f8d286690eeeb514"
   },
+  "behemoth-una-vita-da-ricomporre-2026": {
+    "id": "14",
+    "title": "Behemoth!una Vita da Ricomporre",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96683/standard_1c0d9eaf-9a2e-45b3-9bda-498801882501.jpg",
+    "director": "T. Gilroy",
+    "duration": "2h 07m",
+    "genres": [
+      "Drammatico"
+    ],
+    "synopsis": "ALEX SERIAN UN VIOLONCELLISTA DI GRANDE TALENTO, TORNA A CASA A LOS ANGELES DOPO VENT’ANNI TRASCORSI IN TOURNÉE.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "af75c8d0a054668d"
+  },
+  "buddy-2026": {
+    "id": "16",
+    "title": "Buddy",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
+    "director": "Casper Kelly",
+    "duration": "1h 36m",
+    "genres": [
+      "Commedia",
+      "Horror",
+      "Fantasy"
+    ],
+    "synopsis": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "383577501ec38c24"
+  },
   "clayface-3": {
     "id": "3",
     "title": "Clayface",
@@ -277,7 +319,7 @@
     "hash": "5a70974701b34f2b"
   },
   "dune-parte-tre-2026": {
-    "id": "10",
+    "id": "17",
     "title": "Dune - Parte Tre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
@@ -292,8 +334,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-29T22:27:36.398Z",
-    "hash": "9a642e1f9c7ac32c",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "185914d0e38ea713",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -354,13 +396,13 @@
     "title": "E' Andata Cosi'",
     "poster": "https://cdn.cinemagarden.net/E",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-11-29",
+    "lastDate": "2026-12-02",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-11-24T19:18:21.672Z",
-    "changedAt": "2026-11-25T13:48:46.700Z",
-    "hash": "c6c5c4eaf03639ed"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "7b83cff2c6fa6935"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -553,7 +595,7 @@
     "duration": "2h 15m"
   },
   "hexe-il-regno-delle-streghe-2026": {
-    "id": "3",
+    "id": "7",
     "title": "Hexe: Il Regno delle Streghe",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
@@ -568,15 +610,15 @@
     ],
     "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "53f667b18da9c86c"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "69456828455bd75b"
   },
   "hope-13": {
     "id": "13",
@@ -644,7 +686,7 @@
     "hash": "925e7a677ac0f7ca"
   },
   "hunger-games-l-alba-sulla-mietitura-2026": {
-    "id": "7",
+    "id": "10",
     "title": "Hunger Games l'Alba sulla Mietitura",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/92557/standard_638e102f-e18a-423c-8d41-077b7a0a3223.jpg",
@@ -657,7 +699,7 @@
     ],
     "synopsis": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "firstDate": "2026-11-19",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia",
@@ -665,8 +707,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "57c956f2206207a1"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "acf294d86b35ccca"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -700,7 +742,7 @@
     "hash": "a552915aaebb6c86"
   },
   "il-fuoco-che-ti-porti-dentro-2026": {
-    "id": "4",
+    "id": "8",
     "title": "Il Fuoco Che Ti Porti Dentro",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93974/standard_9d9069ee-c953-4a92-b635-67b60ac8c313.jpg",
@@ -717,8 +759,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-29T22:27:36.398Z",
-    "hash": "0b0fafeb7eb57975"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "83309251b1a22e89"
   },
   "il-gatto-col-cappello-11": {
     "id": "11",
@@ -821,6 +863,29 @@
     "changedAt": "2026-11-04T17:42:26.000Z",
     "hash": "6d5c785c319ba0bd"
   },
+  "il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026": {
+    "id": "12",
+    "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
+    "director": "장성호",
+    "duration": "1h 44m",
+    "genres": [
+      "Animazione",
+      "Avventura",
+      "Fantasy",
+      "Famiglia"
+    ],
+    "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "b4cf70a99b72381b"
+  },
   "il-rumore-delle-cose-nuove-2026": {
     "id": "6",
     "title": "Il Rumore delle Cose Nuove",
@@ -918,6 +983,28 @@
     "firstSeenAt": "2026-11-04T15:11:37.000Z",
     "changedAt": "2026-11-04T16:03:26.000Z",
     "hash": "2bcd30e3304c536b"
+  },
+  "ken-il-guerriero-il-film-40-anniversario-1986": {
+    "id": "5",
+    "title": "Ken il Guerriero - Il Film (40°Anniversario)",
+    "year": "1986",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97472/standard_22e9ff0b-e2a2-4626-afda-14f255d3c4f2.jpg",
+    "director": "芦田豊雄",
+    "duration": "1h 50m",
+    "genres": [
+      "Animazione",
+      "Fantascienza",
+      "Azione"
+    ],
+    "synopsis": "Dopo una guerra nucleare che ha trasformato la Terra in un immenso deserto senza vita, il mondo è piombato nel caos e nella violenza. I maestri di Hokuto e di Nanto, due potenti scuole di arti marziali, si fronteggiano fra loro. Kenshiro, legittimo successore della scuola di Hokuto, va in cerca dell'amata Julia che è stata rapita da Shin di Nanto; ma deve anche fronteggiare l'ambizione di Raoul, suo fratello adottivo, che intende dominare il mondo con la forza.",
+    "firstDate": "2026-11-30",
+    "lastDate": "2026-12-02",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "6f7eb5176078bc39"
   },
   "ken-il-guerriero-il-film-40-anniversario-v-o-1986": {
     "id": "8",
@@ -1035,7 +1122,7 @@
     "hash": "19a887937a846cab"
   },
   "la-notte-delle-fragole-2026": {
-    "id": "5",
+    "id": "6",
     "title": "La Notte delle Fragole",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
@@ -1046,15 +1133,15 @@
     ],
     "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "1fec53eff0db28e3"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "1f66fc6b4222b71a"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1109,7 +1196,7 @@
     "hash": "0ad5605aa69c699c"
   },
   "look-back-2026": {
-    "id": "13",
+    "id": "18",
     "title": "Look Back",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/111644/standard_ea3bb910-ddff-40d0-ba0a-d2a7f547d08f.jpg",
@@ -1125,11 +1212,11 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-29T22:27:36.398Z",
-    "hash": "46f911764a260613"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "a389cc6016a6e3f2"
   },
   "lorenzo-l-incredibile-avventura-di-jovanotti-2026": {
-    "id": "6",
+    "id": "9",
     "title": "Lorenzo - L'Incredibile Avventura di Jovanotti",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93909/standard_9c14f7c1-f312-43e9-8e70-f1bdd2c7ea63.jpg",
@@ -1146,8 +1233,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "5efb450a8df4c127"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "57b060bc2dada7ec"
   },
   "ragione-e-sentimento-18": {
     "id": "18",
@@ -1207,7 +1294,7 @@
     "hash": "6fc28b222d98a8ce"
   },
   "scrooge-e-gli-spiriti-del-natale-2026": {
-    "id": "9",
+    "id": "4",
     "title": "Scrooge e gli Spiriti del Natale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
@@ -1219,15 +1306,15 @@
     ],
     "synopsis": "UN'EMOZIONANTE STORIA DI FANTASMI AMBIENTATA NELLA LONDRA DI DICKENS, CHE SEGUE IL VIAGGIO SOPRANNATURALE DI UN UOMO PER AFFRONTARE IL SUO PASSATO, PRESENTE E FUTURO MENTRE LOTTA PER UNA SECONDA POSSI",
     "firstDate": "2026-11-12",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "da8cfc0201377462"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "176617da91ccb1c9"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1261,10 +1348,10 @@
     "hash": "c1a2ac5608ed21dd"
   },
   "se-domani-non-torno-2026": {
-    "id": "11",
+    "id": "21",
     "title": "Se Domani Non Torno",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/107122/standard_15589e01-6711-4cea-9183-f250f1d72e5d.jpg",
+    "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
     "director": "Paola Randi",
     "duration": "1h 46m",
     "genres": [
@@ -1280,8 +1367,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "faaa5c8317164e14"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "05a331609852ad98"
   },
   "se-domani-non-torno-4": {
     "id": "4",
@@ -1398,8 +1485,50 @@
     "changedAt": "2026-11-11T02:56:30.000Z",
     "hash": "3bdae79a11b59a04"
   },
+  "shrek-25-anniversario-2001": {
+    "id": "11",
+    "title": "Shrek - 25° Anniversario",
+    "year": "2001",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
+    "director": "A. Adamson, V. Jenson",
+    "duration": "1h 30m",
+    "genres": [
+      "Animazione"
+    ],
+    "synopsis": "RACCONTA LA STORIA DI SHREK, UN GROSSO ORCO VERDE CHE VIVE BEATAMENTE IN SOLITUDINE NELLA SUA PALUDE.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "c3a7e1b2f255fdec"
+  },
+  "spider-man-brand-new-brand-new-day-2026": {
+    "id": "2",
+    "title": "Spider-Man: (Brand New) Brand New Day",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97274/standard_76a2454d-357c-40a1-bfb3-03cf3a730ed2.jpg",
+    "director": "Destin Daniel Cretton",
+    "duration": "2h 20m",
+    "genres": [
+      "Avventura",
+      "Fantascienza",
+      "Azione"
+    ],
+    "synopsis": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "dd1421bfe63301c6"
+  },
   "spider-man-brand-new-day-v-o-2026": {
-    "id": "14",
+    "id": "19",
     "title": "Spider-Man: Brand New Day - V. O.",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
@@ -1415,11 +1544,33 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-24T04:35:28.000Z",
-    "changedAt": "2026-11-29T22:27:36.398Z",
-    "hash": "c8864f77b5561fc7"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "3714a72ae52eb337"
+  },
+  "succedera-questa-notte-2026": {
+    "id": "13",
+    "title": "Succedera' Questa Notte",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
+    "director": "Nanni Moretti",
+    "duration": "1h 43m",
+    "genres": [
+      "Commedia",
+      "Dramma",
+      "Romance"
+    ],
+    "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "4c4d587ed0420043"
   },
   "ti-presento-i-fotter-2026": {
-    "id": "2",
+    "id": "3",
     "title": "Ti Presento i Fotter",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93844/standard_0dba84c4-34f7-4cef-b2f7-6cbc09116798.jpg",
@@ -1431,14 +1582,35 @@
     ],
     "synopsis": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-11-30T04:28:28.704Z",
-    "hash": "59b3f832a228a038"
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "3ca821ea58f2eaed"
+  },
+  "un-altra-notte-violenta-e-silenziosa-2026": {
+    "id": "15",
+    "title": "Un'Altra Notte Violenta e Silenziosa",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96684/standard_6be1078f-9ebe-44e6-af75-f93f3b172c1f.jpg",
+    "director": "Tommy Wirkola",
+    "duration": "1h 58m",
+    "genres": [
+      "Commedia",
+      "Azione"
+    ],
+    "synopsis": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell'unica alleata che nessun malvivente vorrebbe mai affrontare: Mamma Natale,",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-11-30T20:45:35.591Z",
+    "changedAt": "2026-11-30T20:45:35.591Z",
+    "hash": "0675e05e92596799"
   },
   "un-tranquillo-funerale-di-famiglia-2026": {
     "id": "9",
