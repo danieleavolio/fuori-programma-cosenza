@@ -1,7 +1,7 @@
 {
   "avengersdoomsday:2026": {
     "data": {},
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -25,9 +25,9 @@
       "criticsRating": 2.82,
       "audienceRating": 3.93,
       "releaseDateIT": "2026-11-05",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "unweekendartificiale:2026": {
     "data": {
@@ -109,9 +109,9 @@
       "criticsRating": 3.0,
       "audienceRating": 3.98,
       "releaseDateIT": "2026-11-12",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "lastoriainfinitaried:1984": {
     "data": {
@@ -144,9 +144,9 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -186,27 +186,27 @@
       "criticsRating": 2.29,
       "audienceRating": 4.17,
       "releaseDateIT": "2026-11-19",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "ilfuocochetiportidentro:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/il-fuoco-che-ti-porti-dentro/",
-      "rating": 3.28,
-      "ratingCount": 21,
-      "reviewCount": 16,
-      "criticsRating": 3.23,
+      "rating": 3.29,
+      "ratingCount": 22,
+      "reviewCount": 17,
+      "criticsRating": 3.25,
       "audienceRating": 2.62,
       "releaseDateIT": "2026-11-19",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "lookback:2026": {
     "data": {},
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "lessereamatoelserquerido:2026": {
     "data": {},
@@ -257,56 +257,57 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/ti-presento-i-fotter/",
-      "rating": 2.94,
-      "reviewCount": 5,
-      "criticsRating": 2.88,
+      "rating": 2.85,
+      "reviewCount": 6,
+      "criticsRating": 2.7,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "hexeilregnodellestreghe:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/hexe-il-regno-delle-streghe/",
-      "rating": 2.94,
-      "ratingCount": 6,
-      "reviewCount": 5,
-      "criticsRating": 2.88,
+      "rating": 2.95,
+      "ratingCount": 7,
+      "reviewCount": 6,
+      "criticsRating": 2.9,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "lanottedellefragole:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/la-notte-delle-fragole/",
-      "rating": 3.11,
-      "ratingCount": 15,
-      "reviewCount": 7,
-      "criticsRating": 2.58,
-      "audienceRating": 3.75,
+      "rating": 3.16,
+      "ratingCount": 20,
+      "reviewCount": 8,
+      "criticsRating": 2.64,
+      "audienceRating": 3.83,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "lorenzolincredibileavventuradijovanotti:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/lorenzo-lincredibile-avventura-di-jovanotti/",
-      "rating": 3.0,
-      "ratingCount": 4,
-      "reviewCount": 2,
+      "rating": 3.17,
+      "ratingCount": 6,
+      "reviewCount": 4,
+      "criticsRating": 3.33,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-11-29T22:27:09.525122+00:00"
+      "checkedAt": "2026-12-01T12:03:27.823888+00:00"
     },
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "spidermanbrandnewdayvo:2026": {
     "data": {},
-    "retryAt": "2026-11-30T22:27:09.525122+00:00"
+    "retryAt": "2026-12-02T12:03:27.823888+00:00"
   },
   "kenilguerrieroilfilm40anniversariovo:1986": {
     "data": {},
