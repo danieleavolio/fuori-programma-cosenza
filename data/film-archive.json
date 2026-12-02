@@ -120,7 +120,7 @@
     "hash": "f8d286690eeeb514"
   },
   "behemoth-una-vita-da-ricomporre-2026": {
-    "id": "14",
+    "id": "12",
     "title": "Behemoth!una Vita da Ricomporre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96683/standard_1c0d9eaf-9a2e-45b3-9bda-498801882501.jpg",
@@ -137,11 +137,11 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "6babf904dd9967b3"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "8fa7b5d8e57779d6"
   },
   "buddy-2026": {
-    "id": "16",
+    "id": "14",
     "title": "Buddy",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
@@ -159,8 +159,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "383577501ec38c24"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "0d74d656a85c646c"
   },
   "clayface-3": {
     "id": "3",
@@ -320,7 +320,7 @@
     "hash": "5a70974701b34f2b"
   },
   "dune-parte-tre-2026": {
-    "id": "17",
+    "id": "15",
     "title": "Dune - Parte Tre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
@@ -335,8 +335,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "185914d0e38ea713",
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "fd72b3471997f33c",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -609,7 +609,7 @@
     "duration": "2h 15m"
   },
   "hexe-il-regno-delle-streghe-2026": {
-    "id": "6",
+    "id": "10",
     "title": "Hexe: Il Regno delle Streghe",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
@@ -631,8 +631,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "49dd60ced7b52bd1"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "139b7425ae6731ac"
   },
   "hope-13": {
     "id": "13",
@@ -700,7 +700,7 @@
     "hash": "925e7a677ac0f7ca"
   },
   "hunger-games-l-alba-sulla-mietitura-2026": {
-    "id": "8",
+    "id": "6",
     "title": "Hunger Games l'Alba sulla Mietitura",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/92557/standard_638e102f-e18a-423c-8d41-077b7a0a3223.jpg",
@@ -721,8 +721,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "510fd5cca8a343ac"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "71e25fd19ab75685"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -756,11 +756,11 @@
     "hash": "a552915aaebb6c86"
   },
   "il-fuoco-che-ti-porti-dentro-2026": {
-    "id": "4",
+    "id": "16",
     "title": "Il Fuoco Che Ti Porti Dentro",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93974/standard_9d9069ee-c953-4a92-b635-67b60ac8c313.jpg",
-    "director": "E. De Angelis",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/112204/standard_69bd59cf-96e2-43ec-ab96-a23aa6c81612.jpg",
+    "director": "Edoardo De Angelis",
     "duration": "1h 43m",
     "genres": [
       "Drammatico"
@@ -773,8 +773,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "28617d0311968ff8"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "0905b35250795b74"
   },
   "il-gatto-col-cappello-11": {
     "id": "11",
@@ -878,7 +878,7 @@
     "hash": "6d5c785c319ba0bd"
   },
   "il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026": {
-    "id": "12",
+    "id": "8",
     "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
@@ -898,8 +898,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "dd0c8496cc253d41"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "bac6cf763c38ff79"
   },
   "il-rumore-delle-cose-nuove-2026": {
     "id": "6",
@@ -1000,7 +1000,7 @@
     "hash": "2bcd30e3304c536b"
   },
   "ken-il-guerriero-il-film-40-anniversario-1986": {
-    "id": "9",
+    "id": "7",
     "title": "Ken il Guerriero - Il Film (40°Anniversario)",
     "year": "1986",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97472/standard_22e9ff0b-e2a2-4626-afda-14f255d3c4f2.jpg",
@@ -1018,8 +1018,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "23139c1badba0829"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "af829217eee2905f"
   },
   "ken-il-guerriero-il-film-40-anniversario-v-o-1986": {
     "id": "8",
@@ -1044,7 +1044,7 @@
     "hash": "aed95b2803936581"
   },
   "kiki-consegne-a-domicilio-kiki-s-delivery-service-1989": {
-    "id": "22",
+    "id": "21",
     "title": "Kiki - Consegne a Domicilio (Kiki's Delivery Service)",
     "year": "1989",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116329/standard_c2587a84-5195-494c-a228-ebfeb9899f30.jpg",
@@ -1062,8 +1062,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "2e496c4342ac0129"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "a56b703cb7453f54"
   },
   "kontinental-25-13": {
     "id": "13",
@@ -1177,8 +1177,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "eea01da60f618276"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "4220dbd39cbc28c3"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1253,11 +1253,11 @@
     "hash": "ac415632a5f46113"
   },
   "lorenzo-l-incredibile-avventura-di-jovanotti-2026": {
-    "id": "7",
+    "id": "19",
     "title": "Lorenzo - L'Incredibile Avventura di Jovanotti",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93909/standard_9c14f7c1-f312-43e9-8e70-f1bdd2c7ea63.jpg",
-    "director": "D. Zonta, C. Zoratti",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114118/standard_e3152c6d-01a8-471e-8ccb-084340d6eb5a.jpg",
+    "director": "Dario Zonta, Carlo Zoratti",
     "duration": "1h 24m",
     "genres": [
       "Documentario"
@@ -1270,11 +1270,11 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "caf02f71fe291307"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "48ee2d1afeccfdef"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
-    "id": "18",
+    "id": "17",
     "title": "Novembre 1963 - L'Assassinio di J.F. Kennedy",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116561/standard_9d5001db-6c7d-4f80-b405-c6dc96ba30d2.jpg",
@@ -1292,8 +1292,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "e2ecdd96f1d4b387"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "f901e48104973841"
   },
   "ragione-e-sentimento-18": {
     "id": "18",
@@ -1338,7 +1338,7 @@
     "hash": "f15d60cd0b085881"
   },
   "rocky-4k-50-anniversario-1976": {
-    "id": "19",
+    "id": "18",
     "title": "Rocky 4k - 50° Anniversario",
     "year": "1976",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
@@ -1354,8 +1354,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "4169c351304345c8"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "2df0e1347e1b08ca"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
@@ -1373,7 +1373,7 @@
     "hash": "6fc28b222d98a8ce"
   },
   "scrooge-e-gli-spiriti-del-natale-2026": {
-    "id": "10",
+    "id": "4",
     "title": "Scrooge e gli Spiriti del Natale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
@@ -1392,8 +1392,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "f81eb7fa677a7f5b"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "7c73cf792e4070de"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1427,7 +1427,7 @@
     "hash": "c1a2ac5608ed21dd"
   },
   "se-domani-non-torno-2026": {
-    "id": "24",
+    "id": "22",
     "title": "Se Domani Non Torno",
     "year": "2026",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
@@ -1438,7 +1438,7 @@
     ],
     "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
     "firstDate": "2026-11-05",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-06",
     "venues": [
       "andromeda-river",
       "citrigno",
@@ -1446,8 +1446,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "37778d391c316f9c"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "7b25af23e0da4262"
   },
   "se-domani-non-torno-4": {
     "id": "4",
@@ -1565,7 +1565,7 @@
     "hash": "3bdae79a11b59a04"
   },
   "shrek-25-anniversario-2001": {
-    "id": "11",
+    "id": "9",
     "title": "Shrek - 25° Anniversario",
     "year": "2001",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
@@ -1581,14 +1581,14 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "c3a7e1b2f255fdec"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "c434d3f9eceb0437"
   },
   "spider-man-brand-new-brand-new-day-2026": {
     "id": "2",
     "title": "Spider-Man: (Brand New) Brand New Day",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97274/standard_76a2454d-357c-40a1-bfb3-03cf3a730ed2.jpg",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97274/standard_16f49d61-a6db-418a-8ca0-7ceb924dd3d6.jpg",
     "director": "Destin Daniel Cretton",
     "duration": "2h 20m",
     "genres": [
@@ -1603,11 +1603,11 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "dd1421bfe63301c6"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "5df3745016c99ca5"
   },
   "spider-man-brand-new-day-v-o-2026": {
-    "id": "21",
+    "id": "20",
     "title": "Spider-Man: Brand New Day - V. O.",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
@@ -1623,11 +1623,11 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-24T04:35:28.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "9c7f7a5b68d175de"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "740ace43f2f3969b"
   },
   "succedera-questa-notte-2026": {
-    "id": "13",
+    "id": "11",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1646,8 +1646,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "7db051bd25580958"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "b71dee3d180b5cf1"
   },
   "ti-presento-i-fotter-2026": {
     "id": "3",
@@ -1668,11 +1668,11 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-02T13:31:06.786Z",
-    "hash": "93446d6df1ef26f2"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "e5ebf54a898ac764"
   },
   "un-altra-notte-violenta-e-silenziosa-2026": {
-    "id": "15",
+    "id": "13",
     "title": "Un'Altra Notte Violenta e Silenziosa",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96684/standard_6be1078f-9ebe-44e6-af75-f93f3b172c1f.jpg",
@@ -1689,8 +1689,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "0675e05e92596799"
+    "changedAt": "2026-12-02T18:28:50.385Z",
+    "hash": "a09466b4b6d31393"
   },
   "un-tranquillo-funerale-di-famiglia-2026": {
     "id": "9",
