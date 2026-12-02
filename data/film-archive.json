@@ -133,11 +133,12 @@
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-06",
     "venues": [
-      "andromeda-river"
+      "andromeda-river",
+      "unical"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "af75c8d0a054668d"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "6babf904dd9967b3"
   },
   "buddy-2026": {
     "id": "16",
@@ -404,6 +405,19 @@
     "changedAt": "2026-12-01T12:03:56.126Z",
     "hash": "6e995d287753d547"
   },
+  "e-andata-cosi-23": {
+    "id": "23",
+    "title": "E' Andata Cosi'",
+    "poster": "https://cdn.cinemagarden.net/E",
+    "firstDate": "2026-12-02",
+    "lastDate": "2026-12-02",
+    "venues": [
+      "garden"
+    ],
+    "firstSeenAt": "2026-12-02T13:31:06.786Z",
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "0838c6b5824c01e5"
+  },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
     "title": "Fast & Furious – 25th Anniversary",
@@ -617,8 +631,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "ac519379c2eee250"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "49dd60ced7b52bd1"
   },
   "hope-13": {
     "id": "13",
@@ -707,8 +721,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "a0c067d80d7196fd"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "510fd5cca8a343ac"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -759,8 +773,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "c2d643f13c90fa5e"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "28617d0311968ff8"
   },
   "il-gatto-col-cappello-11": {
     "id": "11",
@@ -878,13 +892,14 @@
     ],
     "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-06",
+    "lastDate": "2026-12-08",
     "venues": [
-      "andromeda-river"
+      "andromeda-river",
+      "citrigno"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "b4cf70a99b72381b"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "dd0c8496cc253d41"
   },
   "il-rumore-delle-cose-nuove-2026": {
     "id": "6",
@@ -1003,8 +1018,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "a0af50f1780b146a"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "23139c1badba0829"
   },
   "ken-il-guerriero-il-film-40-anniversario-v-o-1986": {
     "id": "8",
@@ -1027,6 +1042,28 @@
     "firstSeenAt": "2026-11-24T19:18:21.672Z",
     "changedAt": "2026-11-29T22:27:36.398Z",
     "hash": "aed95b2803936581"
+  },
+  "kiki-consegne-a-domicilio-kiki-s-delivery-service-1989": {
+    "id": "22",
+    "title": "Kiki - Consegne a Domicilio (Kiki's Delivery Service)",
+    "year": "1989",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116329/standard_c2587a84-5195-494c-a228-ebfeb9899f30.jpg",
+    "director": "Hayao Miyazaki",
+    "duration": "1h 40m",
+    "genres": [
+      "Animazione",
+      "Fantasy",
+      "Famiglia"
+    ],
+    "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-06",
+    "venues": [
+      "unical"
+    ],
+    "firstSeenAt": "2026-12-02T13:31:06.786Z",
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "2e496c4342ac0129"
   },
   "kontinental-25-13": {
     "id": "13",
@@ -1133,15 +1170,15 @@
     ],
     "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-06",
+    "lastDate": "2026-12-08",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "30972e42d0a15340"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "eea01da60f618276"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1196,7 +1233,7 @@
     "hash": "0ad5605aa69c699c"
   },
   "look-back-2026": {
-    "id": "18",
+    "id": "20",
     "title": "Look Back",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/111644/standard_ea3bb910-ddff-40d0-ba0a-d2a7f547d08f.jpg",
@@ -1212,8 +1249,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "a389cc6016a6e3f2"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "ac415632a5f46113"
   },
   "lorenzo-l-incredibile-avventura-di-jovanotti-2026": {
     "id": "7",
@@ -1233,8 +1270,30 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "908e50669cd88b95"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "caf02f71fe291307"
+  },
+  "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
+    "id": "18",
+    "title": "Novembre 1963 - L'Assassinio di J.F. Kennedy",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116561/standard_9d5001db-6c7d-4f80-b405-c6dc96ba30d2.jpg",
+    "director": "Roland Joffé",
+    "duration": "1h 46m",
+    "genres": [
+      "Thriller",
+      "Dramma",
+      "Crime"
+    ],
+    "synopsis": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
+    "firstDate": "2026-12-03",
+    "lastDate": "2026-12-08",
+    "venues": [
+      "citrigno"
+    ],
+    "firstSeenAt": "2026-12-02T13:31:06.786Z",
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "e2ecdd96f1d4b387"
   },
   "ragione-e-sentimento-18": {
     "id": "18",
@@ -1278,6 +1337,26 @@
     "changedAt": "2026-11-04T17:42:26.000Z",
     "hash": "f15d60cd0b085881"
   },
+  "rocky-4k-50-anniversario-1976": {
+    "id": "19",
+    "title": "Rocky 4k - 50° Anniversario",
+    "year": "1976",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
+    "director": "J. G. Avildsen",
+    "duration": "1h 59m",
+    "genres": [
+      "Drammatico"
+    ],
+    "synopsis": "IN OCCASIONE DEL SUO 50° ANNIVERSARIO, IL CAPOLAVORO DI SYLVESTER STALLONE, VINCITORE DI TRE PREMI OSCAR®, TORNA SUL GRANDE SCHERMO IN UNA SPETTACOLARE VERSIONE RESTAURATA IN 4K, PER FAR RIVIVERE AI F",
+    "firstDate": "2026-12-07",
+    "lastDate": "2026-12-13",
+    "venues": [
+      "citrigno"
+    ],
+    "firstSeenAt": "2026-12-02T13:31:06.786Z",
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "4169c351304345c8"
+  },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
     "title": "Scrooge e gli Spiriti del Natale",
@@ -1313,8 +1392,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "41ee88275bde633d"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "f81eb7fa677a7f5b"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1348,7 +1427,7 @@
     "hash": "c1a2ac5608ed21dd"
   },
   "se-domani-non-torno-2026": {
-    "id": "21",
+    "id": "24",
     "title": "Se Domani Non Torno",
     "year": "2026",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
@@ -1367,8 +1446,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "b1eb72c99a99b8ee"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "37778d391c316f9c"
   },
   "se-domani-non-torno-4": {
     "id": "4",
@@ -1528,7 +1607,7 @@
     "hash": "dd1421bfe63301c6"
   },
   "spider-man-brand-new-day-v-o-2026": {
-    "id": "19",
+    "id": "21",
     "title": "Spider-Man: Brand New Day - V. O.",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
@@ -1544,8 +1623,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-24T04:35:28.000Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "3714a72ae52eb337"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "9c7f7a5b68d175de"
   },
   "succedera-questa-notte-2026": {
     "id": "13",
@@ -1563,11 +1642,12 @@
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-06",
     "venues": [
-      "andromeda-river"
+      "andromeda-river",
+      "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-11-30T20:45:35.591Z",
-    "hash": "4c4d587ed0420043"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "7db051bd25580958"
   },
   "ti-presento-i-fotter-2026": {
     "id": "3",
@@ -1588,8 +1668,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-01T12:03:56.126Z",
-    "hash": "9aa548a511be8b05"
+    "changedAt": "2026-12-02T13:31:06.786Z",
+    "hash": "93446d6df1ef26f2"
   },
   "un-altra-notte-violenta-e-silenziosa-2026": {
     "id": "15",
