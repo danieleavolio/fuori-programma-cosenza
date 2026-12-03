@@ -120,6 +120,13 @@
   @media (max-width: 1100px) {
     :global(.masthead .masthead-location), :global(.masthead .calendar-label) { display: none; }
   }
+  /* Con l'icona della cronologia l'header è al limite tra tablet e desktop stretto. */
+  @media (min-width: 700px) and (max-width: 899px) {
+    :global(.masthead .masthead-links) { margin-right: 0; }
+    :global(.masthead .masthead-actions .top-link) { padding: 7px 7px; }
+    :global(.masthead .masthead-actions) { gap: 4px; }
+    :global(.masthead .masthead-links a[href$='#cinema']) { display: none; }
+  }
   @media (max-width: 699px) {
     :global(.masthead .masthead-links) { margin-right: 0; }
     :global(.masthead .masthead-actions .top-link) { padding: 6px 8px; font-size: 12px; }
