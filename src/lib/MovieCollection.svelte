@@ -19,6 +19,8 @@
     layout?: 'grid' | 'list';
   } = $props();
   const collectionId = $props.id();
+  // Locandina esterna che non risponde più (film usciti dalle sale): si torna al segnaposto.
+  let failed = $state<Record<string, boolean>>({});
 </script>
 
 <div class="movies-catalog-grid" class:movie-grid={layout === 'grid'} aria-label={label}>
@@ -26,8 +28,8 @@
     <article class="movie-catalog-card" style:view-transition-name={`catalog-${collectionId}-${index}`}>
       <div class="movie-card-body">
         <a class="poster-link" href={entry.href} target={entry.external ? '_blank' : undefined} rel={entry.external ? 'noopener' : undefined} aria-label={`Scheda di ${entry.title}`}>
-          {#if entry.poster}
-            <img class="poster" src={entry.poster} alt={`Locandina di ${entry.title}`} width="300" height="450" loading="lazy" />
+          {#if entry.poster && !failed[entry.id]}
+            <img class="poster" src={entry.poster} alt={`Locandina di ${entry.title}`} width="300" height="450" loading="lazy" onerror={() => (failed[entry.id] = true)} />
           {:else}
             <span class="poster-missing" aria-label="Locandina non disponibile">fp</span>
           {/if}

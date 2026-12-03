@@ -106,6 +106,10 @@ node --check sw.js
 
 I test Python dei metadati e dei calendari sono deterministici, senza rete o dipendenze aggiuntive, e coprono abbinamenti errati, dati mancanti, cache, indisponibilità, 31 selezioni, UID, modifiche, cancellazioni e ripristino degli eventi. Non sono configurati build o linter di framework.
 
+## Film passati
+
+`/archivio` (icona della cronologia nell'header) mostra i film che sono stati in sala e ora non ci sono più: locandina, periodo «dal / al» e cinema, dal più recente. I dati vengono da `data/film-archive.json`; la logica è `pastFilms()` in `src/lib/server/data.ts`.
+
 ## Maratona (più film di fila)
 
 `/maratona` aiuta a capire quali film si possono vedere uno dopo l'altro nello stesso giorno. Si sceglie un giorno e fino a cinque film; la pagina cerca tutte le sequenze di spettacoli compatibili e mostra prima quelle comode, poi quelle con meno attesa.

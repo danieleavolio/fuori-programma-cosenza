@@ -38,6 +38,10 @@ La home GitHub Pages indica la home Vercel come canonical senza interrompere dat
   «Non più in sala», `noindex, follow` e link a Oggi/Prossimamente; fuori dalla
   sitemap. Dopo 6 mesi dall'ultima data risponde 410. Gli slug vecchi senza anno
   (es. `dio-ride-3`) vanno in 301 alla scheda attuale o a quella con l'anno.
+- `/archivio` («Film passati», icona cronologia nell'header) elenca i film usciti
+  dalle sale con periodo dal/al e locandina, raggruppati per mese di uscita;
+  `pastFilms()` in `src/lib/server/data.ts` unisce le schede vecchie senza anno.
+  La pagina è indicizzabile e in sitemap; le singole schede restano `noindex`.
 - Titoli film: le sale li pubblicano in MAIUSCOLO; `data:normalize` li porta
   in maiuscole/minuscole (`displayTitle()` in `scripts/normalize_schedule.mjs`).
   Title della scheda: «Titolo al cinema a Cosenza: orari e biglietti».
