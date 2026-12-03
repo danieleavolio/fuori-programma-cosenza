@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:28:47.287323+00:00",
+  "updatedAt": "2026-12-03T17:46:01.549300+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -323,7 +323,8 @@
       "duration": "2h 20m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/97274"
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/97274",
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
       },
       "genres": [
         "Avventura",
@@ -380,6 +381,61 @@
             }
           ],
           "venue": "andromeda-river"
+        },
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -389,11 +445,11 @@
       "id": "3",
       "title": "TI PRESENTO I FOTTER",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93844/standard_0dba84c4-34f7-4cef-b2f7-6cbc09116798.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/93844",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/93844",
       "duration": "1h 46m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/93844"
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/93844"
       },
       "genres": [
         "Commedia",
@@ -407,28 +463,12 @@
       "synopsis": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
       "shows": [
         {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:15",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/8832a7f2-7e46-443a-959e-981b0d7f5a08#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/0b585486-336d-46ec-9eb1-f4800f09d73b#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "03/12/2026",
           "shows": [
             {
               "time": "19:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/2727dc26-6dca-4290-b581-86cf8ffd819f#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/2727dc26-6dca-4290-b581-86cf8ffd819f#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -439,7 +479,7 @@
             {
               "time": "19:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/47e7b8da-b4a2-425c-b1b6-671745b6840f#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/47e7b8da-b4a2-425c-b1b6-671745b6840f#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -450,7 +490,7 @@
             {
               "time": "19:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/d06c0a4f-1851-4672-8e04-f1062359e9b9#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/d06c0a4f-1851-4672-8e04-f1062359e9b9#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -461,7 +501,7 @@
             {
               "time": "19:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93844/4028d204-e091-48b1-a5c8-0b6829de6347#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/4028d204-e091-48b1-a5c8-0b6829de6347#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -476,202 +516,12 @@
         "reviewCount": 6,
         "criticsRating": 2.7,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
     {
       "id": "4",
-      "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/88595",
-      "duration": "1h 58m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/88595",
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/109894",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-      },
-      "genres": [
-        "Commedia",
-        "Fantasy"
-      ],
-      "director": "Ti West",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Andrea Riseborough, Tramell Tillman,...",
-      "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
-      "synopsis": "UN'EMOZIONANTE STORIA DI FANTASMI AMBIENTATA NELLA LONDRA DI DICKENS, CHE SEGUE IL VIAGGIO SOPRANNATURALE DI UN UOMO PER AFFRONTARE IL SUO PASSATO, PRESENTE E FUTURO MENTRE LOTTA PER UNA SECONDA POSSI",
-      "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/95906f41-166a-4c23-b904-256f78870a72#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/d83c50d1-25e0-4442-869a-0ce2332c1ccc#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/4e0732d9-27a3-4f0b-8c7e-100b5352e519#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/b74413c6-1417-4c2e-8490-e2f5169d24aa#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/46351e6a-7b96-4f56-9092-c054bd6b6840#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/88595/b1be3f4f-3ea2-4898-8569-33b17649e278#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "22:15",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/109894/e356ba46-97a4-43e4-96ba-65a518e07aa1#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-10T11:11:11.859356+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/scrooge-e-gli-spiriti-del-natale/",
-        "rating": 3.3,
-        "ratingCount": 22,
-        "reviewCount": 12,
-        "criticsRating": 3.0,
-        "audienceRating": 3.9,
-        "releaseDateIT": "2026-11-12",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
-      },
-      "releaseDateIT": "2026-11-12"
-    },
-    {
-      "id": "5",
       "title": "LA NOTTE DELLE FRAGOLE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/93908",
@@ -680,7 +530,7 @@
       "venueUrls": {
         "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/93908",
         "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113986",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27185"
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
       },
       "genres": [
         "Commedia"
@@ -692,22 +542,6 @@
       "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
       "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
       "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93908/d4cc1100-d953-4db1-aaff-112cf9d55828#theater-init"
-            },
-            {
-              "time": "22:20",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93908/fbf305f6-dd49-45b0-b968-decfc47326fe#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "03/12/2026",
           "shows": [
@@ -793,24 +627,8 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:30",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/5e29d9ae-2b96-45f0-92f4-8365082f6128#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "03/12/2026",
           "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/59aed318-66b4-4d4a-8061-906717b62f72#theater-init"
-            },
             {
               "time": "20:30",
               "room": "Sala 2",
@@ -930,22 +748,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27185"
-            },
-            {
-              "time": "20:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27185"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "03/12/2026",
           "shows": [
             {
@@ -990,6 +792,17 @@
         },
         {
           "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "22:15",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
           "shows": [
             {
               "time": "22:15",
@@ -1005,634 +818,18 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/la-notte-delle-fragole/",
-        "rating": 3.11,
-        "ratingCount": 21,
+        "rating": 3.14,
+        "ratingCount": 22,
         "reviewCount": 8,
         "criticsRating": 2.64,
-        "audienceRating": 3.69,
+        "audienceRating": 3.79,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
     {
-      "id": "6",
-      "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/92557/standard_638e102f-e18a-423c-8d41-077b7a0a3223.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/92557",
-      "duration": "3h 08m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/92557",
-        "unical": "https://unical.cosenzacinema.18tickets.it/film/111610",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27133"
-      },
-      "genres": [
-        "Avventura",
-        "Fantascienza",
-        "Azione"
-      ],
-      "director": "Francis Lawrence",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Joseph Zada, Ralph Fiennes, Jesse Plemons, Whitney Peak, Elle Fanning, Kieran...",
-      "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
-      "synopsis": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-      "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/92557/5d65370c-6fc1-45c7-8a2b-a6be5b871b09#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/92557/e8a7be07-ec78-413a-94bb-0b6e5b6bdc39#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/92557/a2dfa6de-8f7c-4cbf-a636-18d04a9cd37c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/92557/d8fcac66-5906-43c4-a8c0-cd8fffe36e4e#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/92557/2dd57d2f-40d3-4e1a-911d-cc7f839d5767#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/79ef0cfe-f91a-46c8-b1fb-09a89cdc19f7#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/8c5ebb34-5014-49d2-b1e6-b808150c56bd#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/8e2880c8-9ac2-40fb-898a-9e5b9363d4c5#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/3c3d3cad-d3ad-4d7d-b629-e459fbaf16e9#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/1ace1302-8e45-4bca-a7c3-3a52868e872c#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27133"
-            }
-          ],
-          "venue": "garden"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-17T02:44:49.876541+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/hunger-games-lalba-sulla-mietitura/",
-        "rating": 3.15,
-        "ratingCount": 13,
-        "reviewCount": 7,
-        "criticsRating": 2.29,
-        "audienceRating": 4.17,
-        "releaseDateIT": "2026-11-19",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
-      },
-      "releaseDateIT": "2026-11-19"
-    },
-    {
-      "id": "7",
-      "title": "KEN IL GUERRIERO - IL FILM (40°ANNIVERSARIO)",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97472/standard_22e9ff0b-e2a2-4626-afda-14f255d3c4f2.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/97472",
-      "duration": "1h 50m",
-      "tags": [
-        "EVENTO",
-        "V.M.14"
-      ],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/97472"
-      },
-      "genres": [
-        "Animazione",
-        "Fantascienza",
-        "Azione"
-      ],
-      "director": "芦田豊雄",
-      "year": "1986",
-      "language": "Italiano",
-      "cast": "Akira Kamiya, 山本百合子, 内海賢二, 大塚周夫, Toshio Furukawa, Kaneto Shiozawa, 鈴木富子, 一龍斎貞...",
-      "trailer": "https://www.youtube.com/watch?v=kyyqfTEKYeU",
-      "synopsis": "Dopo una guerra nucleare che ha trasformato la Terra in un immenso deserto senza vita, il mondo è piombato nel caos e nella violenza. I maestri di Hokuto e di Nanto, due potenti scuole di arti marziali, si fronteggiano fra loro. Kenshiro, legittimo successore della scuola di Hokuto, va in cerca dell'amata Julia che è stata rapita da Shin di Nanto; ma deve anche fronteggiare l'ambizione di Raoul, suo fratello adottivo, che intende dominare il mondo con la forza.",
-      "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "22:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97472/8a0210ce-07cf-45ad-b934-204284619cdc#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
-    },
-    {
-      "id": "8",
-      "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96682",
-      "duration": "1h 44m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/96682",
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/116560"
-      },
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Fantasy",
-        "Famiglia"
-      ],
-      "director": "장성호",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Oscar Isaac, Kenneth Branagh, Uma Thurman, Pierce Brosnan, Roman Griffin Davi...",
-      "trailer": "https://www.youtube.com/watch?v=XevRk94SJss",
-      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
-      "shows": [
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/96682/9008196c-d241-4ec7-baa6-4ef14e7c33bb#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/96682/687e08e6-0c72-4b0d-a1a0-f90ff2708b74#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/96682/d96f7424-10a9-4dab-95c2-918c0b136593#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/96682/bda87491-44ef-4cb0-8e41-701a84d63551#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/a17da68d-c370-4832-ba21-70dfe7939516#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/0ce14708-f87b-4c7b-a100-c8473f8f1c38#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/a9161874-6af3-489b-8b7b-a4e87df99a83#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/0032824c-b12a-4f30-af5e-7befcb717221#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/1e0878c9-c397-4071-96e8-6814039a3843#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "08/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
-    },
-    {
-      "id": "9",
-      "title": "SHREK - 25° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/97208",
-      "duration": "1h 30m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/97208"
-      },
-      "genres": [
-        "Animazione"
-      ],
-      "director": "A. Adamson, V. Jenson",
-      "year": "2001",
-      "language": "Italiano",
-      "cast": "",
-      "trailer": "",
-      "synopsis": "RACCONTA LA STORIA DI SHREK, UN GROSSO ORCO VERDE CHE VIVE BEATAMENTE IN SOLITUDINE NELLA SUA PALUDE.",
-      "shows": [
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97208/1f9ed89b-cfc7-4d29-8213-0561fe7d4a0f#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97208/8e673583-9cdf-43eb-be88-8f277a142c5c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97208/a1b899fb-189b-4a5f-a0d3-672a0dbf92c5#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97208/612b708d-cef6-44ef-aa09-d346e31a96ed#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
-    },
-    {
-      "id": "10",
-      "title": "HEXE: IL REGNO DELLE STREGHE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95592",
-      "duration": "1h 49m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95592",
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113988",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-      },
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Commedia",
-        "Fantasy",
-        "Famiglia"
-      ],
-      "director": "Jason Hand, ฝน วีระสุนทร",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Tracey Ullman,...",
-      "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
-      "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-      "shows": [
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95592/d2396bd7-eaa7-42cc-ad2a-e14ff159cf6e#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/fede86bb-9623-4e71-ae5b-321d5c733dd6#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/77436022-a649-4840-86b7-3c41e250b14a#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/dbfb9e49-8a0d-49f0-81fb-e5428c7d6cdc#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/129357c1-c95a-4116-a79a-e3790d9dd649#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "04/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "05/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-23T19:45:17.011401+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/hexe-il-regno-delle-streghe/",
-        "rating": 2.95,
-        "ratingCount": 7,
-        "reviewCount": 6,
-        "criticsRating": 2.9,
-        "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
-      },
-      "releaseDateIT": "2026-11-26"
-    },
-    {
-      "id": "11",
+      "id": "5",
       "title": "SUCCEDERA' QUESTA NOTTE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/95624",
@@ -1657,11 +854,6 @@
         {
           "date": "03/12/2026",
           "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/c5f53912-4d37-42d6-9924-b918672ce984#theater-init"
-            },
             {
               "time": "19:30",
               "room": "Sala 5",
@@ -1739,22 +931,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/29f20715-bc3e-46ee-8105-650fd670d5bb#theater-init"
-            },
-            {
-              "time": "18:20",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5bcfe39a-a1f5-478a-b35e-33eb3d46d917#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -1816,6 +992,22 @@
             }
           ],
           "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/29f20715-bc3e-46ee-8105-650fd670d5bb#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5bcfe39a-a1f5-478a-b35e-33eb3d46d917#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -1823,16 +1015,178 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 4.13,
-        "reviewCount": 10,
-        "criticsRating": 4.25,
+        "rating": 4.08,
+        "reviewCount": 11,
+        "criticsRating": 4.15,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
     {
-      "id": "12",
+      "id": "6",
+      "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/88595",
+      "duration": "1h 58m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/88595",
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+      },
+      "genres": [
+        "Commedia",
+        "Fantasy"
+      ],
+      "director": "Ti West",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Andrea Riseborough, Tramell Tillman,...",
+      "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
+      "synopsis": "UN'EMOZIONANTE STORIA DI FANTASMI AMBIENTATA NELLA LONDRA DI DICKENS, CHE SEGUE IL VIAGGIO SOPRANNATURALE DI UN UOMO PER AFFRONTARE IL SUO PASSATO, PRESENTE E FUTURO MENTRE LOTTA PER UNA SECONDA POSSI",
+      "shows": [
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/88595/4e0732d9-27a3-4f0b-8c7e-100b5352e519#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/88595/b74413c6-1417-4c2e-8490-e2f5169d24aa#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/88595/46351e6a-7b96-4f56-9092-c054bd6b6840#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/88595/b1be3f4f-3ea2-4898-8569-33b17649e278#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-10T11:11:11.859356+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/scrooge-e-gli-spiriti-del-natale/",
+        "rating": 3.3,
+        "ratingCount": 22,
+        "reviewCount": 12,
+        "criticsRating": 3.0,
+        "audienceRating": 3.9,
+        "releaseDateIT": "2026-11-12",
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
+      },
+      "releaseDateIT": "2026-11-12"
+    },
+    {
+      "id": "7",
       "title": "BEHEMOTH!UNA VITA DA RICOMPORRE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96683/standard_1c0d9eaf-9a2e-45b3-9bda-498801882501.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/96683",
@@ -1943,13 +1297,35 @@
             }
           ],
           "venue": "unical"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "17:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/116296/9db045c3-0f4c-464f-92b1-1c94a3ab85f6#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "08/12/2026",
+          "shows": [
+            {
+              "time": "17:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/116296/6e4cffc0-c048-4fab-ac49-26a78034ef39#theater-init"
+            }
+          ],
+          "venue": "unical"
         }
       ],
       "announcedDates": [],
       "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
     },
     {
-      "id": "13",
+      "id": "8",
       "title": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96684/standard_6be1078f-9ebe-44e6-af75-f93f3b172c1f.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/96684",
@@ -2021,22 +1397,24 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/unaltra-notte-violenta-e-silenziosa/",
+        "rating": 2.0,
+        "reviewCount": 3,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
     {
-      "id": "14",
+      "id": "9",
       "title": "BUDDY",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95690",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/95690",
       "duration": "1h 36m",
       "tags": [
         "14+"
       ],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95690"
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95690"
       },
       "genres": [
         "Commedia",
@@ -2056,7 +1434,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95690/18b69147-666f-4aba-9c7a-074cd30280f1#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/18b69147-666f-4aba-9c7a-074cd30280f1#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2067,7 +1445,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95690/fd6ddef7-1083-4ba5-9679-15c9ad4e7d55#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/fd6ddef7-1083-4ba5-9679-15c9ad4e7d55#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2078,7 +1456,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95690/71d0bfb1-b30d-46f4-abc8-9b8b6dc8ebe9#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/71d0bfb1-b30d-46f4-abc8-9b8b6dc8ebe9#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2089,7 +1467,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95690/e18ce50a-0f16-4a5c-83b7-b1a033939744#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/e18ce50a-0f16-4a5c-83b7-b1a033939744#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2099,7 +1477,472 @@
       "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
     },
     {
-      "id": "15",
+      "id": "10",
+      "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/92557/standard_638e102f-e18a-423c-8d41-077b7a0a3223.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/92557",
+      "duration": "3h 08m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/92557",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/111610"
+      },
+      "genres": [
+        "Avventura",
+        "Fantascienza",
+        "Azione"
+      ],
+      "director": "Francis Lawrence",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Joseph Zada, Ralph Fiennes, Jesse Plemons, Whitney Peak, Elle Fanning, Kieran...",
+      "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
+      "synopsis": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+      "shows": [
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/92557/a2dfa6de-8f7c-4cbf-a636-18d04a9cd37c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/92557/d8fcac66-5906-43c4-a8c0-cd8fffe36e4e#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/92557/2dd57d2f-40d3-4e1a-911d-cc7f839d5767#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/8e2880c8-9ac2-40fb-898a-9e5b9363d4c5#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/3c3d3cad-d3ad-4d7d-b629-e459fbaf16e9#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/1ace1302-8e45-4bca-a7c3-3a52868e872c#theater-init"
+            }
+          ],
+          "venue": "unical"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-17T02:44:49.876541+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/hunger-games-lalba-sulla-mietitura/",
+        "rating": 3.14,
+        "ratingCount": 14,
+        "reviewCount": 7,
+        "criticsRating": 2.29,
+        "audienceRating": 4.14,
+        "releaseDateIT": "2026-11-19",
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
+      },
+      "releaseDateIT": "2026-11-19"
+    },
+    {
+      "id": "11",
+      "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/96682",
+      "duration": "1h 44m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/96682",
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/116560"
+      },
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "director": "장성호",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Oscar Isaac, Kenneth Branagh, Uma Thurman, Pierce Brosnan, Roman Griffin Davi...",
+      "trailer": "https://www.youtube.com/watch?v=XevRk94SJss",
+      "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
+      "shows": [
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/96682/687e08e6-0c72-4b0d-a1a0-f90ff2708b74#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/96682/d96f7424-10a9-4dab-95c2-918c0b136593#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/96682/bda87491-44ef-4cb0-8e41-701a84d63551#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/0ce14708-f87b-4c7b-a100-c8473f8f1c38#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/a9161874-6af3-489b-8b7b-a4e87df99a83#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/0032824c-b12a-4f30-af5e-7befcb717221#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/1e0878c9-c397-4071-96e8-6814039a3843#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "08/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
+    },
+    {
+      "id": "12",
+      "title": "SHREK - 25° ANNIVERSARIO",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/97208",
+      "duration": "1h 30m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/97208"
+      },
+      "genres": [
+        "Animazione"
+      ],
+      "director": "A. Adamson, V. Jenson",
+      "year": "2001",
+      "language": "Italiano",
+      "cast": "",
+      "trailer": "",
+      "synopsis": "RACCONTA LA STORIA DI SHREK, UN GROSSO ORCO VERDE CHE VIVE BEATAMENTE IN SOLITUDINE NELLA SUA PALUDE.",
+      "shows": [
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/97208/8e673583-9cdf-43eb-be88-8f277a142c5c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/97208/a1b899fb-189b-4a5f-a0d3-672a0dbf92c5#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/97208/612b708d-cef6-44ef-aa09-d346e31a96ed#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
+    },
+    {
+      "id": "13",
+      "title": "HEXE: IL REGNO DELLE STREGHE",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/95592",
+      "duration": "1h 49m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95592",
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113988",
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+      },
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Fantasy",
+        "Famiglia"
+      ],
+      "director": "Jason Hand, ฝน วีระสุนทร",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Tracey Ullman,...",
+      "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo",
+      "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+      "shows": [
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "17:15",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/77436022-a649-4840-86b7-3c41e250b14a#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "17:15",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/dbfb9e49-8a0d-49f0-81fb-e5428c7d6cdc#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "17:15",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/129357c1-c95a-4116-a79a-e3790d9dd649#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-23T19:45:17.011401+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/hexe-il-regno-delle-streghe/",
+        "rating": 2.96,
+        "ratingCount": 9,
+        "reviewCount": 7,
+        "criticsRating": 2.92,
+        "releaseDateIT": "2026-11-26",
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
+      },
+      "releaseDateIT": "2026-11-26"
+    },
+    {
+      "id": "14",
       "title": "DUNE - PARTE TRE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
       "url": "https://zumpano.andromeda.18tickets.it/film/76088",
@@ -2138,59 +1981,12 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
     {
-      "id": "16",
-      "title": "IL FUOCO CHE TI PORTI DENTRO",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/112204/standard_69bd59cf-96e2-43ec-ab96-a23aa6c81612.jpg",
-      "url": "https://citrigno.cosenzacinema.18tickets.it/film/112204",
-      "duration": "1h 43m",
-      "tags": [],
-      "venueUrls": {
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/112204"
-      },
-      "genres": [
-        "Drammatico"
-      ],
-      "director": "Edoardo De Angelis",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "V. Scalera, L. Musella, E. Radonicich",
-      "trailer": "https://www.youtube.com/watch?v=wkL5lY_Jm0Y",
-      "synopsis": "LEI ARRIVA PER NATALE E CIÒ CHE DOVREBBE ESSERE UN INCONTRO FAMILIARE DIVENTA RAPIDAMENTE UN CAMPO DI BATTAGLIA EMOTIVO, COMICO E FEROCE.",
-      "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/112204/6156056b-f552-48c2-b485-fb4bca6a70e6#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-17T02:44:49.876541+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/il-fuoco-che-ti-porti-dentro/",
-        "rating": 3.29,
-        "ratingCount": 22,
-        "reviewCount": 17,
-        "criticsRating": 3.25,
-        "audienceRating": 2.62,
-        "releaseDateIT": "2026-11-19",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
-      },
-      "releaseDateIT": "2026-11-19"
-    },
-    {
-      "id": "17",
+      "id": "15",
       "title": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116561/standard_9d5001db-6c7d-4f80-b405-c6dc96ba30d2.jpg",
       "url": "https://citrigno.cosenzacinema.18tickets.it/film/116561",
@@ -2302,7 +2098,7 @@
       "firstSeenAt": "2026-12-02T13:30:21.542631+00:00"
     },
     {
-      "id": "18",
+      "id": "16",
       "title": "ROCKY 4K - 50° ANNIVERSARIO",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
       "url": "https://citrigno.cosenzacinema.18tickets.it/film/116593",
@@ -2403,53 +2199,7 @@
       "firstSeenAt": "2026-12-02T13:30:21.542631+00:00"
     },
     {
-      "id": "19",
-      "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114118/standard_e3152c6d-01a8-471e-8ccb-084340d6eb5a.jpg",
-      "url": "https://unical.cosenzacinema.18tickets.it/film/114118",
-      "duration": "1h 24m",
-      "tags": [],
-      "venueUrls": {
-        "unical": "https://unical.cosenzacinema.18tickets.it/film/114118"
-      },
-      "genres": [
-        "Documentario"
-      ],
-      "director": "Dario Zonta, Carlo Zoratti",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Jovanotti",
-      "trailer": "https://www.youtube.com/watch?v=hhiOb7r34u4",
-      "synopsis": "IL PRIMO DOCUFILM DEDICATO A JOVANOTTI, UN ARTISTA CHE HA SAPUTO ATTRAVERSARE EPOCHE E GENERAZIONI SENZA MAI SMETTERE DI REINVENTARSI.",
-      "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "21:30",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/114118/01d88cc3-dbc1-4cf2-9288-27fa5a6718c1#theater-init"
-            }
-          ],
-          "venue": "unical"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-23T19:45:17.011401+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/lorenzo-lincredibile-avventura-di-jovanotti/",
-        "rating": 3.17,
-        "ratingCount": 6,
-        "reviewCount": 4,
-        "criticsRating": 3.33,
-        "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
-      },
-      "releaseDateIT": "2026-11-26"
-    },
-    {
-      "id": "20",
+      "id": "17",
       "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
       "url": "https://unical.cosenzacinema.18tickets.it/film/114085",
@@ -2517,7 +2267,7 @@
       "firstSeenAt": "2026-11-24T04:35:01.124406+00:00"
     },
     {
-      "id": "21",
+      "id": "18",
       "title": "KIKI - CONSEGNE A DOMICILIO (KIKI'S DELIVERY SERVICE)",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116329/standard_c2587a84-5195-494c-a228-ebfeb9899f30.jpg",
       "url": "https://unical.cosenzacinema.18tickets.it/film/116329",
@@ -2581,13 +2331,204 @@
             }
           ],
           "venue": "unical"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/116329/c018b324-144c-4c42-a269-b152b23372cb#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "08/12/2026",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/116329/713f7b6c-5ab5-4e20-82b8-b204de357f16#theater-init"
+            }
+          ],
+          "venue": "unical"
         }
       ],
       "announcedDates": [],
       "firstSeenAt": "2026-12-02T13:30:21.542631+00:00"
     },
     {
-      "id": "22",
+      "id": "19",
+      "title": "DETECTIVE CONAN : L'ANGELO RIBELLE DELL'AUTOSTRADA",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/117088/standard_9f875225-a785-467b-90aa-a325dbc3692d.jpg",
+      "url": "https://unical.cosenzacinema.18tickets.it/film/117088",
+      "duration": "1h 49m",
+      "tags": [],
+      "venueUrls": {
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/117088"
+      },
+      "genres": [
+        "Animazione",
+        "Azione",
+        "Crime",
+        "Mistero"
+      ],
+      "director": "蓮井隆弘",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Minami Takayama, Miyuki Sawashiro, Wakana Yamazaki, Akio ōtsuka, Rikiya Koyam...",
+      "trailer": "https://www.youtube.com/watch?v=DAVJV71ffS0",
+      "synopsis": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
+      "shows": [
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/117088/a0390011-e4bd-440a-a300-2eb959ec2f3e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "08/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/117088/3887f060-c656-465c-8dc3-10df8e5208ed#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "09/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/117088/899ae433-c979-4eb7-9462-622c26ce1ba4#theater-init"
+            }
+          ],
+          "venue": "unical"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-03T17:46:01.549300+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/detective-conan-langelo-ribelle-dellautostrada/",
+        "releaseDateIT": "2026-12-07",
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
+      },
+      "releaseDateIT": "2026-12-07"
+    },
+    {
+      "id": "20",
+      "title": "SHREK - 25ESIMO ANNIVERSARIO",
+      "poster": "https://cdn.cinemagarden.net/SHREK%20-%2025.jpg",
+      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
+      "duration": "",
+      "tags": [],
+      "venueUrls": {
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+      },
+      "genres": [],
+      "director": "",
+      "year": "",
+      "language": "",
+      "cast": "",
+      "trailer": "",
+      "synopsis": "",
+      "shows": [
+        {
+          "date": "03/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            },
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "04/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            },
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            },
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "06/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            },
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            },
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-03T17:46:01.549300+00:00"
+    },
+    {
+      "id": "21",
       "title": "SE DOMANI NON TORNO",
       "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
       "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961",
@@ -2606,17 +2547,6 @@
       "trailer": "https://www.youtube.com/watch?v=M4T73uO9VxQ",
       "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
       "shows": [
-        {
-          "date": "02/12/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
         {
           "date": "03/12/2026",
           "shows": [
@@ -2660,6 +2590,17 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "20:20",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -2667,81 +2608,18 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/se-domani-non-torno/",
-        "rating": 3.25,
-        "ratingCount": 29,
+        "rating": 3.24,
+        "ratingCount": 30,
         "reviewCount": 12,
         "criticsRating": 2.82,
-        "audienceRating": 3.93,
+        "audienceRating": 3.89,
         "releaseDateIT": "2026-11-05",
-        "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+        "checkedAt": "2026-12-03T17:46:01.549671+00:00"
       },
       "releaseDateIT": "2026-11-05"
     }
   ],
   "comingSoon": [
-    {
-      "title": "BEHEMOTH!UNA VITA DA RICOMPORRE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96683/standard_1c0d9eaf-9a2e-45b3-9bda-498801882501.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96683",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96682",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "KIKI CONSEGNE A DOMICILIO 4K (RIED. 2026)",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96681/standard_4a045c4f-df4c-4fcd-9a81-2910ff564c40.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96681",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "LEI CHE BRILLA NELLA BATTAGLIA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96686/standard_645319ab-56b7-4934-9a58-b18d7e7f61ba.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96686",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95723/standard_de68eba4-c40e-4a68-901a-9eed823342ce.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95723",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "SHREK - 25° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/97208",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "UN'ALTRA NOTTE VIOLENTA E SILENZIOSA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96684/standard_6be1078f-9ebe-44e6-af75-f93f3b172c1f.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96684",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-03"
-    },
     {
       "title": "SUCCEDERA' QUESTA NOTTE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95625/standard_d866cc9a-fbc1-47cd-bdd4-be56c14dc713.jpg",
@@ -2851,24 +2729,6 @@
       "localDate": "2026-12-16"
     },
     {
-      "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
-      "url": "https://citrigno.cosenzacinema.18tickets.it/film/114085",
-      "venue": "citrigno",
-      "source": "https://citrigno.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Citrigno",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "SUCCEDERA' QUESTA NOTTE",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116263/standard_2f7e87b5-b66e-4a7a-94f5-cf964ba83b7d.jpg",
-      "url": "https://citrigno.cosenzacinema.18tickets.it/film/116263",
-      "venue": "citrigno",
-      "source": "https://citrigno.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Citrigno",
-      "localDate": "2026-12-03"
-    },
-    {
       "title": "ROCKY 4K - 50° ANNIVERSARIO",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
       "url": "https://citrigno.cosenzacinema.18tickets.it/film/116593",
@@ -2887,24 +2747,6 @@
       "localDate": "2026-12-15"
     },
     {
-      "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
-      "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/114085",
-      "venue": "cinema-teatro-italia",
-      "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Cinema Teatro Italia A. Tieri",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "SUCCEDERA' QUESTA NOTTE",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116263/standard_2f7e87b5-b66e-4a7a-94f5-cf964ba83b7d.jpg",
-      "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263",
-      "venue": "cinema-teatro-italia",
-      "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Cinema Teatro Italia A. Tieri",
-      "localDate": "2026-12-03"
-    },
-    {
       "title": "ROCKY 4K - 50° ANNIVERSARIO",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
       "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116593",
@@ -2921,24 +2763,6 @@
       "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
       "sourceName": "Cinema Teatro Italia A. Tieri",
       "localDate": "2026-12-15"
-    },
-    {
-      "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/114085/standard_dc22895a-9448-4de3-bc12-a295973ae399.jpg",
-      "url": "https://unical.cosenzacinema.18tickets.it/film/114085",
-      "venue": "unical",
-      "source": "https://unical.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Unical Cinema",
-      "localDate": "2026-12-03"
-    },
-    {
-      "title": "SUCCEDERA' QUESTA NOTTE",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116263/standard_2f7e87b5-b66e-4a7a-94f5-cf964ba83b7d.jpg",
-      "url": "https://unical.cosenzacinema.18tickets.it/film/116263",
-      "venue": "unical",
-      "source": "https://unical.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Unical Cinema",
-      "localDate": "2026-12-03"
     },
     {
       "title": "ROCKY 4K - 50° ANNIVERSARIO",
@@ -2992,6 +2816,12 @@
     }
   ],
   "warnings": [
+    {
+      "type": "carried-over",
+      "venue": "cinema-teatro-italia",
+      "date": "03/12/2026",
+      "title": "SUCCEDERA' QUESTA NOTTE"
+    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",

@@ -1,7 +1,7 @@
 {
   "avengersdoomsday:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -19,15 +19,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/se-domani-non-torno/",
-      "rating": 3.25,
-      "ratingCount": 29,
+      "rating": 3.24,
+      "ratingCount": 30,
       "reviewCount": 12,
       "criticsRating": 2.82,
-      "audienceRating": 3.93,
+      "audienceRating": 3.89,
       "releaseDateIT": "2026-11-05",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "unweekendartificiale:2026": {
     "data": {
@@ -109,9 +109,9 @@
       "criticsRating": 3.0,
       "audienceRating": 3.9,
       "releaseDateIT": "2026-11-12",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "lastoriainfinitaried:1984": {
     "data": {
@@ -144,9 +144,9 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -180,15 +180,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/hunger-games-lalba-sulla-mietitura/",
-      "rating": 3.15,
-      "ratingCount": 13,
+      "rating": 3.14,
+      "ratingCount": 14,
       "reviewCount": 7,
       "criticsRating": 2.29,
-      "audienceRating": 4.17,
+      "audienceRating": 4.14,
       "releaseDateIT": "2026-11-19",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "ilfuocochetiportidentro:2026": {
     "data": {
@@ -261,36 +261,36 @@
       "reviewCount": 6,
       "criticsRating": 2.7,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "hexeilregnodellestreghe:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/hexe-il-regno-delle-streghe/",
-      "rating": 2.95,
-      "ratingCount": 7,
-      "reviewCount": 6,
-      "criticsRating": 2.9,
+      "rating": 2.96,
+      "ratingCount": 9,
+      "reviewCount": 7,
+      "criticsRating": 2.92,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "lanottedellefragole:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/la-notte-delle-fragole/",
-      "rating": 3.11,
-      "ratingCount": 21,
+      "rating": 3.14,
+      "ratingCount": 22,
       "reviewCount": 8,
       "criticsRating": 2.64,
-      "audienceRating": 3.69,
+      "audienceRating": 3.79,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "lorenzolincredibileavventuradijovanotti:2026": {
     "data": {
@@ -307,7 +307,7 @@
   },
   "spidermanbrandnewdayvo:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "kenilguerrieroilfilm40anniversariovo:1986": {
     "data": {},
@@ -349,7 +349,7 @@
   },
   "spidermanbrandnewbrandnewday:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "kenilguerrieroilfilm40anniversario:1986": {
     "data": {},
@@ -357,51 +357,66 @@
   },
   "shrek25anniversario:2001": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "ilredeirelapiugrandestoriamairaccontata:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "succederaquestanotte:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-      "rating": 4.13,
-      "reviewCount": 10,
-      "criticsRating": 4.25,
+      "rating": 4.08,
+      "reviewCount": 11,
+      "criticsRating": 4.15,
       "releaseDateIT": "2026-12-03",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "behemothunavitadaricomporre:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "unaltranotteviolentaesilenziosa:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/unaltra-notte-violenta-e-silenziosa/",
+      "rating": 2.0,
+      "reviewCount": 3,
       "releaseDateIT": "2026-12-03",
-      "checkedAt": "2026-12-02T13:30:21.543046+00:00"
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
     },
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "buddy:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "novembre1963lassassiniodijfkennedy:2026": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "rocky4k50anniversario:1976": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   },
   "kikiconsegneadomiciliokikisdeliveryservice:1989": {
     "data": {},
-    "retryAt": "2026-12-03T13:30:21.543046+00:00"
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
+  },
+  "detectiveconanlangeloribelledellautostrada:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/detective-conan-langelo-ribelle-dellautostrada/",
+      "releaseDateIT": "2026-12-07",
+      "checkedAt": "2026-12-03T17:46:01.549671+00:00"
+    },
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
+  },
+  "shrek25esimoanniversario:": {
+    "data": {},
+    "retryAt": "2026-12-04T17:46:01.549671+00:00"
   }
 }
