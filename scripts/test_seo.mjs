@@ -97,6 +97,8 @@ for (const url of urls) {
   }
   for (const match of html.matchAll(/<a\b[^>]*href="([^"]+)"/g)) {
     const link = new URL(decode(match[1]), url);
+    // /archivio rimanda alle schede «Non più in sala»: sono noindex e fuori sitemap per scelta.
+    if (path === '/archivio' && link.pathname.startsWith('/film/')) continue;
     if (link.origin === origin && !link.search && link.pathname !== '/evento.ics') internalLinks.add(link.pathname);
   }
   console.log(`SEO SSR OK ${path}`);

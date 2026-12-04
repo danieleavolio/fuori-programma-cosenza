@@ -29,6 +29,7 @@ export const GET: RequestHandler = () => {
     // La pagina del calendario cambia solo con il codice: niente lastmod inventato.
     { path: '/calendario' },
     { path: '/maratona', lastmod: siteChanged },
+    { path: '/archivio', lastmod: siteChanged },
     ...venues.map((venue) => ({ path: cinemaPath(venue), lastmod: venueChanged(venue.id) })),
     ...movies.map((movie) => ({ path: filmPath(movie), lastmod: filmChanged.get(movie.id), poster: movie.poster, title: movie.title }))
   ];

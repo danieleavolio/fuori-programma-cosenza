@@ -2140,6 +2140,10 @@ function setMovieCardExpanded(card, expanded, trigger) {
   const panel = card.querySelector('.movie-full-schedule-panel');
   if (!panel) return;
   if (expanded) cardOpeners.set(card, trigger);
+  // Chiudendo la scheda la pagina si accorcia: senza un ancoraggio il browser
+  // lascia lo scroll dov'era e si finisce su altri film, oppure si risale in
+  // cima alla scheda. «Vedi sale e orari» prende il posto di «Chiudi scheda».
+  const anchorTop = !expanded && trigger ? trigger.getBoundingClientRect().top : null;
   const apply = () => {
     card.classList.toggle('is-expanded', expanded);
     panel.hidden = !expanded;
@@ -2152,6 +2156,10 @@ function setMovieCardExpanded(card, expanded, trigger) {
     toggle.querySelector('.cue-chevron').classList.toggle('is-rotated', expanded);
     if (expanded) expandedMovies.add(card.dataset.cardKey);
     else expandedMovies.delete(card.dataset.cardKey);
+    if (anchorTop !== null) {
+      const delta = toggle.getBoundingClientRect().top - anchorTop;
+      if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: 'instant' });
+    }
   };
   const reveal = () => {
     if (expanded) {
@@ -2160,10 +2168,6 @@ function setMovieCardExpanded(card, expanded, trigger) {
     } else {
       const opener = cardOpeners.get(card) || card.querySelector('.schedule-toggle');
       opener.focus({ preventScroll: true });
-      const rect = card.getBoundingClientRect();
-      if (rect.top < $('.masthead').getBoundingClientRect().bottom || rect.bottom > innerHeight) {
-        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
     }
   };
   const transition = withViewTransition(apply);

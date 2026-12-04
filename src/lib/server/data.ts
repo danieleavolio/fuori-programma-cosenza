@@ -131,6 +131,50 @@ export function lookupArchive(slug: string, today = romeDateISO()): ArchiveLooku
   return { kind: 'ended', film, slug };
 }
 
+export type PastFilm = ArchivedFilm & { slug: string; gone: boolean };
+
+/**
+ * Film che non sono più in sala, dal più recente. Le schede vecchie senza anno
+ * (es. e-andata-cosi-15, -16, -20) descrivono lo stesso film: si uniscono in
+ * una sola voce, con il periodo che le copre tutte.
+ */
+export function pastFilms(today = romeDateISO()): PastFilm[] {
+  const decode = (value: string) => value.replace(/&(?:r|l)squo;|&#0*39;/g, '’');
+  const groups = new Map<string, PastFilm>();
+  const titleKey = (title: string) => slugify(decode(title));
+  const yearTitles = new Set(Object.values(archive).filter((film) => film.year).map((film) => titleKey(film.title)));
+  for (const [slug, original] of Object.entries(archive)) {
+    if (!original.lastDate || original.lastDate >= today) continue;
+    const lookup = lookupArchive(slug, today);
+    if (lookup.kind !== 'ended' && lookup.kind !== 'gone') continue;
+    const film = { ...original, title: decode(original.title) };
+    // Una scheda senza anno è la stessa di quella con anno e titolo uguale.
+    if (!film.year && yearTitles.has(titleKey(film.title))) continue;
+    const key = `${titleKey(film.title)}|${film.year || ''}`;
+    const current = groups.get(key);
+    if (!current) {
+      groups.set(key, { ...film, slug, gone: lookup.kind === 'gone' });
+      continue;
+    }
+    current.firstDate = film.firstDate < current.firstDate ? film.firstDate : current.firstDate;
+    current.venues = [...new Set([...current.venues, ...film.venues])];
+    if (film.lastDate > current.lastDate) {
+      current.lastDate = film.lastDate;
+      current.slug = slug;
+      current.gone = lookup.kind === 'gone';
+    }
+    for (const field of ['poster', 'director', 'duration', 'synopsis', 'year'] as const) {
+      if (!current[field] && film[field]) current[field] = film[field] as never;
+    }
+  }
+  return [...groups.values()].sort((a, b) => b.lastDate.localeCompare(a.lastDate) || a.title.localeCompare(b.title, 'it'));
+}
+
+/** Locandina di un film dell'archivio: la versione ottimizzata, se esiste. */
+export function archivePoster(poster?: string): string | undefined {
+  return poster ? posterVariants[poster] || poster : undefined;
+}
+
 export function cinemaPath(venue: Venue): string {
   return `/cinema/${venue.id}`;
 }

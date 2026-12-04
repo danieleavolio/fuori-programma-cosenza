@@ -52,7 +52,7 @@ assert.equal(sitemap.response.status, 200);
 assert.match(sitemap.text, /<urlset/);
 assert.match(sitemap.text, /xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1"/);
 assert.match(sitemap.text, /<image:image><image:loc>https?:\/\/[^<]+<\/image:loc>/);
-for (const path of ['/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona']) {
+for (const path of ['/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio']) {
   assert.match(sitemap.text, new RegExp(`<loc>[^<]*${path}</loc>`), path);
 }
 const filmSlug = sitemap.text.match(/<loc>[^<]*?(\/film\/[^<]+)<\/loc>/)?.[1];
@@ -60,7 +60,7 @@ const cinemaSlug = sitemap.text.match(/<loc>[^<]*?(\/cinema\/[^<]+)<\/loc>/)?.[1
 assert.ok(filmSlug);
 assert.ok(cinemaSlug);
 
-for (const path of [filmSlug, cinemaSlug, '/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona']) {
+for (const path of [filmSlug, cinemaSlug, '/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio']) {
   const page = await get(path);
   assert.equal(page.response.status, 200, `${path} should render`);
   assert.match(page.text, /rel="canonical"/);
