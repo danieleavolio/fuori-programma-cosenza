@@ -519,32 +519,6 @@
     "sequence": 0,
     "modified": "20261203T221602Z"
   },
-  "a9da44df8ddba61409e973502f95f949@fuori-programma-cosenza": {
-    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-03T21:15:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97274/492439bd-80cf-4932-9d66-15bcdc56678c#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261130T204533Z"
-  },
-  "e3be5f38677dd50d02f6a634dac4841d@fuori-programma-cosenza": {
-    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T21:00:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T174647Z"
-  },
   "8390137383954b05e2f7853d086a44ca@fuori-programma-cosenza": {
     "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
     "venueId": "garden",
@@ -596,6 +570,19 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261203T174647Z"
+  },
+  "29e0254b84da5ca531f88a1d9c7b86a3@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T21:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
   },
   "cd2be94a296e6bec1617853fa658832f@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -1047,10 +1034,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261203T174647Z"
+    "sequence": 2,
+    "modified": "20261204T100527Z"
   },
   "56ad0c37484677476ae59cf0a210a437@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1060,10 +1047,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261203T174647Z"
+    "sequence": 2,
+    "modified": "20261204T100527Z"
   },
   "ec7f663d9a0ce80ea68a14865f40a547@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1073,10 +1060,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261203T174647Z"
+    "sequence": 2,
+    "modified": "20261204T100527Z"
   },
   "4f6e820b6f7f0faa0d0c41e0a1cf67dc@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1086,10 +1073,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/9d58bae5-df38-488a-add4-cece343ecabb#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/9d58bae5-df38-488a-add4-cece343ecabb#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261204T100527Z"
   },
   "cb2b9825e7d94ffd7e9464604215732b@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1099,10 +1086,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/b668f598-3af8-4e64-a4fc-d5e18e80ca6b#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/b668f598-3af8-4e64-a4fc-d5e18e80ca6b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261204T100527Z"
   },
   "467bf2af8d2892b34451a691e8bb5d56@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1112,10 +1099,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init",
+    "url": "https://zumpano.andromeda.18tickets.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261204T100527Z"
   },
   "6317bd848368acd0d2abf544e5f94979@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1155,19 +1142,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261202T133104Z"
-  },
-  "f9a5fd3941ac117456b5574c4e65e3f2@fuori-programma-cosenza": {
-    "title": "HEXE: IL REGNO DELLE STREGHE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T16:30:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 109,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27183",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261203T221602Z"
   },
   "bfcfe5964c51e6a1916a6b1beb43945f@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1259,6 +1233,32 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261203T174647Z"
+  },
+  "6aec66641295b5ffa7149cdcbc77fb29@fuori-programma-cosenza": {
+    "title": "HEXE: IL REGNO DELLE STREGHE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T16:30:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 109,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "e8ffec8ad8f8567b8bf214830b4568fa@fuori-programma-cosenza": {
+    "title": "HEXE: IL REGNO DELLE STREGHE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T18:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 109,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
   },
   "3a6d656dce435fb1db577501d924b5bf@fuori-programma-cosenza": {
     "title": "SUCCEDERA' QUESTA NOTTE",
@@ -1607,32 +1607,6 @@
     "location": "Piazza Giovanni Amendola, Cosenza (CS)",
     "minutes": 103,
     "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/10f240a8-728a-4f9a-9164-ba5ce0eec446#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
-  "557a144f878338bf4a44d614a9f04549@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-03T16:30:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 103,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/29f20715-bc3e-46ee-8105-650fd670d5bb#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
-  "f057acbf21847cdc2d4d09e6b0668db6@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-03T18:20:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 103,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5bcfe39a-a1f5-478a-b35e-33eb3d46d917#theater-init",
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261202T133104Z"
@@ -2027,58 +2001,6 @@
     "sequence": 0,
     "modified": "20261202T133104Z"
   },
-  "865c6456b4a2d487dfb6d866a62cd084@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-03T20:30:00",
-    "room": "Sala 2",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 91,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/43649b5f-93d0-4e1a-8dd4-d4d29e198690#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
-  "045090b62b36c2b29965f92fb5a79e15@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-03T22:15:00",
-    "room": "Sala 2",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 91,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/072be7d5-f43d-44a5-b8d0-258adef9fd89#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
-  "4fcc59d5f14b1289b49394f098b075b5@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T18:30:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
-  "2c5737659ae0831cb32030cb0a9380bf@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T22:15:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
   "3dcef8184664c660b72e44c16cd36b5c@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
     "venueId": "garden",
@@ -2183,6 +2105,32 @@
     "sequence": 0,
     "modified": "20261203T174647Z"
   },
+  "4ba995a1f16f3a17989cd5bd3cfa004f@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T18:30:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "37a0971ab3657602b8a89232e38eec21@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T22:15:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
   "c9988b78c7749aa530d9b281a4881016@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
     "venueId": "andromeda-river",
@@ -2260,19 +2208,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261203T221602Z"
-  },
-  "88c170262a8c6b0123b500d8b29a2916@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T16:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 118,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261203T174647Z"
   },
   "beef1d6a061f01344e2fd825e2ec4e60@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2364,6 +2299,32 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261203T174647Z"
+  },
+  "bcb45c54489cba7d22c7c63292b556f1@fuori-programma-cosenza": {
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T16:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 118,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "743b59bfeaa716d8682d52ed3638807b@fuori-programma-cosenza": {
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T22:00:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 118,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
   },
   "42f6b94fa0b45a233bb88379386a2dce@fuori-programma-cosenza": {
     "title": "BEHEMOTH!UNA VITA DA RICOMPORRE",
@@ -3015,19 +2976,6 @@
     "sequence": 0,
     "modified": "20261203T221602Z"
   },
-  "e6c28b0f362ffc6c2d8a6c36ad67dbbd@fuori-programma-cosenza": {
-    "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-03T20:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 140,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/114085/d5651c98-d90f-43ed-8d33-8c24b74be547#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261124T043527Z"
-  },
   "2c593d4eb8aa9c72c39e74c670e30fb2@fuori-programma-cosenza": {
     "title": "KIKI - CONSEGNE A DOMICILIO (KIKI'S DELIVERY SERVICE)",
     "venueId": "unical",
@@ -3132,19 +3080,6 @@
     "sequence": 0,
     "modified": "20261203T174647Z"
   },
-  "40ad80d966eee6e48c84aba593b2708d@fuori-programma-cosenza": {
-    "title": "SHREK - 25ESIMO ANNIVERSARIO",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-03T19:00:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T174647Z"
-  },
   "cbc2b2bbf51726fd8e42099bb8fef1dc@fuori-programma-cosenza": {
     "title": "SHREK - 25ESIMO ANNIVERSARIO",
     "venueId": "garden",
@@ -3197,18 +3132,18 @@
     "sequence": 0,
     "modified": "20261203T174647Z"
   },
-  "8e1bbb93b9645eb3ab0e2ea06eebe3ba@fuori-programma-cosenza": {
-    "title": "SE DOMANI NON TORNO",
+  "dfd03850a092512efd11f078bd6379ce@fuori-programma-cosenza": {
+    "title": "SHREK - 25ESIMO ANNIVERSARIO",
     "venueId": "garden",
     "venue": "Garden",
-    "start": "2026-12-03T20:20:00",
-    "room": "Sala B",
+    "start": "2026-12-08T19:00:00",
+    "room": "Sala A",
     "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 106,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961",
+    "minutes": 0,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
     "status": "CONFIRMED",
     "sequence": 0,
-    "modified": "20261202T182848Z"
+    "modified": "20261204T100527Z"
   },
   "7319d0801e516ae098ea92b78fe0d605@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO",
@@ -3261,6 +3196,188 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261203T174647Z"
+  },
+  "f13f9029672c1170f182e34164d348ed@fuori-programma-cosenza": {
+    "title": "SE DOMANI NON TORNO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T20:20:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 106,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "a9da44df8ddba61409e973502f95f949@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-03T21:15:00",
+    "room": "Sala 1",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 140,
+    "url": "https://zumpano.andromeda.18tickets.it/film/97274/492439bd-80cf-4932-9d66-15bcdc56678c#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261130T204533Z"
+  },
+  "e3be5f38677dd50d02f6a634dac4841d@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T21:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261203T174647Z"
+  },
+  "f9a5fd3941ac117456b5574c4e65e3f2@fuori-programma-cosenza": {
+    "title": "HEXE: IL REGNO DELLE STREGHE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T16:30:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 109,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27183",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261203T221602Z"
+  },
+  "557a144f878338bf4a44d614a9f04549@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-03T16:30:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 103,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/29f20715-bc3e-46ee-8105-650fd670d5bb#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "f057acbf21847cdc2d4d09e6b0668db6@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-03T18:20:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 103,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5bcfe39a-a1f5-478a-b35e-33eb3d46d917#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "865c6456b4a2d487dfb6d866a62cd084@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "citrigno",
+    "venue": "Citrigno",
+    "start": "2026-12-03T20:30:00",
+    "room": "Sala 2",
+    "location": "Via Adige 13, Cosenza (CS)",
+    "minutes": 91,
+    "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/43649b5f-93d0-4e1a-8dd4-d4d29e198690#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "045090b62b36c2b29965f92fb5a79e15@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "citrigno",
+    "venue": "Citrigno",
+    "start": "2026-12-03T22:15:00",
+    "room": "Sala 2",
+    "location": "Via Adige 13, Cosenza (CS)",
+    "minutes": 91,
+    "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/072be7d5-f43d-44a5-b8d0-258adef9fd89#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "4fcc59d5f14b1289b49394f098b075b5@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T18:30:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "2c5737659ae0831cb32030cb0a9380bf@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T22:15:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "88c170262a8c6b0123b500d8b29a2916@fuori-programma-cosenza": {
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T16:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 118,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261203T174647Z"
+  },
+  "e6c28b0f362ffc6c2d8a6c36ad67dbbd@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: BRAND NEW DAY - V. O.",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-03T20:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 140,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/114085/d5651c98-d90f-43ed-8d33-8c24b74be547#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261124T043527Z"
+  },
+  "40ad80d966eee6e48c84aba593b2708d@fuori-programma-cosenza": {
+    "title": "SHREK - 25ESIMO ANNIVERSARIO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T19:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 0,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261203T174647Z"
+  },
+  "8e1bbb93b9645eb3ab0e2ea06eebe3ba@fuori-programma-cosenza": {
+    "title": "SE DOMANI NON TORNO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-03T20:20:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 106,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T182848Z"
   },
   "f6d029f6b1eb24ea044191e68cc1a3e2@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",

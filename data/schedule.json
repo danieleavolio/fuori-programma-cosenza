@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:16:01.904358+00:00",
+  "updatedAt": "2026-12-04T10:05:26.836037+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -405,28 +405,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97274/492439bd-80cf-4932-9d66-15bcdc56678c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "21:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -461,6 +439,17 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "21:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "21:00",
@@ -978,11 +967,11 @@
       "id": "7",
       "title": "HEXE: IL REGNO DELLE STREGHE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/95592",
+      "url": "https://zumpano.andromeda.18tickets.it/film/95592",
       "duration": "1h 49m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95592",
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95592",
         "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113988",
         "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27183"
       },
@@ -1006,7 +995,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/c2e6d89a-f87c-4847-b2e2-ec7652f89f99#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1017,7 +1006,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/28e594b8-1b28-4778-b07b-f86a91b1346c#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1028,7 +1017,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/60276888-9e72-48b0-9780-c779e0a81067#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1039,7 +1028,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/9d58bae5-df38-488a-add4-cece343ecabb#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/9d58bae5-df38-488a-add4-cece343ecabb#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1050,7 +1039,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/b668f598-3af8-4e64-a4fc-d5e18e80ca6b#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/b668f598-3af8-4e64-a4fc-d5e18e80ca6b#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1061,7 +1050,7 @@
             {
               "time": "17:00",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1100,17 +1089,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27183"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -1155,6 +1133,22 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            },
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "16:30",
@@ -1392,22 +1386,6 @@
               "time": "22:00",
               "room": "",
               "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/10f240a8-728a-4f9a-9164-ba5ce0eec446#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/29f20715-bc3e-46ee-8105-650fd670d5bb#theater-init"
-            },
-            {
-              "time": "18:20",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5bcfe39a-a1f5-478a-b35e-33eb3d46d917#theater-init"
             }
           ],
           "venue": "cinema-teatro-italia"
@@ -1665,38 +1643,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "20:30",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/43649b5f-93d0-4e1a-8dd4-d4d29e198690#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/072be7d5-f43d-44a5-b8d0-258adef9fd89#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -1746,6 +1692,22 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "18:30",
@@ -1865,17 +1827,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -1920,6 +1871,22 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "16:30",
@@ -2658,17 +2625,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "20:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/114085/d5651c98-d90f-43ed-8d33-8c24b74be547#theater-init"
-            }
-          ],
-          "venue": "unical"
         }
       ],
       "announcedDates": [],
@@ -2841,17 +2797,6 @@
       "synopsis": "",
       "shows": [
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "19:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -2886,6 +2831,17 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "19:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "19:00",
@@ -2920,17 +2876,6 @@
       "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
       "shows": [
         {
-          "date": "03/12/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "04/12/2026",
           "shows": [
             {
@@ -2965,6 +2910,17 @@
         },
         {
           "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "20:20",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "08/12/2026",
           "shows": [
             {
               "time": "20:20",
@@ -3197,30 +3153,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "03/12/2026",
-      "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "citrigno",
-      "date": "03/12/2026",
-      "title": "LA NOTTE DELLE FRAGOLE"
-    },
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "03/12/2026",
-      "title": "SUCCEDERA' QUESTA NOTTE"
-    },
-    {
-      "type": "carried-over",
-      "venue": "unical",
-      "date": "03/12/2026",
-      "title": "SPIDER-MAN: BRAND NEW DAY - V. O."
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
