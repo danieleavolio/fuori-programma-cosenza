@@ -66,7 +66,7 @@
     <nav class="masthead-links" aria-label="Sezioni">
       <a class="top-link coming-soon-link" href="/prossimamente" aria-current={current('/prossimamente')}>Prossimamente</a>
       <a class="top-link" href="/maratona" aria-current={current('/maratona')}>Maratona</a>
-      <a class="top-link" href={isHome ? '#cinema' : '/#cinema'} data-sveltekit-reload={isHome ? undefined : true}>Sale</a>
+      <a class="top-link" href="/cinema" aria-current={current('/cinema')}>Cinema</a>
     </nav>
     <a class="fav-badge-btn history-btn" href="/archivio" aria-label="Film passati, non più in sala" title="Film passati" aria-current={current('/archivio')}>
       <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l3 2"></path></svg>
@@ -101,8 +101,36 @@
 </main>
 
 <footer>
-  <span class="footer-mark">fuori programma</span>
-  <a href="mailto:danieleavolio14@gmail.com?subject=Segnalazione%20Fuori%20Programma">Segnala un errore &rarr;</a>
+  <div class="footer-top">
+    <span class="footer-mark">fuori programma</span>
+    <a class="footer-report" href="mailto:danieleavolio14@gmail.com?subject=Segnalazione%20Fuori%20Programma">Segnala un errore &rarr;</a>
+  </div>
+  <nav class="footer-nav" aria-label="Guide e cinema">
+    <div>
+      <h2>Programmazione</h2>
+      <a href="/programmazione/oggi">Cinema oggi</a>
+      <a href="/programmazione/stasera">Cinema stasera</a>
+      <a href="/programmazione/weekend">Cinema nel weekend</a>
+      <a href="/prossimamente">Prossimamente</a>
+      <a href="/archivio">Film passati</a>
+    </div>
+    <div>
+      <h2>Cinema a Cosenza e Rende</h2>
+      <a href="/cinema">Tutti i cinema</a>
+      <a href="/cinema/cosenza">Cinema a Cosenza</a>
+      <a href="/cinema/rende">Cinema a Rende</a>
+      <a href="/cinema/citrigno">Cinema Citrigno</a>
+      <a href="/cinema/cinema-teatro-italia">Cinema Teatro Italia</a>
+    </div>
+    <div>
+      <h2>Altre sale</h2>
+      <a href="/cinema/garden">Cinema Garden, Rende</a>
+      <a href="/cinema/unical">Unical Cinema, Arcavacata</a>
+      <a href="/cinema/andromeda-river">Andromeda River, Zumpano</a>
+      <a href="/maratona">Maratona di film</a>
+      <a href="/calendario">Calendario dei cinema</a>
+    </div>
+  </nav>
 </footer>
 
 <style>
@@ -117,6 +145,15 @@
   :global(.masthead .masthead-actions .top-link[aria-current='page']) { color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); border-radius: 8px 8px 2px 2px; }
   :global(.masthead .masthead-actions .calendar-btn), :global(.masthead .masthead-actions .fav-badge-btn) { border-radius: 10px; }
   :global(.masthead .masthead-actions .history-btn[aria-current='page']) { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+  /* Footer: link interni alle guide e alle sale, in colonne sotto i titoli. */
+  :global(footer) { flex-direction: column; align-items: stretch; gap: 18px; padding-top: 24px; padding-bottom: 24px; }
+  :global(footer .footer-top) { display: flex; align-items: center; gap: 12px; }
+  :global(footer .footer-report) { min-height: 44px; display: inline-flex; align-items: center; margin-left: auto; font-size: 11px; font-weight: 700; }
+  :global(footer .footer-nav) { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px 24px; }
+  :global(footer .footer-nav div) { display: flex; flex-direction: column; gap: 2px; }
+  :global(footer .footer-nav h2) { margin: 0 0 4px; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  :global(footer .footer-nav a) { min-height: 32px; display: inline-flex; align-items: center; font-size: 13px; color: var(--ink); }
+  :global(footer .footer-nav a:hover) { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 1100px) {
     :global(.masthead .masthead-location), :global(.masthead .calendar-label) { display: none; }
   }
@@ -125,7 +162,7 @@
     :global(.masthead .masthead-links) { margin-right: 0; }
     :global(.masthead .masthead-actions .top-link) { padding: 7px 7px; }
     :global(.masthead .masthead-actions) { gap: 4px; }
-    :global(.masthead .masthead-links a[href$='#cinema']) { display: none; }
+    :global(.masthead .masthead-links a[href='/cinema']) { display: none; }
   }
   @media (max-width: 699px) {
     :global(.masthead .masthead-links) { margin-right: 0; }

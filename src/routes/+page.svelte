@@ -150,6 +150,10 @@
       </a>
     {/each}
   </div>
+  <p class="venue-guide-text">
+    Guida ai cinema di <a href="/cinema/cosenza">Cosenza</a> e <a href="/cinema/rende">Rende</a>: in centro a Cosenza il <a href="/cinema/citrigno">Cinema Citrigno</a> e il <a href="/cinema/cinema-teatro-italia">Cinema Teatro Italia</a>, a Rende il <a href="/cinema/garden">Cinema Garden</a> e <a href="/cinema/unical">Unical Cinema</a> nel campus di Arcavacata, a Zumpano il multisala <a href="/cinema/andromeda-river">Andromeda River</a>.
+    Per decidere in fretta guarda <a href="/programmazione/oggi">il cinema di oggi</a>, <a href="/programmazione/stasera">di stasera</a> o <a href="/programmazione/weekend">del weekend</a>; tutte le sale sono nell’<a href="/cinema">elenco dei cinema</a>.
+  </p>
   <details class="venue-source-note">
     <summary>Da dove arrivano gli orari?</summary>
     <p>Fuori programma confronta gli orari pubblicati dalle sale di Cosenza, Rende e Zumpano. È una guida indipendente: orari e disponibilità si confermano sulla biglietteria ufficiale del cinema.</p>
@@ -263,6 +267,8 @@
     :global(.home-ctas .cta-icon) { width: 32px; height: 32px; }
     :global(.home-ctas .cta-text small), :global(.home-ctas .cta-arrow) { display: none; }
   }
+  .venue-guide-text { max-width: 820px; margin: 16px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+  .venue-guide-text a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
   .venue-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 10px; }
   .venue-tile { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
   .venue-tile:hover { border-color: var(--link); background: var(--surface-alt); }
