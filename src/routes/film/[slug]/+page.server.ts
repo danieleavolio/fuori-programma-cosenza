@@ -71,8 +71,22 @@ export const load: PageServerLoad = ({ params }) => {
   }).sort((a, b) => `${a.dateISO} ${a.time}`.localeCompare(`${b.dateISO} ${b.time}`));
 
   const canonical = `${siteOrigin}${filmPath(movie)}`;
+  // Altri film con spettacoli futuri nelle stesse sale (a pari merito, stesso genere): link interni utili a chi sceglie.
+  const myVenues = new Set(movie.shows.map((group) => group.venue));
+  const myGenres = new Set(movie.genres || []);
+  const today = romeDateISO();
+  const related = movies
+    .filter((other) => other.id !== movie.id && other.shows.some((group) => group.shows.length && dateISO(group.date) >= today))
+    .map((other) => ({
+      title: other.title, href: filmPath(other), poster: other.poster,
+      score: other.shows.filter((group) => myVenues.has(group.venue)).length + 3 * (other.genres || []).filter((genre) => myGenres.has(genre)).length
+    }))
+    .filter((item) => item.score > 0)
+    .sort((x, y) => y.score - x.score || x.title.localeCompare(y.title, 'it'))
+    .slice(0, 6)
+    .map(({ title, href }) => ({ title, href }));
   return {
-    ended: null,
+    ended: null, related,
     movie, screenings, canonical,
     crumb: breadcrumb([
       { name: 'Home', path: '/' },

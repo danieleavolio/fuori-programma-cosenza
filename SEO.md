@@ -42,6 +42,15 @@ La home GitHub Pages indica la home Vercel come canonical senza interrompere dat
   dalle sale con periodo dal/al e locandina, raggruppati per mese di uscita;
   `pastFilms()` in `src/lib/server/data.ts` unisce le schede vecchie senza anno.
   La pagina è indicizzabile e in sitemap; le singole schede restano `noindex`.
+- Cinema locali (dicembre 2026): `/cinema` (elenco con FAQ), `/cinema/cosenza` e
+  `/cinema/rende` (guide per città con indirizzi, telefoni e film del primo giorno
+  con spettacoli; Andromeda River sta tra i «dintorni» di Cosenza). La logica è in
+  `src/lib/server/cities.ts`; i testi usano solo dati verificabili (indirizzi,
+  servizi, orari), niente claim inventati. Le schede sala hanno testo introduttivo,
+  title con la località («Unical Cinema a Rende (Arcavacata)»), breadcrumb
+  Home › Cinema › Città › Sala e link alle altre sale. Il footer ha link interni
+  a guide e sale su ogni pagina; le schede film chiudono con «Altri film al cinema».
+  Tutte le nuove pagine sono in sitemap e hanno immagine social dedicata.
 - Titoli film: le sale li pubblicano in MAIUSCOLO; `data:normalize` li porta
   in maiuscole/minuscole (`displayTitle()` in `scripts/normalize_schedule.mjs`).
   Title della scheda: «Titolo al cinema a Cosenza: orari e biglietti».
@@ -141,6 +150,8 @@ In ordine di impatto. Le prime tre voci sono nel codice dal 24 novembre 2026.
    `*.vercel.app` (vedi AGENTS.md → «Cambio dominio»).
 6. Manuale: Search Console (sezione seguente) — inviare di nuovo la sitemap
    dopo il deploy e controllare il report «Pagine» per i 404 scomparsi.
+6b. **Fatto (5 dicembre 2026).** Pagine `/cinema`, `/cinema/cosenza`, `/cinema/rende`,
+   footer con link interni, testi e link nelle schede sala e film.
 7. Manuale: link locali genuini (cinema, associazioni, università, pagine di
    quartiere), senza acquistarli.
 

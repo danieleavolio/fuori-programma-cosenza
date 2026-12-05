@@ -30,6 +30,9 @@ export const GET: RequestHandler = () => {
     { path: '/calendario' },
     { path: '/maratona', lastmod: siteChanged },
     { path: '/archivio', lastmod: siteChanged },
+    { path: '/cinema', lastmod: siteChanged },
+    { path: '/cinema/cosenza', lastmod: siteChanged },
+    { path: '/cinema/rende', lastmod: siteChanged },
     ...venues.map((venue) => ({ path: cinemaPath(venue), lastmod: venueChanged(venue.id) })),
     ...movies.map((movie) => ({ path: filmPath(movie), lastmod: filmChanged.get(movie.id), poster: movie.poster, title: movie.title }))
   ];

@@ -50,6 +50,8 @@
       <a class="film-action primary" href="/programmazione/oggi">Cosa danno oggi</a>
       <a class="film-action" href="/prossimamente">Prossimamente</a>
       <a class="film-action" href="/calendario">Segui i cinema nel calendario</a>
+      <a class="film-action" href="/cinema">Tutti i cinema</a>
+      <a class="film-action" href="/archivio">Altri film passati</a>
     </div>
   </div>
 </article>
@@ -124,9 +126,27 @@
     <p class="no-times-note">Al momento non risultano spettacoli pubblicati.</p>
   {/if}
 </section>
+
+{#if data.related?.length}
+  <section class="cinema-section" aria-labelledby="related-title">
+    <div class="section-heading">
+      <h2 id="related-title">Altri film al cinema a Cosenza e Rende</h2>
+      <a class="section-note related-all" href="/programmazione/oggi">Cinema oggi →</a>
+    </div>
+    <ul class="related-films">
+      {#each data.related as item (item.href)}<li><a href={item.href}>{item.title}</a></li>{/each}
+    </ul>
+    <p class="related-links"><a href="/cinema">Tutti i cinema di Cosenza e Rende</a> · <a href="/programmazione/stasera">Cinema stasera</a> · <a href="/programmazione/weekend">Cinema nel weekend</a></p>
+  </section>
+{/if}
 {/if}
 
 <style>
+  .related-films { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 10px; padding: 0; list-style: none; }
+  .related-films a { min-height: 44px; display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13px; font-weight: 600; }
+  .related-films a:hover { border-color: var(--ink); }
+  .related-links { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+  .related-links a, a.related-all { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
   .film-summary { display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: start; }
   .film-summary-poster { width: 100%; display: block; border: 1px solid var(--line); border-radius: 8px; }
   .film-summary-copy p { margin: 0 0 10px; }
