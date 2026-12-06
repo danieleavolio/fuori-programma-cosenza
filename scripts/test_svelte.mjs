@@ -52,7 +52,7 @@ assert.equal(sitemap.response.status, 200);
 assert.match(sitemap.text, /<urlset/);
 assert.match(sitemap.text, /xmlns:image="http:\/\/www\.google\.com\/schemas\/sitemap-image\/1\.1"/);
 assert.match(sitemap.text, /<image:image><image:loc>https?:\/\/[^<]+<\/image:loc>/);
-for (const path of ['/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio']) {
+for (const path of ['/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio', '/cinema', '/cinema/cosenza', '/cinema/rende']) {
   assert.match(sitemap.text, new RegExp(`<loc>[^<]*${path}</loc>`), path);
 }
 const filmSlug = sitemap.text.match(/<loc>[^<]*?(\/film\/[^<]+)<\/loc>/)?.[1];
@@ -60,7 +60,7 @@ const cinemaSlug = sitemap.text.match(/<loc>[^<]*?(\/cinema\/[^<]+)<\/loc>/)?.[1
 assert.ok(filmSlug);
 assert.ok(cinemaSlug);
 
-for (const path of [filmSlug, cinemaSlug, '/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio']) {
+for (const path of [filmSlug, cinemaSlug, '/programmazione/oggi', '/programmazione/stasera', '/programmazione/weekend', '/prossimamente', '/maratona', '/archivio', '/cinema', '/cinema/cosenza', '/cinema/rende']) {
   const page = await get(path);
   assert.equal(page.response.status, 200, `${path} should render`);
   assert.match(page.text, /rel="canonical"/);
@@ -110,6 +110,15 @@ if (tieri.text.includes('class="movie-catalog-card"')) {
   assert.match(tieri.text, />Griglia<\/button>/);
   assert.match(tieri.text, />Lista<\/button>/);
 }
+// Guide per città: link interni verso le sale e le altre guide.
+for (const [path, venueIds] of [['/cinema/cosenza', ['citrigno', 'cinema-teatro-italia', 'andromeda-river']], ['/cinema/rende', ['garden', 'unical']], ['/cinema', ['citrigno', 'garden', 'unical']]]) {
+  const guide = await get(path);
+  for (const id of venueIds) assert.match(guide.text, new RegExp(`href="/cinema/${id}"`), `${path} deve linkare ${id}`);
+  assert.match(guide.text, /href="\/programmazione\/oggi"/, `${path} deve linkare Cinema oggi`);
+}
+const venuePage = await get('/cinema/garden');
+assert.match(venuePage.text, /href="\/cinema\/rende"/, 'la scheda sala linka la guida della città');
+assert.match(venuePage.text, /href="\/cinema"/, 'la scheda sala linka l’elenco dei cinema');
 const prossimamente = await get('/prossimamente');
 assert.match(prossimamente.text, /<h1\b[^>]*id="page-title"[^>]*>Prossimamente<\/h1>/);
 assert.match(prossimamente.text, /"@type":"ItemList"/);

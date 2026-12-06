@@ -106,6 +106,10 @@ node --check sw.js
 
 I test Python dei metadati e dei calendari sono deterministici, senza rete o dipendenze aggiuntive, e coprono abbinamenti errati, dati mancanti, cache, indisponibilità, 31 selezioni, UID, modifiche, cancellazioni e ripristino degli eventi. Non sono configurati build o linter di framework.
 
+## Guide ai cinema
+
+`/cinema` elenca le cinque sale con indirizzo, telefono e programmazione; `/cinema/cosenza` e `/cinema/rende` raccolgono le sale di ogni città con i film del giorno. I dati sono quelli di `data/venues-info.json` e `data/schedule.json`; la logica è in `src/lib/server/cities.ts`.
+
 ## Film passati
 
 `/archivio` (icona della cronologia nell'header) mostra i film che sono stati in sala e ora non ci sono più: locandina, periodo «dal / al» e cinema, dal più recente. I dati vengono da `data/film-archive.json`; la logica è `pastFilms()` in `src/lib/server/data.ts`.
