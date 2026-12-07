@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:41:46.168017+00:00",
+  "updatedAt": "2026-12-07T21:19:08.835622+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -7,7 +7,7 @@
       "location": "Zumpano",
       "source": "https://zumpano.andromeda.18tickets.it/",
       "sourceName": "18Tickets",
-      "status": "available"
+      "status": "stale"
     },
     {
       "id": "citrigno",
@@ -531,23 +531,23 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/04360ea6-5c3a-437c-b2e8-26ebb317202f#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
               "time": "17:30",
               "room": "Sala 1",
               "url": "https://unical.cosenzacinema.18tickets.it/film/111610/7c1523dc-7342-446f-9051-dfcc636df982#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/04360ea6-5c3a-437c-b2e8-26ebb317202f#theater-init"
             }
           ],
           "venue": "unical"
@@ -626,23 +626,23 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/1e0878c9-c397-4071-96e8-6814039a3843#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
               "time": "17:00",
               "room": "Sala 2",
               "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/1e0878c9-c397-4071-96e8-6814039a3843#theater-init"
             }
           ],
           "venue": "citrigno"
@@ -766,17 +766,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/b03b51ff-6553-456e-b9c8-f35d744856ee#theater-init"
-            }
-          ],
-          "venue": "citrigno"
         },
         {
           "date": "08/12/2026",
@@ -950,32 +939,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/d2405fa8-8527-48df-953b-fd068e9bbe59#theater-init"
-            },
-            {
-              "time": "18:20",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/f807f260-7ce4-4950-972d-33c6b2df77b6#theater-init"
-            },
-            {
-              "time": "20:10",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5185b45b-1985-461a-beae-1ed8b59f6ef7#theater-init"
-            },
-            {
-              "time": "22:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3e924808-b9ac-4aa3-b479-d8cce6e5abf9#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
@@ -997,6 +960,84 @@
               "time": "22:00",
               "room": "",
               "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3a698bbc-6bab-4b4c-b779-a17787c0a3fe#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "09/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3bf826db-8e8b-4bf9-99ad-b476fdceb28f#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/1231d928-9868-4b2c-b30f-3267acfac9c5#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/742d6384-a160-44a1-988b-815b5cc658b5#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/ffcd39ee-8232-4088-a0b8-beff38e58f39#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "10/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/541a9b3e-f398-43f6-821f-21f2046147f5#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3e60ae8e-e000-4f8e-8fb4-0e8602c5bcf9#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/10135804-b7b0-4e5a-aab4-bbbb75060f80#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/88193a8b-dc51-4f5e-9778-368cb1a7197c#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "07/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/d2405fa8-8527-48df-953b-fd068e9bbe59#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/f807f260-7ce4-4950-972d-33c6b2df77b6#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/5185b45b-1985-461a-beae-1ed8b59f6ef7#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3e924808-b9ac-4aa3-b479-d8cce6e5abf9#theater-init"
             }
           ],
           "venue": "cinema-teatro-italia"
@@ -1086,27 +1127,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/68eb49c1-2b18-4eb9-8e98-00b7053e081a#theater-init"
-            },
-            {
-              "time": "20:30",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/b4004c1b-a239-4eef-94f5-648e646175b8#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/7497f6d2-bd79-45f4-9267-9baded4ab969#theater-init"
-            }
-          ],
-          "venue": "citrigno"
         },
         {
           "date": "08/12/2026",
@@ -1382,17 +1402,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "17:15",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/116296/9db045c3-0f4c-464f-92b1-1c94a3ab85f6#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
@@ -1462,17 +1471,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "21:00",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116593/5278b9e7-7dea-4f3a-96cf-62af260836f9#theater-init"
-            }
-          ],
-          "venue": "citrigno"
         },
         {
           "date": "08/12/2026",
@@ -1741,17 +1739,6 @@
       "synopsis": "Il film narra le 48 ore successive all'assassinio del presidente John F. Kennedy, l'ipotetico coinvolgimento di Sam Giancana e della \"Chicago Outfit\", e una presunta promessa non mantenuta dopo che la mafia aveva contribuito all'elezione di Kennedy.",
       "shows": [
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116561/be7b5b34-8bc7-416f-8864-b41b8d62b221#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
@@ -1789,17 +1776,6 @@
       "trailer": "https://www.youtube.com/watch?v=DAVJV71ffS0",
       "synopsis": "Quando si verifica una serie di incidenti stradali mortali, le indagini di Conan Edogawa suggeriscono che non si tratti di semplici fatalità, bensì di un piano orchestrato. Man mano che svela una cospirazione che coinvolge identità celate e tecnologie avanzate, il caso si trasforma in una frenetica corsa contro il tempo: Conan deve fermare una mente criminale calcolatrice prima che altre vite vadano perdute.",
       "shows": [
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/117088/a0390011-e4bd-440a-a300-2eb959ec2f3e#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
         {
           "date": "08/12/2026",
           "shows": [
@@ -1854,17 +1830,6 @@
       "synopsis": "PETER PARKER CERCA DI CONCENTRARSI SULL'UNIVERSITÀ E DI LASCIARSI SPIDER-MAN ALLE SPALLE. MA QUANDO UNA NUOVA MINACCIA METTE IN PERICOLO I SUOI AMICI, DEVE INFRANGERE LA PROMESSA E VESTIRSI NUOVAMENTE",
       "shows": [
         {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "20:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/114085/1d843e6c-7170-45f8-bb85-3107ee83b021#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "08/12/2026",
           "shows": [
             {
@@ -1901,17 +1866,6 @@
       "trailer": "https://www.youtube.com/watch?v=Iaj1aDBwycg",
       "synopsis": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con l'aria) e spesso con una ragazzina come protagonista. Kiki raggiunge la fatidica età di passaggio, quella dei quattordici anni, per abbandonare la dimora natia e scoprire la vecchia Europa, ancora una volta coacervo ideale di stilemi miyazakiani. Modellata su Stoccolma e Lisbona, la città in cui Kiki approda a cavallo della sua scopa volante è il luogo dello smarrimento e dell'emancipazione, in cui l'eroina è da un lato costretta ben presto a una necessaria e dura introspezione, ma può anche sentirsi accettata nonostante la sua diversità; il luogo in cui, attraverso il duro lavoro, conquistare la propria matura autonomia.",
       "shows": [
-        {
-          "date": "07/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/116329/c018b324-144c-4c42-a269-b152b23372cb#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
         {
           "date": "08/12/2026",
           "shows": [
@@ -2255,6 +2209,29 @@
     }
   ],
   "warnings": [
+    {
+      "type": "source-failed",
+      "venue": "andromeda-river",
+      "message": "[Andromeda River] Errore di rete su https://zumpano.andromeda.18tickets.it/: il browser non ha risposto"
+    },
+    {
+      "type": "carried-over",
+      "venue": "citrigno",
+      "date": "07/12/2026",
+      "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA"
+    },
+    {
+      "type": "carried-over",
+      "venue": "cinema-teatro-italia",
+      "date": "07/12/2026",
+      "title": "SUCCEDERA' QUESTA NOTTE"
+    },
+    {
+      "type": "carried-over",
+      "venue": "unical",
+      "date": "07/12/2026",
+      "title": "HUNGER GAMES L'ALBA SULLA MIETITURA"
+    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
