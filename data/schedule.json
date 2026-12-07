@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:36:01.773369+00:00",
+  "updatedAt": "2026-12-07T04:29:00.421718+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -370,28 +370,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "21:15",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/97274/51a4210d-b05c-4526-b876-d86cc548459e#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "21:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "07/12/2026",
           "shows": [
             {
@@ -492,7 +470,7 @@
         "reviewCount": 6,
         "criticsRating": 2.7,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -573,17 +551,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/111610/1ace1302-8e45-4bca-a7c3-3a52868e872c#theater-init"
-            }
-          ],
-          "venue": "unical"
         }
       ],
       "announcedDates": [],
@@ -597,7 +564,7 @@
         "criticsRating": 2.29,
         "audienceRating": 4.14,
         "releaseDateIT": "2026-11-19",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-19"
     },
@@ -676,17 +643,6 @@
               "time": "17:00",
               "room": "Sala 2",
               "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/0032824c-b12a-4f30-af5e-7befcb717221#theater-init"
             }
           ],
           "venue": "citrigno"
@@ -845,22 +801,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27184"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "07/12/2026",
           "shows": [
             {
@@ -919,7 +859,7 @@
         "reviewCount": 9,
         "criticsRating": 2.69,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -1060,27 +1000,6 @@
             }
           ],
           "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "18:20",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/30860fa1-e23f-4427-b3a8-ec76b2c5565c#theater-init"
-            },
-            {
-              "time": "20:10",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/bc43a1d4-c10e-40ed-802d-c5dd3ac802ab#theater-init"
-            },
-            {
-              "time": "22:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/10f240a8-728a-4f9a-9164-ba5ce0eec446#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -1088,13 +1007,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.8,
-        "ratingCount": 32,
+        "rating": 3.71,
+        "ratingCount": 35,
         "reviewCount": 16,
         "criticsRating": 3.91,
-        "audienceRating": 3.5,
+        "audienceRating": 3.21,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1211,27 +1130,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "20:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "07/12/2026",
           "shows": [
             {
@@ -1306,7 +1204,7 @@
         "criticsRating": 2.56,
         "audienceRating": 3.79,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -1364,22 +1262,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "07/12/2026",
@@ -1441,7 +1323,7 @@
         "criticsRating": 3.0,
         "audienceRating": 3.9,
         "releaseDateIT": "2026-11-12",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-12"
     },
@@ -1727,7 +1609,7 @@
         "rating": 2.0,
         "reviewCount": 3,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1832,7 +1714,7 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -1947,7 +1829,7 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/detective-conan-langelo-ribelle-dellautostrada/",
         "releaseDateIT": "2026-12-07",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-12-07"
     },
@@ -2064,22 +1946,6 @@
       "synopsis": "",
       "shows": [
         {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
-            },
-            {
-              "time": "19:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "07/12/2026",
           "shows": [
             {
@@ -2152,17 +2018,6 @@
       "synopsis": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
       "shows": [
         {
-          "date": "06/12/2026",
-          "shows": [
-            {
-              "time": "20:20",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "07/12/2026",
           "shows": [
             {
@@ -2207,30 +2062,12 @@
         "criticsRating": 2.82,
         "audienceRating": 3.89,
         "releaseDateIT": "2026-11-05",
-        "checkedAt": "2026-12-06T01:26:04.364003+00:00"
+        "checkedAt": "2026-12-07T04:29:00.422026+00:00"
       },
       "releaseDateIT": "2026-11-05"
     }
   ],
   "comingSoon": [
-    {
-      "title": "DETECTIVE CONAN : L'ANGELO RIBELLE DELL'AUTOSTRADA",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96680/standard_301f2ebd-6f32-4d11-9a0e-9452da72cb92.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96680",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-07"
-    },
-    {
-      "title": "ROCKY 4K - 50° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96687/standard_f5420546-0e73-4f38-add8-c2968c4781fd.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/96687",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-07"
-    },
     {
       "title": "DUNE (RE-RELEASE)",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98990/standard_f807c0a2-a41f-48b2-a50b-b0320f09e908.jpg",
@@ -2358,15 +2195,6 @@
       "localDate": "2026-12-25"
     },
     {
-      "title": "ROCKY 4K - 50° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
-      "url": "https://citrigno.cosenzacinema.18tickets.it/film/116593",
-      "venue": "citrigno",
-      "source": "https://citrigno.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Citrigno",
-      "localDate": "2026-12-07"
-    },
-    {
       "title": "AVENGERS: DOOMSDAY",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/98245/standard_f44170dd-0600-4c57-8d54-22d06800eabb.jpg",
       "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245",
@@ -2376,15 +2204,6 @@
       "localDate": "2026-12-15"
     },
     {
-      "title": "ROCKY 4K - 50° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
-      "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116593",
-      "venue": "cinema-teatro-italia",
-      "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Cinema Teatro Italia A. Tieri",
-      "localDate": "2026-12-07"
-    },
-    {
       "title": "AVENGERS: DOOMSDAY",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/98245/standard_f44170dd-0600-4c57-8d54-22d06800eabb.jpg",
       "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/98245",
@@ -2392,15 +2211,6 @@
       "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
       "sourceName": "Cinema Teatro Italia A. Tieri",
       "localDate": "2026-12-15"
-    },
-    {
-      "title": "ROCKY 4K - 50° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116593/standard_a7c79ee2-4009-47d3-b7e2-a3ac9137207a.jpg",
-      "url": "https://unical.cosenzacinema.18tickets.it/film/116593",
-      "venue": "unical",
-      "source": "https://unical.cosenzacinema.18tickets.it/coming_soon",
-      "sourceName": "Unical Cinema",
-      "localDate": "2026-12-07"
     },
     {
       "title": "AVENGERS: DOOMSDAY",
@@ -2445,30 +2255,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "06/12/2026",
-      "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "citrigno",
-      "date": "06/12/2026",
-      "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA"
-    },
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "06/12/2026",
-      "title": "SUCCEDERA' QUESTA NOTTE"
-    },
-    {
-      "type": "carried-over",
-      "venue": "unical",
-      "date": "06/12/2026",
-      "title": "HUNGER GAMES L'ALBA SULLA MIETITURA"
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
