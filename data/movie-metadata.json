@@ -345,7 +345,7 @@
   },
   "sedomaninontornooggisospeso:": {
     "data": {},
-    "retryAt": "2026-12-01T04:28:24.358541+00:00"
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
   },
   "spidermanbrandnewbrandnewday:2026": {
     "data": {},
@@ -429,5 +429,54 @@
   "duneparteduererelease:2026": {
     "data": {},
     "retryAt": "2026-12-09T08:30:19.994495+00:00"
+  },
+  "bentornatialsud:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
+      "releaseDateIT": "2026-12-25",
+      "checkedAt": "2026-12-08T22:58:21.614099+00:00"
+    },
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
+  },
+  "minotaurnellabirintodelpotereminotaure:2026": {
+    "data": {},
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
+  },
+  "iswearepiufortedime:2026": {
+    "data": {},
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
+  },
+  "ilmionemicoimmaginario:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
+      "releaseDateIT": "2026-12-10",
+      "checkedAt": "2026-12-08T22:58:21.614099+00:00"
+    },
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
+  },
+  "exit8:2025": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2025/exit-8/",
+      "criticsRating": 3.2,
+      "releaseDateIT": "2026-12-10",
+      "checkedAt": "2026-12-08T22:58:21.614099+00:00"
+    },
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
+  },
+  "youcanseeeverything:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/you-can-see-everything/",
+      "rating": 4.36,
+      "ratingCount": 9,
+      "reviewCount": 8,
+      "criticsRating": 4.71,
+      "releaseDateIT": "2026-11-27",
+      "checkedAt": "2026-12-08T22:58:21.614099+00:00"
+    },
+    "retryAt": "2026-12-09T22:58:21.614099+00:00"
   }
 }
