@@ -522,17 +522,34 @@ def clean_title_for_display(raw: str) -> tuple[str, str]:
     return title, duration
 
 
+# Rumore di edizione che non distingue un film da un altro. Va tenuto allineato a
+# NOISE / ORDINAL di scripts/normalize_schedule.mjs (titleToken), che poi unisce
+# anche le varianti simili con una soglia sugli n-grammi di caratteri.
+_TITLE_ORDINAL = re.compile(r"\b(\d+)\s*(?:esim[oa]|th|st|nd|rd|°|º|ª)(?![a-z])")
+_TITLE_NOISE = [
+    re.compile(r"(?<![a-z0-9])v\.?\s*o\.?(?![a-z0-9])"),
+    re.compile(r"\b(?:versione|lingua)\s+originale\b"),
+    re.compile(r"\bsub\s*(?:ita|eng)\b"),
+    re.compile(r"\b(?:3d|4k|imax|dolby|atmos)\b"),
+    re.compile(r"\b(?:ried|riedizione|re[- ]?release|ed\.?\s*rest(?:aurata)?|restaurato)(?![a-z])"),
+    re.compile(r"\b(?:oggi\s+)?sospeso\b"),
+]
+
+
 def title_key(title: str) -> str:
     """Produces a clean normalized key for deduplicating across multiple venues."""
-    t = title
-    t = re.sub(r"\(THE CAT IN THE HAT\)", "", t, flags=re.I)
-    t = re.sub(r"\(.*?\)", "", t)
+    t = re.sub(r"\(.*?\)", "", title)
     # Gli apostrofi tipografici (’) verrebbero eliminati dal passaggio ASCII e
     # produrrebbero chiavi diverse da quelle con apostrofo dritto ('): la stessa
     # sala annuncerebbe un film gia' presente in programmazione come duplicato.
     t = re.sub(r"[’'`´‘]", " ", t)
-    t = re.sub(r"[–—\-]", " ", t)
-    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().casefold()
+    t = unicodedata.normalize("NFKD", t)
+    t = "".join(ch for ch in t if not unicodedata.combining(ch)).casefold()
+    t = _TITLE_ORDINAL.sub(r"\1", t)
+    t = re.sub(r"\banniversary\b", "anniversario", t)
+    for pattern in _TITLE_NOISE:
+        t = pattern.sub(" ", t)
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
