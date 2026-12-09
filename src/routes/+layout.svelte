@@ -38,9 +38,9 @@
   // Cambio pagina dal router: i blocchi della nuova pagina compaiono in sequenza.
   afterNavigate(({ from, to }) => {
     if (!from || from.url.pathname === to?.url.pathname || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const root = document.documentElement;
-    root.classList.add('fp-intro');
-    setTimeout(() => root.classList.remove('fp-intro'), 1100);
+    const wrapper = document.querySelector('.page-enter');
+    wrapper?.classList.add('is-new');
+    setTimeout(() => wrapper?.classList.remove('is-new'), 1100);
   });
 
   onNavigate((navigation) => {
@@ -178,24 +178,21 @@
   @media (prefers-reduced-motion: no-preference) {
     :global(html.fp-arrive .page-enter) { animation: page-arrive 280ms var(--ease) both; }
     :global(html.fp-leave main) { opacity: 0; transform: translateY(-6px); transition: opacity 150ms ease, transform 150ms var(--ease); }
-    :global(html.fp-intro .page-enter > *),
-    :global(html.fp-intro .movies-catalog-grid > *),
-    :global(html.fp-intro .movies-catalog > *),
-    :global(html.fp-intro .hub-grid > *),
-    :global(html.fp-intro .airing-grid > *),
-    :global(html.fp-intro .posters > *),
-    :global(html.fp-intro .cinema-section > *),
-    :global(html.fp-intro .venue-schedule-block > *) {
+    /* Il primo caricamento accende fp-intro su <html>; ai cambi pagina del router
+       il wrapper nuovo .page-enter riceve is-new (la classe su <html> a metà
+       transizione fa abortire la view transition). */
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new) > *),
+    :global(:is(html.fp-intro, .page-enter.is-new) :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > *) {
       animation: fp-rise 420ms var(--ease) both;
       animation-delay: calc(var(--fp-i, 0) * 55ms);
     }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(1)) { --fp-i: 0; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(2)) { --fp-i: 1; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(3)) { --fp-i: 2; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(4)) { --fp-i: 3; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(5)) { --fp-i: 4; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(6)) { --fp-i: 5; }
-    :global(html.fp-intro :is(.page-enter, .movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > :nth-child(n + 7)) { --fp-i: 6; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(1)) { --fp-i: 0; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(2)) { --fp-i: 1; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(3)) { --fp-i: 2; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(4)) { --fp-i: 3; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(5)) { --fp-i: 4; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(6)) { --fp-i: 5; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(n + 7)) { --fp-i: 6; }
     /* Anche gli stati hover/premuto/focus si muovono invece di scattare. */
     :global(a), :global(button), :global(summary), :global(label.chip span), :global(.movie-catalog-card), :global(.venue-card), :global(.airing-item) {
       transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 200ms ease, transform 160ms var(--ease), opacity 160ms ease;
