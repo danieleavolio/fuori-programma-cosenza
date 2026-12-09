@@ -519,32 +519,6 @@
     "sequence": 0,
     "modified": "20261208T083104Z"
   },
-  "3432cffb9a5e20c59785d06903225076@fuori-programma-cosenza": {
-    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-08T21:15:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97274/1b3ad5be-c892-4be9-a3ef-b4041b660220#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
-  },
-  "29e0254b84da5ca531f88a1d9c7b86a3@fuori-programma-cosenza": {
-    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T21:00:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261204T100527Z"
-  },
   "7f73085f4f1b4bcf8c08242ac3805236@fuori-programma-cosenza": {
     "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
     "venueId": "garden",
@@ -566,10 +540,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "7421a10964672a9737cf465721fa9a68@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -579,10 +553,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99023/1ad104fc-6547-47f4-8a6e-8d11d59f04de#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/1ad104fc-6547-47f4-8a6e-8d11d59f04de#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "c6a7dae80e850074fbf21a0c8da1309c@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -592,10 +566,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99023/e38fcab8-06f8-4436-929c-5d8c195cc695#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/e38fcab8-06f8-4436-929c-5d8c195cc695#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "91c0490b481da68691159ae4b0e5a9f5@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -605,10 +579,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "5336382512a5a1da90f75a20e1e2196f@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -618,10 +592,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/bb6147aa-074c-4e39-8881-f407111a74e7#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/bb6147aa-074c-4e39-8881-f407111a74e7#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "72b6ae6955157ffb620d30a81b215958@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -631,10 +605,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/d792c675-3f67-4bbe-bcb2-e0fd60efeb36#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/d792c675-3f67-4bbe-bcb2-e0fd60efeb36#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "fd3804aa2b730eb659f0a2eb2c8d9f68@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -644,10 +618,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/9aedf017-2578-48d1-8d99-5a0a1366b1cb#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/9aedf017-2578-48d1-8d99-5a0a1366b1cb#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "43420a417072ae4fa1c660b7775b3de0@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -657,10 +631,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/93d5f512-5713-46b1-80dc-e6523954b8bc#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/93d5f512-5713-46b1-80dc-e6523954b8bc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "361fa8e507233b512ce8fe48b214e698@fuori-programma-cosenza": {
     "title": "TI PRESENTO I FOTTER",
@@ -670,10 +644,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/8f53379d-c1ec-4e1b-8d63-e0c7c17f7aa1#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93844/8f53379d-c1ec-4e1b-8d63-e0c7c17f7aa1#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "84f976712ad2030b4a33e166b9c31ec7@fuori-programma-cosenza": {
     "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
@@ -683,10 +657,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 188,
-    "url": "https://zumpano.andromeda.18tickets.it/film/92557/43d33435-287d-4056-bf5d-23b35241fe14#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/92557/43d33435-287d-4056-bf5d-23b35241fe14#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "39b87769a1095ac93138497e1cf96af9@fuori-programma-cosenza": {
     "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
@@ -701,19 +675,6 @@
     "sequence": 0,
     "modified": "20261208T083104Z"
   },
-  "7598de511b5bd66d9248711d249eeec2@fuori-programma-cosenza": {
-    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-08T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 188,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/111610/7c1523dc-7342-446f-9051-dfcc636df982#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
-  },
   "0304b2bbc1a044d7260a6b96a6df5241@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
     "venueId": "andromeda-river",
@@ -722,10 +683,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/bbe78890-1861-4465-b0cb-0f53277d0316#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/bbe78890-1861-4465-b0cb-0f53277d0316#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "0b32593c6a07d29e160fa6bb20d64b4a@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -735,10 +696,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/b172179c-9690-40c5-81fb-4895c6f1767b#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/b172179c-9690-40c5-81fb-4895c6f1767b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "8b5077a882ad1e77972e1cb136fa0fcc@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -748,10 +709,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/124edc33-7a81-4c75-8d12-f45054892409#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/124edc33-7a81-4c75-8d12-f45054892409#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "6c7b7677daa9ac50a9bbd8cbc3b150d7@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -761,10 +722,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/278ec8d0-c1dc-4b28-908b-2834750cb3a9#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/278ec8d0-c1dc-4b28-908b-2834750cb3a9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "677600e4f629368567eade23b751b693@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -774,10 +735,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/7aa6edd6-63dd-407d-8df4-f25b359a1402#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/7aa6edd6-63dd-407d-8df4-f25b359a1402#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "ca8485c30505b4c0b70f7e910ba64cf6@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -787,10 +748,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/0cb028eb-d54e-46c9-9d20-cb9e609f718a#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/0cb028eb-d54e-46c9-9d20-cb9e609f718a#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "07d66f0099372ac733c0a1e70904e82d@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -800,10 +761,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/15e21a80-c2cb-4706-b368-b2e1f536b13e#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/15e21a80-c2cb-4706-b368-b2e1f536b13e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "fe6d885e82c847eef30a113acc05bc12@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -813,10 +774,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/d712c646-1a07-46c4-9cf1-8623137534f6#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/d712c646-1a07-46c4-9cf1-8623137534f6#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "7c5704954e33c99b812e195c7bc683f1@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -826,10 +787,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/c83086a4-edfd-4b5b-b5ae-55fb51dfb129#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/c83086a4-edfd-4b5b-b5ae-55fb51dfb129#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "cc6f3a6ffe4bc1251814f740d1f76831@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -839,10 +800,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/01cfead7-e207-40d3-ae4c-817a8175c9cd#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/01cfead7-e207-40d3-ae4c-817a8175c9cd#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "056878567e22ad503aceda51fc489252@fuori-programma-cosenza": {
     "title": "SHREK - 25° ANNIVERSARIO",
@@ -852,10 +813,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 90,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97208/4aa396db-4e9c-47f2-a03d-ae805e61d567#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/97208/4aa396db-4e9c-47f2-a03d-ae805e61d567#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "0c0e716ac964f73a9e22c260eeff14ae@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -865,10 +826,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/77356e2b-d9eb-4b30-9992-6c8d819955b6#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/77356e2b-d9eb-4b30-9992-6c8d819955b6#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261203T221602Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "833448671ee3e0a0e7a03fc66ea7fe07@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -878,10 +839,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/2c2a4696-37ee-4742-937c-fea7544b96e6#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/2c2a4696-37ee-4742-937c-fea7544b96e6#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "0178ae5145ea1c5c8e6f8d5f19ad493c@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -891,10 +852,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/7fd9de72-0b49-466e-b0e8-8952e19323ea#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/7fd9de72-0b49-466e-b0e8-8952e19323ea#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "9fc7f8381e93ec0e3abebd2ad728fa04@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -904,10 +865,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/0ec735ae-4aff-4795-a963-f4e2626490d3#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/0ec735ae-4aff-4795-a963-f4e2626490d3#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "88ac02e59b7fd5eacb57838d35062e7a@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -917,10 +878,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/d232f81d-9030-4dad-b774-af7047f4334e#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/d232f81d-9030-4dad-b774-af7047f4334e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "7e01b9b2d52544550c2e747764db2e70@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -930,10 +891,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 104,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96682/16f99dc3-78e9-4a56-8fb1-9cc6120ba6f2#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96682/16f99dc3-78e9-4a56-8fb1-9cc6120ba6f2#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a71cfecced1b82b5f9a982136a7f3bc7@fuori-programma-cosenza": {
     "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
@@ -1000,19 +961,6 @@
     "sequence": 0,
     "modified": "20261208T225840Z"
   },
-  "aa076b585554c6c0cfb06f2de4888a32@fuori-programma-cosenza": {
-    "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-08T17:00:00",
-    "room": "Sala 2",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 104,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261202T133104Z"
-  },
   "467bf2af8d2892b34451a691e8bb5d56@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
     "venueId": "andromeda-river",
@@ -1021,10 +969,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/2b83feeb-582f-48fe-bae0-e8e20e2baecc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261204T100527Z"
+    "sequence": 2,
+    "modified": "20261209T075208Z"
   },
   "a8d1ed9737f4c24a77b2512ff9337228@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1034,10 +982,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/7d432373-314f-4b13-b225-f20a509f1013#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/7d432373-314f-4b13-b225-f20a509f1013#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "1901d691f50080305c8800e0f59268c3@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1047,10 +995,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/24ef060a-e611-44b0-8e4a-3b8dbafc7a4c#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/24ef060a-e611-44b0-8e4a-3b8dbafc7a4c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "40bf4ad65643480564deea6d4ed372db@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1060,10 +1008,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/90c50d22-1b56-45c1-bdcc-0baefcc02897#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/90c50d22-1b56-45c1-bdcc-0baefcc02897#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "21838941ff4abd6325e2fe4f06ebb18f@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1073,10 +1021,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/00b9f493-2a2e-42c7-8f82-3c70cf250ebf#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/00b9f493-2a2e-42c7-8f82-3c70cf250ebf#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a97127ae59887525350ea5734f9d8de4@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1086,10 +1034,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 109,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95592/bdd154a4-1c4b-4ed8-a187-16105241f45f#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95592/bdd154a4-1c4b-4ed8-a187-16105241f45f#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "4a25ff79d9d0e1986d33346d1ad1c77b@fuori-programma-cosenza": {
     "title": "HEXE: IL REGNO DELLE STREGHE",
@@ -1152,19 +1100,6 @@
     "location": "Via Adige 13, Cosenza (CS)",
     "minutes": 109,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/113988/4b732f9c-863d-4dfc-911a-955bc84cbc2b#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
-  },
-  "167b4b1dddc8d613d15d71b57ecb324f@fuori-programma-cosenza": {
-    "title": "HEXE: IL REGNO DELLE STREGHE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T16:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 109,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261208T225840Z"
@@ -1611,58 +1546,6 @@
     "sequence": 0,
     "modified": "20261208T225840Z"
   },
-  "bee7869c649bc7d1a33eed711e7ce0e4@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-08T16:30:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 105,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/f5cedc06-4a51-4aaf-a051-b40ae3f37837#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261206T012640Z"
-  },
-  "369b522e8f1ddde669264ee9fd8da497@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-08T18:20:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 105,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/0744d5a5-57e1-4ba3-9856-240ce04eb232#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261206T012640Z"
-  },
-  "3fd32226cb5894b437b402a83115eb64@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-08T20:10:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 105,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3250bef2-f1e7-434c-911f-2f2250e9e289#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261206T012640Z"
-  },
-  "dc7a39d318441dc2800bcdc67fdcc6a5@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-08T22:00:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 105,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3a698bbc-6bab-4b4c-b779-a17787c0a3fe#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261206T012640Z"
-  },
   "94a4270c56a700ed4828752d4f9fd1f1@fuori-programma-cosenza": {
     "title": "SUCCEDERA' QUESTA NOTTE",
     "venueId": "cinema-teatro-italia",
@@ -1723,10 +1606,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/d9bb4387-02f7-4f2c-92d0-2bbbe8df585d#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/d9bb4387-02f7-4f2c-92d0-2bbbe8df585d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "c90083a4defab3b5e3c0f6d9246aeeb3@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1736,10 +1619,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/d8f5d611-1213-4bb3-9255-eacd2e87d297#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/d8f5d611-1213-4bb3-9255-eacd2e87d297#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "8227383746e27f23a060aa78aa77b2c0@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1749,10 +1632,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/ebb48cf8-03ea-40dc-a75b-354038809abc#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/ebb48cf8-03ea-40dc-a75b-354038809abc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "52c3bc3ce8508dd8fc74b03301e31fb1@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1762,10 +1645,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/e41951af-9e10-4146-bf03-b7e77525e76b#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/e41951af-9e10-4146-bf03-b7e77525e76b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "2d006232e7242040b4c9c852dc367cf9@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1775,10 +1658,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/d1faca7f-b53b-4d37-910f-8a0255bd1c25#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/d1faca7f-b53b-4d37-910f-8a0255bd1c25#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "cc6e0fdef27a7bfc5c37e686cfd04409@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1788,10 +1671,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/65252ecd-16cf-4e9b-accf-64933f73dae1#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/65252ecd-16cf-4e9b-accf-64933f73dae1#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "d307cddc3fbbfa989b914206dce773fb@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1801,10 +1684,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/aa72de14-5aca-4568-8db6-65d231bc13ad#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/aa72de14-5aca-4568-8db6-65d231bc13ad#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "d6f4019dd6b88d7c9ae57748b2147bbb@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1814,10 +1697,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/b9bf9304-5b6e-40ae-b2da-9cc9cead14ca#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/b9bf9304-5b6e-40ae-b2da-9cc9cead14ca#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a65185dce1c909912df60fa11be93879@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1827,10 +1710,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/c456d7e6-eccd-414c-b9cd-7398d1214acc#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/c456d7e6-eccd-414c-b9cd-7398d1214acc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a3292bb284c09d4efdd17ee68189edc1@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1840,10 +1723,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/0c8f46f6-742b-4c2b-9a8f-30561f2b766e#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/0c8f46f6-742b-4c2b-9a8f-30561f2b766e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "145808638d259f220e69f2b6ea150497@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1853,10 +1736,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/7c935e52-f7f8-4eac-9f11-d0a8f40b73e8#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/7c935e52-f7f8-4eac-9f11-d0a8f40b73e8#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "7fdf4fcb4e32015cd536a3e21a8161c4@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -1866,10 +1749,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 91,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93908/169e6b7e-0d3e-44a8-bf7c-db14e05a97f9#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/169e6b7e-0d3e-44a8-bf7c-db14e05a97f9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "05f5ee9a563788e70e97e197ca647a93@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
@@ -2144,45 +2027,6 @@
     "sequence": 0,
     "modified": "20261208T225840Z"
   },
-  "6a8b7045889a38a656a8241123689ed2@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T18:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
-  },
-  "cb28829eaafe05e59ffd3776f48da7ee@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T20:10:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
-  },
-  "37a0971ab3657602b8a89232e38eec21@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T22:15:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261208T225840Z"
-  },
   "fb17023814118f96f7a564441e616ba5@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
     "venueId": "garden",
@@ -2230,10 +2074,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/0b33bbee-58c9-41af-822d-a04ed66cec8e#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/0b33bbee-58c9-41af-822d-a04ed66cec8e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "14594a7d7e510b448fdbee2343c1727b@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2243,10 +2087,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/7b70a67c-1f9f-4e6e-ac25-8f5213270cd0#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/7b70a67c-1f9f-4e6e-ac25-8f5213270cd0#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "21294ed532ab9f2a70a7647a65e586e8@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2256,10 +2100,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/b10aac47-b41f-47ac-9d1d-7cc9de7ba2a4#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/b10aac47-b41f-47ac-9d1d-7cc9de7ba2a4#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "59683c6177bb1cbf5d7217e2b002acff@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2269,10 +2113,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/d582d44f-98c1-4ed0-87e8-6cafc2e40195#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/d582d44f-98c1-4ed0-87e8-6cafc2e40195#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a8ad64766a013f2abd5c5c46af64d4ac@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2282,10 +2126,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/df519a76-e7f5-47ef-bd45-d67f9e29409b#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/df519a76-e7f5-47ef-bd45-d67f9e29409b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "10e1b4118e6d81e03eff661edb592f64@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2295,23 +2139,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/670d0412-4bb2-4011-928e-7760dc4407a6#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/670d0412-4bb2-4011-928e-7760dc4407a6#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
-  },
-  "bcb45c54489cba7d22c7c63292b556f1@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T16:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 118,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261204T100527Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "31b6750349ea8a8704065bc2ca99e969@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
@@ -2334,10 +2165,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 127,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96683/ae58fae4-25a6-465a-a063-0268ad52f211#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96683/ae58fae4-25a6-465a-a063-0268ad52f211#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "e50f5457d03c15b6e659f54875490258@fuori-programma-cosenza": {
     "title": "BEHEMOTH!UNA VITA DA RICOMPORRE",
@@ -2620,10 +2451,10 @@
     "room": "Sala 4",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96684/24ba7619-1d5a-4f11-8d8b-866539ec7080#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/96684/24ba7619-1d5a-4f11-8d8b-866539ec7080#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "81edcd0171cf74a551112dfd0903c608@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2633,10 +2464,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/2d5894bc-3957-4ea8-b4b7-92c65b6d376e#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/2d5894bc-3957-4ea8-b4b7-92c65b6d376e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261206T012640Z"
+    "sequence": 3,
+    "modified": "20261209T075208Z"
   },
   "125de7065c305b815309abfda57908ba@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2646,10 +2477,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/67a03119-acef-4657-bb07-8b9aae144f9b#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/67a03119-acef-4657-bb07-8b9aae144f9b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "beb8922d44ca0868aaff6a0930ec3b81@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2659,10 +2490,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/7aeffbd3-d99b-414c-a2cb-4bd108d0e3c4#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/7aeffbd3-d99b-414c-a2cb-4bd108d0e3c4#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "df9ad483b8b51636bc3b5171f9877362@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2672,10 +2503,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/2b2c0f86-b2be-496f-b7d9-009c13766e2f#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/2b2c0f86-b2be-496f-b7d9-009c13766e2f#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "1b25aa00b42485a351b056c448175375@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2685,10 +2516,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/3615b9a9-a878-4559-bc6d-8e5a0ff2f1c2#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/3615b9a9-a878-4559-bc6d-8e5a0ff2f1c2#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "0650cbe387feec7d0350d006be27bf4d@fuori-programma-cosenza": {
     "title": "BUDDY",
@@ -2698,10 +2529,10 @@
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 96,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95690/9553254b-4f18-4319-b330-bebadf1e0ecb#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/9553254b-4f18-4319-b330-bebadf1e0ecb#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T083104Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "02cc696c156050d58b75940552a3fbf5@fuori-programma-cosenza": {
     "title": "DUNE (RE-RELEASE)",
@@ -2789,10 +2620,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/151791f0-a549-492f-8a14-efedc21a30a4#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/151791f0-a549-492f-8a14-efedc21a30a4#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "2adba715946dc91525b1e2e9f8d4ec8b@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -2802,10 +2633,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/174aea6a-00fa-40e2-8768-f98981ea17cc#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/174aea6a-00fa-40e2-8768-f98981ea17cc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261208T225840Z"
+    "sequence": 1,
+    "modified": "20261209T075208Z"
   },
   "a22e4e1af930b753247bea82efdf79c3@fuori-programma-cosenza": {
     "title": "NOVEMBRE 1963 - L'ASSASSINIO DI J.F. KENNEDY",
@@ -3223,19 +3054,6 @@
     "sequence": 0,
     "modified": "20261208T225840Z"
   },
-  "dfd03850a092512efd11f078bd6379ce@fuori-programma-cosenza": {
-    "title": "SHREK - 25ESIMO ANNIVERSARIO",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-08T19:00:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261204T100527Z"
-  },
   "f0d139f5419415760995b72355893a2b@fuori-programma-cosenza": {
     "title": "SHREK - 25ESIMO ANNIVERSARIO",
     "venueId": "garden",
@@ -3249,11 +3067,11 @@
     "sequence": 0,
     "modified": "20261205T044048Z"
   },
-  "a3071679dec6dec351160ca15ae44962@fuori-programma-cosenza": {
+  "92dd5c5da11e32caf627afb7d26e6571@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO - oggi sospeso",
     "venueId": "garden",
     "venue": "Garden",
-    "start": "2026-12-08T20:20:00",
+    "start": "2026-12-09T20:20:00",
     "room": "Sala B",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
@@ -3262,11 +3080,193 @@
     "sequence": 0,
     "modified": "20261208T225840Z"
   },
-  "92dd5c5da11e32caf627afb7d26e6571@fuori-programma-cosenza": {
+  "3432cffb9a5e20c59785d06903225076@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-08T21:15:00",
+    "room": "Sala 1",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 140,
+    "url": "https://zumpano.andromeda.18tickets.it/film/97274/1b3ad5be-c892-4be9-a3ef-b4041b660220#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261206T012640Z"
+  },
+  "29e0254b84da5ca531f88a1d9c7b86a3@fuori-programma-cosenza": {
+    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T21:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27291",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "7598de511b5bd66d9248711d249eeec2@fuori-programma-cosenza": {
+    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-08T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 188,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/111610/7c1523dc-7342-446f-9051-dfcc636df982#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261203T221602Z"
+  },
+  "aa076b585554c6c0cfb06f2de4888a32@fuori-programma-cosenza": {
+    "title": "IL RE DEI RE. LA PIÙ GRANDE STORIA MAI RACCONTATA",
+    "venueId": "citrigno",
+    "venue": "Citrigno",
+    "start": "2026-12-08T17:00:00",
+    "room": "Sala 2",
+    "location": "Via Adige 13, Cosenza (CS)",
+    "minutes": 104,
+    "url": "https://citrigno.cosenzacinema.18tickets.it/film/116560/e51df4fa-aa7c-4f98-85e9-216389a9c43f#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261202T133104Z"
+  },
+  "167b4b1dddc8d613d15d71b57ecb324f@fuori-programma-cosenza": {
+    "title": "HEXE: IL REGNO DELLE STREGHE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T16:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 109,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261208T225840Z"
+  },
+  "bee7869c649bc7d1a33eed711e7ce0e4@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-08T16:30:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 105,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/f5cedc06-4a51-4aaf-a051-b40ae3f37837#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261206T012640Z"
+  },
+  "369b522e8f1ddde669264ee9fd8da497@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-08T18:20:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 105,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/0744d5a5-57e1-4ba3-9856-240ce04eb232#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261206T012640Z"
+  },
+  "3fd32226cb5894b437b402a83115eb64@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-08T20:10:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 105,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3250bef2-f1e7-434c-911f-2f2250e9e289#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261206T012640Z"
+  },
+  "dc7a39d318441dc2800bcdc67fdcc6a5@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-08T22:00:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 105,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263/3a698bbc-6bab-4b4c-b779-a17787c0a3fe#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261206T012640Z"
+  },
+  "6a8b7045889a38a656a8241123689ed2@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T18:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261208T225840Z"
+  },
+  "cb28829eaafe05e59ffd3776f48da7ee@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T20:10:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261208T225840Z"
+  },
+  "37a0971ab3657602b8a89232e38eec21@fuori-programma-cosenza": {
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T22:15:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 91,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261208T225840Z"
+  },
+  "bcb45c54489cba7d22c7c63292b556f1@fuori-programma-cosenza": {
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T16:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 118,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "dfd03850a092512efd11f078bd6379ce@fuori-programma-cosenza": {
+    "title": "SHREK - 25ESIMO ANNIVERSARIO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-08T19:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 0,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27290",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261204T100527Z"
+  },
+  "a3071679dec6dec351160ca15ae44962@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO - oggi sospeso",
     "venueId": "garden",
     "venue": "Garden",
-    "start": "2026-12-09T20:20:00",
+    "start": "2026-12-08T20:20:00",
     "room": "Sala B",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
