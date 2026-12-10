@@ -49,10 +49,17 @@
       h.classList.toggle('is-hidden',y>last&&y>h.offsetHeight);
       last=y;
     },{passive:true});
+    // Barra delle sezioni scorrevole: la voce corrente deve essere in vista.
+    window.fpNav=function(){
+      var n=document.querySelector('.section-nav'),a=n&&n.querySelector('[aria-current]');
+      if(n)n.scrollLeft=a?a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2:0;
+    };
+    addEventListener('DOMContentLoaded',window.fpNav);
   })();`;
 
   // Cambio pagina dal router: i blocchi della nuova pagina compaiono in sequenza.
   afterNavigate(({ from, to }) => {
+    (window as Window & { fpNav?: () => void }).fpNav?.();
     if (!from || from.url.pathname === to?.url.pathname || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const wrapper = document.querySelector('.page-enter');
     wrapper?.classList.add('is-new');
@@ -78,7 +85,7 @@
 <svelte:head>
   {@html `<script>${pageMotion}</script>`}
   {@html `<script>${mastheadScroll}</script>`}
-  <link rel="stylesheet" href="/styles.css?v=20261210b" />
+  <link rel="stylesheet" href="/styles.css?v=20261210c" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
   <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
@@ -107,20 +114,21 @@
     <span class="masthead-location">Cosenza e Rende</span>
   </div>
 
-  {#if isHome}
-    <div class="view-switcher" role="tablist" aria-label="Modalità di visualizzazione">
-      <button class="view-pill active" id="btn-view-movies" role="tab" aria-selected="true" data-view="movies">Per Film</button>
-      <button class="view-pill" id="btn-view-schedule" role="tab" aria-selected="false" data-view="schedule">Per Giorno</button>
-    </div>
-  {:else}
-    <nav class="view-switcher section-nav" aria-label="Programmazione">
+  <!-- Stessa barra in tutte le pagine: sulla home le prime due voci cambiano vista senza ricaricare. -->
+  <nav class="view-switcher section-nav" aria-label="Programmazione">
+    {#if isHome}
+      <div class="view-tabs" role="tablist" aria-label="Modalità di visualizzazione">
+        <button class="view-pill active" id="btn-view-movies" role="tab" aria-selected="true" data-view="movies">Per Film</button>
+        <button class="view-pill" id="btn-view-schedule" role="tab" aria-selected="false" data-view="schedule">Per Giorno</button>
+      </div>
+    {:else}
       <a class="view-pill" href="/" data-sveltekit-reload>Per Film</a>
       <a class="view-pill" href="/?view=schedule" data-sveltekit-reload>Per Giorno</a>
-      <a class="view-pill section-pill" href="/prossimamente" aria-current={current('/prossimamente')}>Prossimamente</a>
-      <a class="view-pill section-pill" href="/maratona" aria-current={current('/maratona')}>Maratona</a>
-      <a class="view-pill section-pill" href="/cinema" aria-current={current('/cinema')}>Cinema</a>
-    </nav>
-  {/if}
+    {/if}
+    <a class="view-pill section-pill" href="/prossimamente" aria-current={current('/prossimamente')}>Prossimamente</a>
+    <a class="view-pill section-pill" href="/maratona" aria-current={current('/maratona')}>Maratona</a>
+    <a class="view-pill section-pill" href="/cinema" aria-current={current('/cinema')}>Cinema</a>
+  </nav>
 
   <div class="masthead-actions">
     <nav class="masthead-links" aria-label="Sezioni">
@@ -230,6 +238,7 @@
   /* Header: link di sezione come testo, azioni come pulsanti-icona. */
   :global(.masthead .view-switcher) { border-radius: 10px; }
   :global(.masthead .view-pill) { border-radius: 8px; }
+  :global(.masthead .view-tabs) { display: contents; }
   :global(.masthead a.view-pill) { display: inline-flex; align-items: center; justify-content: center; }
   :global(.masthead .masthead-actions) { gap: 6px; }
   :global(.masthead .masthead-links) { display: flex; align-items: center; gap: 2px; margin-right: 6px; }
@@ -277,7 +286,9 @@
     :global(.masthead .view-switcher) { flex: 1 0 100%; }
     :global(.masthead .section-nav) { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
     :global(.masthead .section-nav::-webkit-scrollbar) { display: none; }
-    /* Sfumatura sul bordo destro: fa capire che la barra scorre. */
+    /* Sfumatura sul bordo destro: fa capire che la barra scorre. Lo spazio in
+       coda evita che resti sfumata l'ultima voce. */
+    :global(.masthead .section-nav) { padding-right: 28px; }
     :global(.masthead .section-nav) { mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
     :global(.masthead .section-nav .view-pill) { flex: 0 0 auto; padding-inline: 14px; white-space: nowrap; }
     :global(.masthead .section-nav .view-pill.section-pill) { display: inline-flex; }

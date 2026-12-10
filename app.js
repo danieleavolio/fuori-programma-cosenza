@@ -975,7 +975,7 @@ function showVenueSchedule(venueId) {
 
   selectedDate = venueNextDate(venueId) || getTodayString();
   currentView = 'schedule';
-  $$('.view-pill').forEach((button) => {
+  $$('.view-pill[data-view]').forEach((button) => {
     const active = button.dataset.view === 'schedule';
     button.classList.toggle('active', active);
     button.setAttribute('aria-selected', String(active));
@@ -1423,7 +1423,7 @@ function renderAiringNow() {
 function revealFilm(movieId) {
   const needsViewSwitch = currentView !== 'movies';
   currentView = 'movies';
-  $$('.view-pill').forEach((button) => {
+  $$('.view-pill[data-view]').forEach((button) => {
     const active = button.dataset.view === 'movies';
     button.classList.toggle('active', active);
     button.setAttribute('aria-selected', String(active));
@@ -1748,10 +1748,10 @@ async function loadSchedule({ fresh = false } = {}) {
 // ==========================================
 
 // Switcher Viste (Per Film | Per Giorno)
-$$('.view-pill').forEach((btn) => {
+$$('.view-pill[data-view]').forEach((btn) => {
   btn.addEventListener('click', () => {
     const update = () => {
-      $$('.view-pill').forEach((b) => {
+      $$('.view-pill[data-view]').forEach((b) => {
         b.classList.toggle('active', b === btn);
         b.setAttribute('aria-selected', String(b === btn));
       });
@@ -1823,7 +1823,7 @@ $$('[data-movie-layout]').forEach((button) => {
 // Pulsante preferiti in Topbar
 function showFavoritesView() {
   currentView = 'movies';
-  $$('.view-pill').forEach((b) => {
+  $$('.view-pill[data-view]').forEach((b) => {
     b.classList.toggle('active', b.dataset.view === 'movies');
     b.setAttribute('aria-selected', String(b.dataset.view === 'movies'));
   });
@@ -2074,14 +2074,14 @@ function applyBootView() {
   if (view === 'schedule') {
     currentView = 'schedule';
     selectedDate = getTodayString();
-    $$('.view-pill').forEach((button) => {
+    $$('.view-pill[data-view]').forEach((button) => {
       const active = button.dataset.view === 'schedule';
       button.classList.toggle('active', active);
       button.setAttribute('aria-selected', String(active));
     });
   } else if (view === 'favorites') {
     currentView = 'movies';
-    $$('.view-pill').forEach((button) => {
+    $$('.view-pill[data-view]').forEach((button) => {
       const active = button.dataset.view === 'movies';
       button.classList.toggle('active', active);
       button.setAttribute('aria-selected', String(active));
