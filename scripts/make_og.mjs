@@ -162,7 +162,54 @@ async function pool(items, size, worker) {
   return results;
 }
 
+// Banner delle mail: le locandine in sala, a ventaglio. Nome fisso perché le
+// mail lo richiamano per URL (static/og/newsletter-banner.jpg).
+async function buildBanner() {
+  const W = 1120;
+  const H = 440;
+  const showCount = (movie) => (movie.shows || []).reduce((total, group) => total + (group.shows?.length || 0), 0);
+  const candidates = (schedule.movies || []).filter((movie) => movie.poster && showCount(movie))
+    .sort((a, b) => showCount(b) - showCount(a)).slice(0, 14);
+  const covers = [];
+  for (const movie of candidates) {
+    if (covers.length === 7) break;
+    try {
+      covers.push(await sharp(await download(movie.poster, 12000)).resize(210, 315, { fit: 'cover', position: 'attention' }).toBuffer());
+    } catch {
+      // Locandina non raggiungibile: si usa la successiva.
+    }
+  }
+  const layers = [];
+  for (let index = 0; index < covers.length; index += 1) {
+    const offset = index - (covers.length - 1) / 2;
+    const framed = await sharp(covers[index])
+      .extend({ top: 4, bottom: 4, left: 4, right: 4, background: '#faf7ed' }).png().toBuffer();
+    // Due passaggi: in uno solo sharp ruoterebbe prima di aggiungere la cornice.
+    const tile = await sharp(framed).rotate(offset * 6, { background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer();
+    const { width, height } = await sharp(tile).metadata();
+    layers.push({
+      input: tile,
+      left: Math.round(W / 2 + offset * 150 - width / 2),
+      top: Math.round(200 + offset * offset * 9 - height / 2)
+    });
+  }
+  const holes = (y) => Array.from({ length: 28 }, (_, i) => `<rect x="${12 + i * 40}" y="${y}" width="18" height="12" rx="3" fill="#faf7ed" fill-opacity="0.75"/>`).join('');
+  const base = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
+    <defs><radialGradient id="light" cx="50%" cy="35%" r="70%"><stop offset="0%" stop-color="#2c3a57"/><stop offset="100%" stop-color="#0e1016"/></radialGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#light)"/></svg>`;
+  const overlay = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
+    <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="35%" stop-color="#0e1016" stop-opacity="0"/><stop offset="82%" stop-color="#0e1016" stop-opacity="0.96"/></linearGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#fade)"/>
+    <rect width="${W}" height="30" fill="#0e1016"/><rect y="${H - 30}" width="${W}" height="30" fill="#0e1016"/>${holes(9)}${holes(H - 21)}
+    <text x="${W / 2}" y="364" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-style="italic" font-weight="700" fill="#faf7ed" text-anchor="middle">Fuori programma</text>
+    <text x="${W / 2}" y="394" font-family="${MONO}" font-size="17" fill="#ff8a7d" letter-spacing="4" text-anchor="middle">IL CINEMA A COSENZA E RENDE</text></svg>`;
+  await writeFile(path.join(outDir, 'newsletter-banner.jpg'), await sharp(Buffer.from(base))
+    .composite([...layers, { input: Buffer.from(overlay), left: 0, top: 0 }])
+    .jpeg({ quality: 82, mozjpeg: true }).toBuffer());
+}
+
 await mkdir(outDir, { recursive: true });
+await buildBanner();
 
 const defaultImage = await publish('default.png', await sharp(Buffer.from(defaultSvg())).png({ compressionLevel: 9 }).toBuffer());
 

@@ -4,78 +4,112 @@
 export const esc = (value) => String(value ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const INK = '#18181b';
-const MUTED = '#5f6368';
-const LINE = '#e4e4e7';
-const LINK = '#1d4ed8';
+// Identità «biglietto del cinema»: carta crema, inchiostro, rosso sala.
+const INK = '#17191f';
+const MUTED = '#62646c';
+const LINE = '#e6dfca';
+const PAPER = '#faf7ed';
+const RED = '#c9321f';
+const NIGHT = '#0e1016';
+const SERIF = "Georgia,'Times New Roman',serif";
+const SANS = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 
-function shell({ preheader, body, footer }) {
+function shell({ origin, preheader, body, footer }) {
+  // La data nell'URL evita che i client mail tengano in cache il banner vecchio.
+  const banner = `${origin}/og/newsletter-banner.jpg?v=${new Date().toISOString().slice(0, 10)}`;
   return `<!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fuori programma</title></head>
-<body style="margin:0;padding:0;background:#f4f4f5;color:${INK};font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Fuori programma</title></head>
+<body style="margin:0;padding:0;background:${NIGHT};color:${INK};font-family:${SANS};">
 <span style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(preheader)}</span>
-<div style="max-width:560px;margin:0 auto;padding:20px 14px;">
-  <div style="background:#ffffff;border:1px solid ${LINE};border-radius:12px;padding:22px 20px;">
-    <p style="margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:${MUTED};">Fuori programma · Cosenza e Rende</p>
+<div style="background:${NIGHT};padding:20px 10px;">
+<div style="max-width:560px;margin:0 auto;">
+  <a href="${esc(origin)}" style="display:block;"><img src="${esc(banner)}" width="560" alt="Fuori programma · il cinema a Cosenza e Rende" style="display:block;width:100%;height:auto;border:0;border-radius:14px 14px 0 0;color:${PAPER};font-family:${SERIF};font-size:24px;"></a>
+  <div style="background:${PAPER};border-radius:0 0 14px 14px;padding:26px 22px;">
     ${body}
   </div>
-  <p style="margin:14px 6px 0;font-size:12px;line-height:1.5;color:${MUTED};">${footer}</p>
-</div></body></html>`;
+  <p style="margin:16px 8px 0;font-size:12px;line-height:1.6;color:#9aa0ad;text-align:center;">${footer}</p>
+</div></div></body></html>`;
 }
 
 const button = (href, label) =>
-  `<p style="margin:20px 0;"><a href="${esc(href)}" style="display:inline-block;background:${INK};color:#ffffff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:8px;">${esc(label)}</a></p>`;
+  `<p style="margin:24px 0;text-align:center;"><a href="${esc(href)}" style="display:inline-block;background:${RED};color:#ffffff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border-radius:999px;">${esc(label)}</a></p>`;
+
+const kicker = (label) =>
+  `<p style="margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:${RED};">${esc(label)}</p>`;
+
+const title = (text, size = 28) =>
+  `<h1 style="margin:0 0 12px;font-family:${SERIF};font-style:italic;font-size:${size}px;line-height:1.2;color:${INK};">${esc(text)}</h1>`;
 
 export function renderConfirmEmail({ confirmUrl, origin, venueNames, typeLabels, frequencyLabel }) {
-  const lines = [
-    `Cinema: ${venueNames.join(', ')}`,
-    `Avvisi: ${typeLabels.join(', ')}`,
-    `Frequenza: ${frequencyLabel}`
+  const rows = [
+    ['Sale', venueNames.join(', ')],
+    ['In programma', typeLabels.join(', ')],
+    ['Quando', frequencyLabel]
   ];
+  const intro = 'Manca solo un clic: conferma l’indirizzo e le novità dei cinema di Cosenza e Rende ti trovano da sole.';
+  const outro = 'Il link vale 3 giorni. Se non sei stato tu, ignora questa mail: senza conferma non riceverai nulla.';
   const html = shell({
-    preheader: 'Conferma l’iscrizione per ricevere le novità dei cinema.',
-    body: `<h1 style="margin:0 0 10px;font-size:22px;line-height:1.25;">Conferma la tua iscrizione</h1>
-    <p style="margin:0 0 10px;font-size:15px;line-height:1.55;">Hai chiesto di ricevere le novità dei cinema di Cosenza e Rende. Per attivare la newsletter conferma il tuo indirizzo.</p>
-    ${button(confirmUrl, 'Conferma iscrizione')}
-    <p style="margin:0 0 6px;font-size:14px;line-height:1.55;color:${MUTED};">${lines.map(esc).join('<br>')}</p>
-    <p style="margin:14px 0 0;font-size:13px;line-height:1.55;color:${MUTED};">Il link vale 3 giorni. Se non sei stato tu, ignora questa mail: senza conferma non riceverai nulla.</p>`,
-    footer: `Fuori programma · <a href="${esc(origin)}" style="color:${MUTED};">${esc(origin.replace(/^https:\/\//, ''))}</a>`
+    origin,
+    preheader: 'Conferma l’iscrizione: il tuo posto è quasi riservato.',
+    body: `${kicker('Ultimo passo prima dei titoli di testa')}
+    ${title('Il tuo posto è quasi riservato')}
+    <p style="margin:0;font-size:15px;line-height:1.6;">${esc(intro)}</p>
+    ${button(confirmUrl, 'Conferma e prendi posto')}
+    <div style="border:2px dashed ${LINE};border-radius:12px;background:#ffffff;padding:6px 18px 12px;">
+      <p style="margin:10px 0 4px;font-family:${SERIF};font-style:italic;font-weight:700;font-size:16px;">🎟️ Il tuo biglietto</p>
+      ${rows.map(([name, value]) => `<p style="margin:10px 0 0;font-size:14px;line-height:1.5;"><span style="display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:${MUTED};">${esc(name)}</span>${esc(value)}</p>`).join('')}
+    </div>
+    <p style="margin:18px 0 0;font-size:14px;line-height:1.6;">Niente venti minuti di pubblicità prima dell’inizio, promesso: scriviamo solo quando c’è qualcosa da vedere. 🍿</p>
+    <p style="margin:14px 0 0;font-size:12px;line-height:1.55;color:${MUTED};">${esc(outro)}</p>`,
+    footer: `Fuori programma · <a href="${esc(origin)}" style="color:#9aa0ad;">${esc(origin.replace(/^https:\/\//, ''))}</a>`
   });
-  const text = ['Conferma la tua iscrizione', '', 'Hai chiesto di ricevere le novità dei cinema di Cosenza e Rende.',
-    `Per attivare la newsletter apri questo link: ${confirmUrl}`, '', ...lines, '',
-    'Il link vale 3 giorni. Se non sei stato tu, ignora questa mail: senza conferma non riceverai nulla.'].join('\n');
+  const text = ['Il tuo posto è quasi riservato', '', intro, `Conferma qui: ${confirmUrl}`, '',
+    ...rows.map(([name, value]) => `${name}: ${value}`), '', outro].join('\n');
   return { subject: 'Conferma l’iscrizione a Fuori programma', html, text };
 }
 
+// Scheda di un film: locandina a sinistra, titolo e una riga per cinema.
+function card(item, compact) {
+  const width = compact ? 56 : 104;
+  const poster = item.poster
+    ? `<td width="${width}" valign="top" style="padding:0 14px 0 0;"><a href="${esc(item.url)}"><img src="${esc(item.poster)}" width="${width}" alt="" style="display:block;width:${width}px;height:auto;border-radius:6px;"></a></td>`
+    : '';
+  const rows = item.rows.map((row) => `<div style="margin-top:6px;font-size:13px;line-height:1.5;"><strong>${esc(row.venue)}</strong><span style="color:${MUTED};"> · ${esc(row.detail)}</span></div>`).join('');
+  return `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:12px;background:#ffffff;border:1px solid ${LINE};border-radius:12px;"><tr><td style="padding:12px;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>${poster}
+      <td valign="top">
+        <a href="${esc(item.url)}" style="color:${INK};font-family:${SERIF};font-weight:700;font-size:${compact ? 16 : 20}px;line-height:1.25;text-decoration:none;">${esc(item.title)}</a>
+        ${item.meta ? `<div style="margin-top:4px;font-size:12px;line-height:1.5;color:${MUTED};">${esc(item.meta)}</div>` : ''}
+        ${rows}
+      </td>
+    </tr></table>
+  </td></tr></table>`;
+}
+
 /**
- * sections: [{ title, groups: [{ name, location, items: [{ title, url, poster, meta }] }] }]
+ * sections: [{ title, kicker, compact, items: [{ title, url, poster, meta, rows: [{ venue, detail }] }] }]
  */
 export function renderDigest({ sections, origin, manageUrl, unsubscribeUrl, subject, preheader }) {
-  const body = sections.map((section) => `
-    <h2 style="margin:22px 0 4px;font-size:18px;line-height:1.3;">${esc(section.title)}</h2>
-    ${section.groups.map((group) => `
-      <p style="margin:14px 0 6px;font-size:13px;font-weight:700;color:${MUTED};">${esc(group.name)}${group.location ? ` · ${esc(group.location)}` : ''}</p>
-      ${group.items.map((item) => `
-      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-top:1px solid ${LINE};"><tr>
-        ${item.poster ? `<td width="64" valign="top" style="padding:10px 12px 10px 0;"><a href="${esc(item.url)}"><img src="${esc(item.poster)}" width="52" alt="" style="display:block;width:52px;height:auto;border-radius:4px;"></a></td>` : ''}
-        <td valign="top" style="padding:10px 0;">
-          <a href="${esc(item.url)}" style="color:${LINK};font-weight:700;font-size:15px;text-decoration:none;">${esc(item.title)}</a>
-          ${item.meta ? `<div style="margin-top:3px;font-size:13px;line-height:1.5;color:${MUTED};">${esc(item.meta)}</div>` : ''}
-        </td>
-      </tr></table>`).join('')}`).join('')}`).join('');
+  const body = sections.map((section, index) => `
+    <div style="${index ? `margin-top:30px;border-top:2px dashed ${LINE};padding-top:24px;` : ''}">
+      ${kicker(section.kicker)}
+      ${title(section.title, 24)}
+      ${section.items.map((item) => card(item, section.compact)).join('')}
+    </div>`).join('');
 
   const html = shell({
+    origin,
     preheader,
     body: `${body}${button(origin, 'Apri la programmazione')}`,
     footer: `Ricevi questa mail perché ti sei iscritto a Fuori programma.<br>
-      <a href="${esc(manageUrl)}" style="color:${MUTED};">Cambia cinema o frequenza</a> ·
-      <a href="${esc(unsubscribeUrl)}" style="color:${MUTED};">Annulla l’iscrizione</a>`
+      <a href="${esc(manageUrl)}" style="color:#9aa0ad;">Cambia cinema o frequenza</a> ·
+      <a href="${esc(unsubscribeUrl)}" style="color:#9aa0ad;">Annulla l’iscrizione</a>`
   });
 
   const text = [
     ...sections.flatMap((section) => [section.title.toUpperCase(), '',
-      ...section.groups.flatMap((group) => [`${group.name}${group.location ? ` (${group.location})` : ''}`,
-        ...group.items.map((item) => `- ${item.title}${item.meta ? ` — ${item.meta}` : ''}\n  ${item.url}`), '']), '']),
+      ...section.items.flatMap((item) => [`- ${item.title}${item.meta ? ` — ${item.meta}` : ''}`,
+        ...item.rows.map((row) => `  ${row.venue}: ${row.detail}`), `  ${item.url}`]), '']),
     `Programmazione: ${origin}`, '',
     `Cambia cinema o frequenza: ${manageUrl}`,
     `Annulla l’iscrizione: ${unsubscribeUrl}`

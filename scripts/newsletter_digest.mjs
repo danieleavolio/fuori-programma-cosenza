@@ -19,10 +19,17 @@ export function compactDays(days) {
 
 const longDate = (iso) => new Intl.DateTimeFormat('it-IT', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(`${iso}T12:00:00Z`));
 
-function groupByVenue(items, venues) {
-  return venues
-    .map((venue) => ({ name: venue.name, location: venue.location, items: items.filter((item) => item.venue === venue.id) }))
-    .filter((group) => group.items.length);
+// Una scheda per film, con una riga per ogni cinema (nell'ordine dei cinema).
+function byFilm(items, venues) {
+  const films = new Map();
+  for (const venue of venues) {
+    for (const item of items.filter((entry) => entry.venue === venue.id)) {
+      const film = films.get(item.url) || { title: item.title, url: item.url, poster: item.poster, meta: item.meta, rows: [] };
+      film.rows.push({ venue: venue.name, detail: item.detail });
+      films.set(item.url, film);
+    }
+  }
+  return [...films.values()];
 }
 
 /**
@@ -39,14 +46,12 @@ export function buildDigest({ subscriber, state, schedule, venues, origin, now =
   const nowEvents = events.filter((event) => event.type === 'now');
   if (nowEvents.length) {
     sections.push({
+      kicker: 'Appena arrivati',
       title: 'Da oggi in programmazione',
-      groups: groupByVenue(nowEvents.map((event) => ({
+      items: byFilm(nowEvents.map((event) => ({
         venue: event.venue, title: event.title, url: event.url, poster: event.poster,
-        meta: [
-          event.detail?.from && event.detail.from > today ? `Dal ${longDate(event.detail.from)}` : 'Da oggi',
-          (event.detail?.genres || []).slice(0, 3).join(', '),
-          event.detail?.duration
-        ].filter(Boolean).join(' · ')
+        meta: [(event.detail?.genres || []).slice(0, 3).join(', '), event.detail?.duration].filter(Boolean).join(' · '),
+        detail: event.detail?.from && event.detail.from > today ? `dal ${longDate(event.detail.from)}` : 'da oggi'
       })), venues)
     });
   }
@@ -54,13 +59,12 @@ export function buildDigest({ subscriber, state, schedule, venues, origin, now =
   const soonEvents = events.filter((event) => event.type === 'soon');
   if (soonEvents.length) {
     sections.push({
+      kicker: 'Segnateli',
       title: 'Prossimamente al cinema',
-      groups: groupByVenue(soonEvents.map((event) => ({
+      items: byFilm(soonEvents.map((event) => ({
         venue: event.venue, title: event.title, url: event.url, poster: event.poster,
-        meta: [
-          event.detail?.localDate ? `Data indicata dal cinema: ${longDate(event.detail.localDate)}` : 'Annunciato dal cinema',
-          event.detail?.releaseDateIT ? `Uscita in Italia: ${longDate(event.detail.releaseDateIT)}` : ''
-        ].filter(Boolean).join(' · ')
+        meta: event.detail?.releaseDateIT ? `Uscita in Italia: ${longDate(event.detail.releaseDateIT)}` : '',
+        detail: event.detail?.localDate ? `data indicata: ${longDate(event.detail.localDate)}` : 'annunciato dal cinema'
       })), venues)
     });
   }
@@ -71,11 +75,16 @@ export function buildDigest({ subscriber, state, schedule, venues, origin, now =
     const items = Object.entries(program).flatMap(([venue, list]) => list.map(({ movie, days }) => ({
       venue, title: movie.title, poster: movie.poster,
       url: `${origin}/film/${filmSlug(movie)}`,
-      meta: compactDays(days)
+      detail: compactDays(days)
     })));
     if (items.length) {
       weekend = true;
-      sections.push({ title: 'Il weekend al cinema', groups: groupByVenue(items, venues) });
+      sections.push({
+        kicker: 'Da venerdì a domenica',
+        title: 'Il weekend al cinema',
+        compact: true,
+        items: byFilm(items, venues).sort((a, b) => a.title.localeCompare(b.title, 'it'))
+      });
     }
   }
 

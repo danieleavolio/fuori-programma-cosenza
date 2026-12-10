@@ -1,16 +1,29 @@
 import { fail } from '@sveltejs/kit';
 import { ogForPage } from '../../lib/server/og';
 import { siteOrigin } from '../../lib/server/site';
-import { venues } from '../../lib/server/data';
+import { movies, venues } from '../../lib/server/data';
 import { newsletterConfig, tooMany, turnstileOk, venueIds } from '../../lib/server/newsletter';
 import { FREQUENCY_LABELS, TYPE_LABELS, cleanEmail, normalizePrefs, signToken } from '../../lib/newsletter/core.mjs';
 import { renderConfirmEmail } from '../../lib/newsletter/mail.mjs';
 import type { Actions, PageServerLoad } from './$types';
 
+// I film con più spettacoli, per le locandine della pagina e l'esempio di mail.
+function highlights() {
+  const count = (movie: (typeof movies)[number]) => movie.shows.reduce((total, group) => total + group.shows.length, 0);
+  return movies.filter((movie) => movie.poster && count(movie))
+    .sort((a, b) => count(b) - count(a)).slice(0, 5)
+    .map((movie) => ({
+      title: movie.title,
+      poster: movie.poster!,
+      venue: venues.find((venue) => venue.id === movie.shows[0].venue)?.name ?? ''
+    }));
+}
+
 export const load: PageServerLoad = () => {
   const config = newsletterConfig();
   return {
     venues,
+    highlights: highlights(),
     enabled: Boolean(config),
     turnstileSiteKey: config?.turnstile.siteKey || '',
     canonical: `${siteOrigin}/newsletter`,
