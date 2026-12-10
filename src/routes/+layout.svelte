@@ -35,6 +35,21 @@
     }
   })();`;
 
+  // Mobile: la testata si ritira scorrendo giù e torna appena si risale (lo stile
+  // è sotto, solo sotto i 700px). Inline per la stessa ragione di pageMotion.
+  // Il limite in basso evita che il rimbalzo di iOS la faccia riapparire.
+  const mastheadScroll = `(function(){
+    var last=0;
+    addEventListener('scroll',function(){
+      var h=document.querySelector('.masthead');
+      if(!h)return;
+      var y=Math.max(0,Math.min(scrollY,document.documentElement.scrollHeight-innerHeight));
+      if(Math.abs(y-last)<8)return;
+      h.classList.toggle('is-hidden',y>last&&y>h.offsetHeight);
+      last=y;
+    },{passive:true});
+  })();`;
+
   // Cambio pagina dal router: i blocchi della nuova pagina compaiono in sequenza.
   afterNavigate(({ from, to }) => {
     if (!from || from.url.pathname === to?.url.pathname || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -61,6 +76,7 @@
 
 <svelte:head>
   {@html `<script>${pageMotion}</script>`}
+  {@html `<script>${mastheadScroll}</script>`}
   <link rel="stylesheet" href="/styles.css?v=20261210a" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
@@ -209,6 +225,9 @@
       :global(.movie-catalog-card:hover) { box-shadow: 0 6px 18px rgba(0, 0, 0, .08); }
     }
   }
+  @media (max-width: 699px) and (prefers-reduced-motion: no-preference) {
+    :global(.masthead) { transition: transform 220ms var(--ease); }
+  }
   /* Header: link di sezione come testo, azioni come pulsanti-icona. */
   :global(.masthead .view-switcher) { border-radius: 10px; }
   :global(.masthead .view-pill) { border-radius: 8px; }
@@ -250,6 +269,9 @@
      aveva nessuna voce attiva. */
   @media (max-width: 699px) {
     :global(.masthead) { align-items: center; }
+    /* Resta sticky, si sposta solo con transform: il contenuto non salta.
+       Con il focus da tastiera dentro resta visibile. */
+    :global(.masthead.is-hidden:not(:has(:focus-visible))) { transform: translateY(-100%); }
     :global(.masthead .masthead-brand) { flex: 1 1 auto; min-width: 0; }
     :global(.masthead .masthead-links) { display: none; }
     :global(.masthead .masthead-actions) { flex: 0 0 auto; margin-left: 0; }
