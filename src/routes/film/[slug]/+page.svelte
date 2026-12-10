@@ -49,7 +49,7 @@
     <div class="film-summary-actions">
       <a class="film-action primary" href="/programmazione/oggi">Cosa danno oggi</a>
       <a class="film-action" href="/prossimamente">Prossimamente</a>
-      <a class="film-action" href="/calendario">Segui i cinema nel calendario</a>
+      <a class="film-action" href="/newsletter">Ricevi le novità via mail</a>
       <a class="film-action" href="/cinema">Tutti i cinema</a>
       <a class="film-action" href="/archivio">Altri film passati</a>
     </div>
@@ -80,7 +80,7 @@
     {/if}
     <div class="film-summary-actions">
       {#if data.movie.trailer}<a class="film-action" href={data.movie.trailer} target="_blank" rel="nofollow noopener">Trailer ↗</a>{/if}
-      <a class="film-action" href="/calendario">Segui i cinema nel calendario</a>
+      <a class="film-action" href="/newsletter">Ricevi le novità via mail</a>
     </div>
   </div>
 </article>

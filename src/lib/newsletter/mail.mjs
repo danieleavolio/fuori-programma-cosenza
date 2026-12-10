@@ -11,7 +11,7 @@ const LINE = '#e6dfca';
 const PAPER = '#faf7ed';
 const RED = '#c9321f';
 const NIGHT = '#0e1016';
-const SERIF = "Georgia,'Times New Roman',serif";
+const HEAD = "'Barlow Condensed','Arial Narrow','Roboto Condensed','Helvetica Neue',Arial,sans-serif";
 const SANS = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 
 function shell({ origin, preheader, body, footer }) {
@@ -23,7 +23,7 @@ function shell({ origin, preheader, body, footer }) {
 <span style="display:none;max-height:0;overflow:hidden;opacity:0;">${esc(preheader)}</span>
 <div style="background:${NIGHT};padding:20px 10px;">
 <div style="max-width:560px;margin:0 auto;">
-  <a href="${esc(origin)}" style="display:block;"><img src="${esc(banner)}" width="560" alt="Fuori programma · il cinema a Cosenza e Rende" style="display:block;width:100%;height:auto;border:0;border-radius:14px 14px 0 0;color:${PAPER};font-family:${SERIF};font-size:24px;"></a>
+  <a href="${esc(origin)}" style="display:block;"><img src="${esc(banner)}" width="560" alt="Fuori programma · il cinema a Cosenza e Rende" style="display:block;width:100%;height:auto;border:0;border-radius:14px 14px 0 0;color:${PAPER};font-family:${HEAD};font-size:24px;"></a>
   <div style="background:${PAPER};border-radius:0 0 14px 14px;padding:26px 22px;">
     ${body}
   </div>
@@ -38,7 +38,7 @@ const kicker = (label) =>
   `<p style="margin:0 0 6px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:${RED};">${esc(label)}</p>`;
 
 const title = (text, size = 28) =>
-  `<h1 style="margin:0 0 12px;font-family:${SERIF};font-style:italic;font-size:${size}px;line-height:1.2;color:${INK};">${esc(text)}</h1>`;
+  `<h1 style="margin:0 0 12px;font-family:${HEAD};text-transform:uppercase;font-weight:700;font-size:${size}px;line-height:1.2;color:${INK};">${esc(text)}</h1>`;
 
 export function renderConfirmEmail({ confirmUrl, origin, venueNames, typeLabels, frequencyLabel }) {
   const rows = [
@@ -56,7 +56,7 @@ export function renderConfirmEmail({ confirmUrl, origin, venueNames, typeLabels,
     <p style="margin:0;font-size:15px;line-height:1.6;">${esc(intro)}</p>
     ${button(confirmUrl, 'Conferma e prendi posto')}
     <div style="border:2px dashed ${LINE};border-radius:12px;background:#ffffff;padding:6px 18px 12px;">
-      <p style="margin:10px 0 4px;font-family:${SERIF};font-style:italic;font-weight:700;font-size:16px;">🎟️ Il tuo biglietto</p>
+      <p style="margin:10px 0 4px;font-family:${HEAD};text-transform:uppercase;font-weight:700;font-size:16px;">🎟️ Il tuo biglietto</p>
       ${rows.map(([name, value]) => `<p style="margin:10px 0 0;font-size:14px;line-height:1.5;"><span style="display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:${MUTED};">${esc(name)}</span>${esc(value)}</p>`).join('')}
     </div>
     <p style="margin:18px 0 0;font-size:14px;line-height:1.6;">Niente venti minuti di pubblicità prima dell’inizio, promesso: scriviamo solo quando c’è qualcosa da vedere. 🍿</p>
@@ -78,7 +78,7 @@ function card(item, compact) {
   return `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin-top:12px;background:#ffffff;border:1px solid ${LINE};border-radius:12px;"><tr><td style="padding:12px;">
     <table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>${poster}
       <td valign="top">
-        <a href="${esc(item.url)}" style="color:${INK};font-family:${SERIF};font-weight:700;font-size:${compact ? 16 : 20}px;line-height:1.25;text-decoration:none;">${esc(item.title)}</a>
+        <a href="${esc(item.url)}" style="color:${INK};font-family:${HEAD};font-weight:700;font-size:${compact ? 16 : 20}px;line-height:1.25;text-decoration:none;">${esc(item.title)}</a>
         ${item.meta ? `<div style="margin-top:4px;font-size:12px;line-height:1.5;color:${MUTED};">${esc(item.meta)}</div>` : ''}
         ${rows}
       </td>

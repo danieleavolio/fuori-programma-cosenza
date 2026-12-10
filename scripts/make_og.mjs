@@ -201,7 +201,7 @@ async function buildBanner() {
     <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="35%" stop-color="#0e1016" stop-opacity="0"/><stop offset="82%" stop-color="#0e1016" stop-opacity="0.96"/></linearGradient></defs>
     <rect width="${W}" height="${H}" fill="url(#fade)"/>
     <rect width="${W}" height="30" fill="#0e1016"/><rect y="${H - 30}" width="${W}" height="30" fill="#0e1016"/>${holes(9)}${holes(H - 21)}
-    <text x="${W / 2}" y="364" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-style="italic" font-weight="700" fill="#faf7ed" text-anchor="middle">Fuori programma</text>
+    <text x="${W / 2}" y="364" font-family="'Arial Narrow', 'Roboto Condensed', ${SANS.replace(/'/g, '')}" font-size="60" font-weight="700" letter-spacing="2" fill="#faf7ed" text-anchor="middle">FUORI PROGRAMMA</text>
     <text x="${W / 2}" y="394" font-family="${MONO}" font-size="17" fill="#ff8a7d" letter-spacing="4" text-anchor="middle">IL CINEMA A COSENZA E RENDE</text></svg>`;
   await writeFile(path.join(outDir, 'newsletter-banner.jpg'), await sharp(Buffer.from(base))
     .composite([...layers, { input: Buffer.from(overlay), left: 0, top: 0 }])
@@ -218,7 +218,6 @@ const pageDefinitions = [
   ['stasera', 'Cinema stasera', 'Cosa vedere dalle 20: film, sale e orari a confronto.'],
   ['weekend', 'Al cinema nel weekend', 'Film e spettacoli di venerdì, sabato e domenica.'],
   ['prossimamente', 'Prossimamente', 'I film in arrivo: locandine, date annunciate e fonti ufficiali.'],
-  ['calendario', 'Il cinema in agenda', 'Segui le tue sale con un calendario aggiornabile.'],
   ['cinema', 'Cinema a Cosenza e Rende', 'Tutte le sale della zona: indirizzi, telefoni, film e orari.'],
   ['cinema-cosenza', 'Cinema a Cosenza', 'Citrigno, Cinema Teatro Italia e Andromeda River: sale, film e orari.'],
   ['cinema-rende', 'Cinema a Rende', 'Garden e Unical Cinema: sale, film e orari a confronto.'],

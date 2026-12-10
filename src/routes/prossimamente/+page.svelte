@@ -21,48 +21,48 @@
     ]
   })));
 
-  function localEntries(group: typeof data.localAnnouncements[number]): CatalogEntry[] {
-    return group.movies.map((item) => ({
-      id: `${group.venue.id}-${item.title}`,
-      title: item.title,
-      poster: item.poster,
-      href: item.href || item.url,
-      external: !item.href,
-      state: item.localDateLabel ? `Dal ${item.localDateLabel}` : 'Data da annunciare',
-      meta: item.releaseLabel ? `Uscita italiana: ${item.releaseLabel}` : group.venue.name,
-      links: [{ label: 'Annuncio ufficiale ↗', href: item.url, external: true }]
-    }));
-  }
+  const announcedEntries = $derived(data.announcements.map((film): CatalogEntry => ({
+    id: film.id,
+    title: film.title,
+    poster: film.poster,
+    href: film.href || film.url,
+    external: !film.href,
+    state: film.dateLabel ? `Dal ${film.dateLabel}` : 'Data da annunciare',
+    meta: [film.venues.join(', '), film.originalToo ? 'anche in V.O.' : film.originalOnly ? 'in V.O.' : ''].filter(Boolean).join(' · '),
+    links: [{ label: 'Annuncio ufficiale ↗', href: film.url, external: true }]
+  })));
 </script>
 
-<Seo title={data.title} description="I film in arrivo nei cinema di Cosenza, Rende e Zumpano: locandine, date annunciate e fonti ufficiali, divisi per cinema." canonical={data.canonical} image={data.ogImage} imageAlt="Prossimamente: film in arrivo nei cinema di Cosenza, Rende e Zumpano" />
+<Seo title={data.title} description="I film in arrivo nei cinema di Cosenza, Rende e Zumpano: locandine, date annunciate, sale e fonti ufficiali." canonical={data.canonical} image={data.ogImage} imageAlt="Prossimamente: film in arrivo nei cinema di Cosenza, Rende e Zumpano" />
 <svelte:head>
   <JsonLd schema={data.schema} />
 </svelte:head>
 
+<div class="coming-page">
 <Breadcrumb schema={data.crumb.schema} trail={data.crumb.trail} />
 <section class="page-heading coming-heading" aria-labelledby="page-title">
   <h1 id="page-title">Prossimamente</h1>
-  <p>I film in arrivo nei cinema di Cosenza, Rende e Zumpano, con locandine, date annunciate e fonti ufficiali.</p>
+  <p>I film in arrivo nei cinema di Cosenza, Rende e Zumpano, con le sale che li annunciano. La data annunciata dal cinema non vuol dire che gli orari siano già prenotabili.</p>
 </section>
+
+<a class="nl-strip" href="/newsletter">
+  <span><strong>Non perderti le uscite</strong>Una mail quando un film viene annunciato o arriva in sala.</span>
+  <b>Iscriviti</b>
+</a>
 
 <CatalogLayout bind:layout />
 
-<p class="source-note newsletter-note">Vuoi saperlo appena un film viene annunciato o arriva in sala? <a href="/newsletter">Iscriviti alla newsletter</a> e scegli i cinema.</p>
-
-<p class="source-note">Film annunciati dalle sale, divisi per cinema. Le date pubblicate dal cinema sono distinte dalle uscite italiane e non indicano necessariamente orari già prenotabili.</p>
-
-{#each data.localAnnouncements as group (group.venue.id)}
-  <section class="cinema-section" aria-labelledby={`venue-${group.venue.id}`}>
-    <div class="section-heading">
-      <h2 id={`venue-${group.venue.id}`}>{group.venue.name}</h2>
-      <a class="section-note" href={group.movies[0].source} target="_blank" rel="noopener">Fonte: {group.movies[0].sourceName} ↗</a>
-    </div>
-    <MovieCollection entries={localEntries(group)} label={`Film annunciati da ${group.venue.name}`} {layout} />
-  </section>
-{:else}
-  <p class="no-times-note">Nessun annuncio disponibile nelle fonti ufficiali consultate.</p>
-{/each}
+<section class="cinema-section" aria-labelledby="announced">
+  <div class="section-heading">
+    <h2 id="announced">Annunciati dalle sale</h2>
+  </div>
+  {#if announcedEntries.length}
+    <MovieCollection entries={announcedEntries} label="Film annunciati dalle sale" {layout} />
+    <p class="sources">Fonti: {#each data.sources as source (source.url)}<a href={source.url} target="_blank" rel="noopener">{source.name} ↗</a>{/each}</p>
+  {:else}
+    <p class="no-times-note">Nessun annuncio disponibile nelle fonti ufficiali consultate.</p>
+  {/if}
+</section>
 
 <section class="cinema-section" aria-labelledby="national-releases">
   <div class="section-heading">
@@ -75,11 +75,23 @@
     <p class="no-times-note">Nessuna uscita futura con data italiana confermata.</p>
   {/if}
 </section>
+</div>
 
 <style>
+  .coming-page { --ticket: #c9321f; --poster-head: var(--poster); }
+  .coming-page :global(h1), .coming-page .section-heading h2 { font-family: var(--poster-head); font-weight: 800; text-transform: uppercase; line-height: 1.02; }
+  .coming-page :global(h1) { font-size: clamp(36px, 9vw, 52px); }
+  .coming-page .section-heading h2 { font-size: 26px; }
+  .coming-page :global(.movie-state) { display: inline-block; max-width: 100%; padding: 3px 9px; border-radius: 4px; background: var(--ticket); color: #fff; font-weight: 700; }
+  .nl-strip { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 16px; margin: 0 0 16px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  .nl-strip span { flex: 1 1 220px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+  .nl-strip strong { display: block; color: var(--ink); font: 800 20px/1.15 var(--poster-head); text-transform: uppercase; }
+  .nl-strip b { padding: 10px 18px; border-radius: 8px; background: var(--ticket); color: #fff; font-size: 13px; }
+  /* In griglia le sale restano visibili anche senza aprire la scheda. */
+  .coming-page :global(.movie-grid .movie-catalog-card .movie-credits) { display: block; }
+  .sources { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 12px 0 0; color: var(--muted); font-size: 12px; }
+  .sources a { min-height: 32px; display: inline-flex; align-items: center; color: var(--link); }
   .coming-heading { flex-direction: column; align-items: flex-start; gap: 8px; }
   .coming-heading p { max-width: 760px; line-height: 1.6; }
-  .source-note { margin: 0 0 20px; color: var(--muted); font-size: 13px; line-height: 1.6; }
   .section-heading { flex-wrap: wrap; gap: 8px 16px; }
-  a.section-note { min-height: 44px; display: inline-flex; align-items: center; color: var(--link); }
 </style>

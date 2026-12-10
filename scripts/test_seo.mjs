@@ -89,7 +89,7 @@ for (const url of urls) {
     assert.equal(iconMetadata.width, 192);
     assert.equal(iconMetadata.height, 192);
   }
-  if (!['/calendario', '/newsletter'].includes(path)) assert.match(html, /application\/ld\+json/, path);
+  if (path !== '/newsletter') assert.match(html, /application\/ld\+json/, path);
   if (path === '/prossimamente') {
     assert.doesNotMatch(html, /class="period-nav/);
     assert.match(html, /<h1\b[^>]*id="page-title"[^>]*>Prossimamente<\/h1>/);
@@ -137,7 +137,7 @@ const robots = await (await get('/robots.txt')).text();
 assert.match(robots, /Allow: \//);
 assert.ok(robots.includes(`Sitemap: ${origin}/sitemap.xml`));
 // I parametri dei filtri non devono creare nuove pagine canoniche.
-for (const path of ['/?view=schedule&utm_source=test', '/calendario?cinema=garden', '/prossimamente?utm_source=test']) {
+for (const path of ['/?view=schedule&utm_source=test', '/prossimamente?utm_source=test']) {
   const html = await (await get(path)).text();
   assert.equal(canonical(html), new URL(new URL(path, base).pathname, origin).href);
 }

@@ -65,7 +65,7 @@
     <li><a href="/programmazione/weekend">Cinema nel weekend</a>: venerdì, sabato e domenica.</li>
     <li><a href={`/cinema/${data.other.id}`}>Cinema a {data.other.name}</a>: le sale dell’altra città.</li>
     <li><a href="/maratona">Maratona</a>: più film nella stessa serata, uno dopo l’altro.</li>
-    <li><a href="/prossimamente">Prossimamente</a> e <a href="/calendario">calendario dei cinema</a> per seguire le sale che frequenti.</li>
+    <li><a href="/prossimamente">Prossimamente</a> e <a href="/newsletter">newsletter</a> per seguire le sale che frequenti.</li>
   </ul>
   <p class="no-times-note">Fuori programma è una guida indipendente: gli orari sono quelli pubblicati dalle sale e si confermano sempre sulla biglietteria ufficiale.</p>
 </section>

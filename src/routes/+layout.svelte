@@ -1,4 +1,5 @@
 <script lang="ts">
+  import '@fontsource/barlow-condensed/700.css';
   import { page } from '$app/state';
   import { afterNavigate, onNavigate } from '$app/navigation';
 
@@ -77,7 +78,7 @@
 <svelte:head>
   {@html `<script>${pageMotion}</script>`}
   {@html `<script>${mastheadScroll}</script>`}
-  <link rel="stylesheet" href="/styles.css?v=20261210a" />
+  <link rel="stylesheet" href="/styles.css?v=20261210b" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
   <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
@@ -130,20 +131,16 @@
     <a class="fav-badge-btn history-btn" href="/archivio" aria-label="Film passati, non più in sala" title="Film passati" aria-current={current('/archivio')}>
       <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l3 2"></path></svg>
     </a>
+    <a class="calendar-btn newsletter-link" href="/newsletter" aria-label="Newsletter: ricevi le novità via mail" aria-current={current('/newsletter')}>
+      <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+      <span class="calendar-label">Newsletter</span>
+    </a>
     {#if isHome}
-      <button class="calendar-btn" id="calendar-open" type="button" aria-haspopup="dialog" aria-controls="calendar-dialog" aria-label="Segui i tuoi cinema nel calendario">
-        <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"></rect><line x1="16" y1="2" x2="16" y2="7"></line><line x1="8" y1="2" x2="8" y2="7"></line><line x1="3" y1="10" x2="21" y2="10"></line><line x1="12" y1="13" x2="12" y2="19"></line><line x1="9" y1="16" x2="15" y2="16"></line></svg>
-        <span class="calendar-label">Calendario</span>
-      </button>
       <button class="fav-badge-btn" id="fav-toggle-btn" type="button" aria-label="Film salvati" title="Film salvati" aria-pressed="false">
         <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
         <span class="fav-count" id="fav-count">0</span>
       </button>
     {:else}
-      <a class="calendar-btn" href="/calendario" aria-label="Segui i tuoi cinema nel calendario">
-        <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"></rect><line x1="16" y1="2" x2="16" y2="7"></line><line x1="8" y1="2" x2="8" y2="7"></line><line x1="3" y1="10" x2="21" y2="10"></line><line x1="12" y1="13" x2="12" y2="19"></line><line x1="9" y1="16" x2="15" y2="16"></line></svg>
-        <span class="calendar-label">Calendario</span>
-      </a>
       <a class="fav-badge-btn" href="/?view=favorites" data-sveltekit-reload aria-label="Film salvati" title="Film salvati">
         <svg class="icon-svg" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
       </a>
@@ -188,7 +185,6 @@
       <a href="/cinema/unical">Unical Cinema, Arcavacata</a>
       <a href="/cinema/andromeda-river">Andromeda River, Zumpano</a>
       <a href="/maratona">Maratona di film</a>
-      <a href="/calendario">Calendario dei cinema</a>
     </div>
   </nav>
 </footer>
@@ -228,6 +224,9 @@
   @media (max-width: 699px) and (prefers-reduced-motion: no-preference) {
     :global(.masthead) { transition: transform 220ms var(--ease); }
   }
+  :global(.masthead .newsletter-link) { border-color: #c9321f; }
+  :global(.masthead .newsletter-link .calendar-label) { display: inline; }
+  :global(:root) { --poster: 'Barlow Condensed', 'Arial Narrow', var(--display); }
   /* Header: link di sezione come testo, azioni come pulsanti-icona. */
   :global(.masthead .view-switcher) { border-radius: 10px; }
   :global(.masthead .view-pill) { border-radius: 8px; }

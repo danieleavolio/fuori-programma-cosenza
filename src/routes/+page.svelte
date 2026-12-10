@@ -8,7 +8,7 @@
   <meta name="google-site-verification" content="pcJ4_jepxpSEoTyEsHGYJ2XLyoelCmPYbdCb5JisBgE" />
   <JsonLd schema={data.schema} />
   {@html `<script>window.__FP_FILM_PATHS__=${JSON.stringify(data.paths).replace(/</g, '\\u003c')};window.__FP_POSTERS__=${JSON.stringify(data.posters).replace(/</g, '\\u003c')}</script>`}
-  <script src="/app.js?v=20261210a" defer></script>
+  <script src="/app.js?v=20261210b" defer></script>
 </svelte:head>
 
 <Seo title={data.title} description="Scopri cosa c’è al cinema oggi a Cosenza, Rende e Zumpano. Confronta film e orari di Andromeda River, Citrigno, Italia Tieri, Garden e Unical." canonical={data.canonical} image={data.ogImage} imageAlt="Fuori programma: film e orari dei cinema a Cosenza, Rende e Zumpano" />
@@ -192,62 +192,6 @@
   </button>
 </div>
 
-<dialog class="calendar-dialog" id="calendar-dialog" aria-labelledby="calendar-dialog-title">
-  <div class="calendar-dialog-head">
-    <p class="calendar-dialog-kicker">Il cinema, nella tua agenda</p>
-    <h2 id="calendar-dialog-title">Segui i tuoi cinema</h2>
-    <button class="calendar-dialog-close" id="calendar-close" type="button" aria-label="Chiudi">&times;</button>
-  </div>
-  <p class="calendar-dialog-intro">Aggiungili una volta alla tua app: la programmazione si aggiornerà in un calendario separato, senza importare ogni volta un file.</p>
-  <div class="calendar-selection-head">
-    <strong>1. Scegli uno o più cinema</strong>
-    <button type="button" class="text-button" id="calendar-select-all">Seleziona tutti</button>
-  </div>
-  <fieldset class="venue-choice-grid calendar-venues" id="calendar-venues">
-    <legend class="sr-only">Cinema da seguire</legend>
-  </fieldset>
-  <p class="calendar-summary" id="calendar-summary" aria-live="polite"></p>
-  <section class="calendar-subscribe" aria-labelledby="calendar-app-title">
-    <h3 id="calendar-app-title">2. Aggiungi alla tua app</h3>
-    <div class="calendar-apps">
-      <a id="calendar-google" class="calendar-app-link" href="#calendar-dialog-title"><strong>Scarica il file .ics</strong><small>Da importare una volta, senza aggiornamenti</small></a>
-      <a id="calendar-apple" class="calendar-app-link" href="#calendar-dialog-title"><strong>Apple Calendario</strong><small>Apri la richiesta di abbonamento</small></a>
-      <a id="calendar-outlook" class="calendar-app-link" href="#calendar-dialog-title" target="_blank" rel="noopener noreferrer"><strong>Outlook</strong><small>Aggiungi dalla versione web</small></a>
-      <button id="calendar-copy" type="button" class="calendar-app-link"><strong>Copia link</strong><small>Per altre app di calendario</small></button>
-    </div>
-    <p class="calendar-help" id="calendar-subscription-help">Un solo calendario per i cinema selezionati. Nessun promemoria per ogni proiezione; i tempi di aggiornamento dipendono dall’app. Per cambiare cinema, sostituisci l’abbonamento precedente.</p>
-    <details class="calendar-instructions">
-      <summary>Come aggiungerlo su Google Calendar</summary>
-      <p>Su computer apri Google Calendar, scegli Altri calendari → + → Da URL e incolla il link copiato qui: il calendario si aggiorna da solo e compare nell’app su iPhone e Android con lo stesso account Google. Il file .ics scaricato, invece, è una copia degli spettacoli attuali.</p>
-    </details>
-  </section>
-  <details class="calendar-export" id="calendar-export">
-    <summary>Preferisci una copia da importare?</summary>
-    <p>Il file non si aggiorna automaticamente. Puoi esportare anche soltanto i film salvati o un giorno.</p>
-    <div class="calendar-select">
-      <label for="calendar-export-mode">Cosa includere</label>
-      <select id="calendar-export-mode">
-        <option value="venues">I cinema selezionati</option>
-        <option value="favorites">I film salvati, nei cinema selezionati</option>
-        <option value="day">Un giorno, nei cinema selezionati</option>
-      </select>
-    </div>
-    <div class="calendar-select" id="calendar-day-row" hidden>
-      <label for="calendar-day">Giorno</label>
-      <select id="calendar-day"></select>
-    </div>
-    <label class="calendar-alarm">
-      <input type="checkbox" id="calendar-alarm" />
-      <span>Promemoria 45 minuti prima<small>Solo per gli eventi del file esportato</small></span>
-    </label>
-    <p id="calendar-export-summary" class="calendar-help" aria-live="polite"></p>
-    <button type="button" class="calendar-download" id="calendar-download">Scarica file .ics</button>
-  </details>
-  <div class="calendar-dialog-actions">
-    <button type="button" class="calendar-cancel" id="calendar-cancel">Fatto</button>
-  </div>
-  <p class="calendar-footnote">Gli orari possono cambiare: la scheda della sala resta la fonte ufficiale.</p>
-</dialog>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 

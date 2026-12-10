@@ -23,24 +23,36 @@ export const load: PageServerLoad = () => {
       };
     });
 
-  const localAnnouncements = venues
-    .map((venue) => ({
-      venue,
-      movies: comingSoon
-        .filter((item) => item.venue === venue.id)
-        .map((item) => {
-          const normalize = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g, ' ').trim();
-          const match = movies.find((movie) => normalize(movie.title) === normalize(item.title));
-          return {
-            ...item,
-            releaseDate: match?.releaseDateIT,
-            releaseLabel: match?.releaseDateIT ? isoDateLabel(match.releaseDateIT) : undefined,
-            localDateLabel: item.localDate ? isoDateLabel(item.localDate) : undefined,
-            href: match ? filmPath(match) : undefined
-          };
-        })
-    }))
-    .filter((group) => group.movies.length > 0);
+  // Una scheda per film: le sale che lo annunciano e le versioni originali stanno insieme.
+  const normalize = (value: string) => value.normalize('NFD').replace(/[̀-ͯ]/g, '').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g, ' ').trim();
+  const originalVersion = /[\s\-–(]*\bv\.\s?o\.\)?\s*$/i;
+  const films = new Map<string, typeof comingSoon>();
+  for (const item of comingSoon) {
+    const key = normalize(item.title.replace(originalVersion, ''));
+    films.set(key, [...(films.get(key) || []), item]);
+  }
+
+  const announcements = [...films].map(([key, items]) => {
+    const plain = items.filter((item) => !originalVersion.test(item.title));
+    const main = plain[0] || items[0];
+    const date = (plain.length ? plain : items).map((item) => item.localDate).filter(Boolean).sort()[0];
+    const match = movies.find((movie) => normalize(movie.title) === key);
+    return {
+      id: key,
+      title: main.title.replace(originalVersion, ''),
+      poster: main.poster,
+      url: main.url,
+      href: match ? filmPath(match) : undefined,
+      date,
+      dateLabel: date ? isoDateLabel(date) : undefined,
+      venues: venues.filter((venue) => items.some((item) => item.venue === venue.id)).map((venue) => venue.name),
+      originalToo: plain.length > 0 && plain.length < items.length,
+      originalOnly: !plain.length
+    };
+  }).sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
+
+  const sources = [...new Map(comingSoon.map((item) => [item.source, item.sourceName])).entries()]
+    .map(([url, name]) => ({ url, name }));
 
   const title = 'Prossimamente al cinema a Cosenza e Rende';
   const canonical = `${siteOrigin}/prossimamente`;
@@ -50,7 +62,8 @@ export const load: PageServerLoad = () => {
     canonical,
     ogImage: `${siteOrigin}${ogForPage('prossimamente')}`,
     upcoming,
-    localAnnouncements,
+    announcements,
+    sources,
     crumb,
     schema: {
       '@context': 'https://schema.org',

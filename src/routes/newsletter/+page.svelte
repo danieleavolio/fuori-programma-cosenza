@@ -92,19 +92,19 @@
 </div>
 
 <style>
-  .nl { --serif: Georgia, 'Times New Roman', serif; --red-ticket: #c9321f; max-width: 620px; margin: 0 auto; }
+  .nl { --serif: var(--poster); --red-ticket: #c9321f; max-width: 620px; margin: 0 auto; }
   .hero { padding: 8px 0 4px; text-align: center; }
   .fan { display: flex; justify-content: center; padding: 14px 0 38px; }
   .fan img { width: clamp(72px, 20vw, 120px); height: auto; aspect-ratio: 2 / 3; object-fit: cover; margin: 0 -9px; border: 3px solid #faf7ed; border-radius: 8px; box-shadow: 0 10px 26px rgba(0, 0, 0, .28); transform: translateY(calc(var(--i) * var(--i) * 5px)) rotate(calc(var(--i) * 6deg)); }
   .kicker { margin: 0 0 8px; color: var(--red-ticket); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
-  h1 { margin: 0 0 10px; font-family: var(--serif); font-style: italic; font-size: clamp(28px, 7vw, 42px); line-height: 1.12; text-wrap: balance; }
+  h1 { margin: 0 0 10px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: clamp(34px, 9vw, 52px); line-height: 1.12; text-wrap: balance; }
   .lead { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
-  .ticket { position: relative; display: block; margin-bottom: 30px; padding: 22px 20px; border: 1px solid var(--line); border-top: 6px solid var(--red-ticket); border-radius: 16px; background: var(--surface); box-shadow: 0 14px 34px rgba(0, 0, 0, .08); }
-  .ticket h2 { margin: 0 0 8px; font-family: var(--serif); font-style: italic; font-size: 22px; }
-  .email-label { display: block; margin-bottom: 10px; font-family: var(--serif); font-style: italic; font-weight: 700; font-size: 18px; }
+  .ticket { position: relative; display: block; margin-bottom: 30px; padding: 22px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: 0 14px 34px rgba(0, 0, 0, .08); }
+  .ticket h2 { margin: 0 0 8px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 22px; }
+  .email-label { display: block; margin-bottom: 10px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 22px; }
   .signup { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
   .email { flex: 1 1 220px; min-width: 0; min-height: 50px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); font-size: 16px; }
-  .submit { flex: 1 0 auto; min-height: 50px; padding: 10px 26px; border: 0; border-radius: 999px; background: var(--red-ticket); color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; }
+  .submit { flex: 1 0 auto; min-height: 50px; padding: 10px 26px; border: 0; border-radius: 999px; background: var(--red-ticket); color: #fff; font: 700 20px var(--poster); letter-spacing: .04em; text-transform: uppercase; cursor: pointer; }
   .submit:disabled { opacity: .6; cursor: default; }
   .email:focus-visible, .submit:focus-visible, summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
   .small { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
@@ -120,13 +120,13 @@
   .prefs summary strong { display: block; font-size: 14px; }
   .prefs summary small { display: block; color: var(--muted); font-size: 12px; }
   .preview { margin-bottom: 26px; }
-  .preview h2 { margin: 0 0 12px; font-family: var(--serif); font-style: italic; font-size: 22px; text-align: center; }
+  .preview h2 { margin: 0 0 12px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 22px; text-align: center; }
   .letter { max-width: 420px; margin: 0 auto; padding: 18px; border-radius: 14px; background: #faf7ed; color: #17191f; box-shadow: 0 14px 34px rgba(0, 0, 0, .18); transform: rotate(-1.2deg); }
-  .letter-title { margin: 0 0 4px; font-family: var(--serif); font-style: italic; font-weight: 700; font-size: 20px; }
+  .letter-title { margin: 0 0 4px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 20px; }
   .letter-card { display: flex; gap: 12px; align-items: center; margin-top: 10px; padding: 10px; border: 1px solid #e6dfca; border-radius: 10px; background: #fff; }
   .letter-card img { flex: 0 0 52px; width: 52px; height: 78px; object-fit: cover; border-radius: 5px; }
-  .letter-card p { margin: 0; min-width: 0; font-family: var(--serif); font-size: 15px; }
-  .letter-card span { display: block; margin-top: 4px; font-family: var(--body); font-size: 12px; color: #62646c; }
+  .letter-card p { margin: 0; min-width: 0; font-family: var(--serif); font-size: 18px; text-transform: uppercase; }
+  .letter-card span { display: block; margin-top: 4px; font-family: var(--body); font-size: 12px; color: #62646c; text-transform: none; }
   .privacy { margin-bottom: 20px; color: var(--muted); font-size: 13px; }
   .privacy summary { min-height: 44px; display: flex; align-items: center; justify-content: center; text-decoration: underline; }
   ul { padding-left: 18px; line-height: 1.55; }

@@ -64,7 +64,10 @@ export function venueSummary(id: string, today = romeDateISO()) {
     }
   }
   const next = [...dates].sort()[0];
+  const posters = movies.filter((movie) => movie.poster && movie.shows.some((group) => group.venue === id && group.shows.length && dateISO(group.date) === next))
+    .slice(0, 6).map((movie) => ({ title: movie.title, poster: movie.poster! }));
   return {
+    posters,
     id, name: venue.name, path: cinemaPath(venue), address: info.address, city: info.city || venue.location,
     phone: info.phone, phoneHref: info.phoneHref, mapsUrl: info.mapsUrl, features: info.features || [],
     filmCount: films.size, dayCount: dates.size,

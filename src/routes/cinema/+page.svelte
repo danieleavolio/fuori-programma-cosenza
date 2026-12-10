@@ -12,6 +12,7 @@
   <JsonLd schema={data.schema} />
 </svelte:head>
 
+<div class="hub-page">
 <Breadcrumb schema={data.crumb.schema} trail={data.crumb.trail} />
 <section class="page-heading hub-heading" aria-labelledby="page-title">
   <h1 id="page-title">Cinema a Cosenza, Rende e Zumpano</h1>
@@ -42,11 +43,15 @@
     <dt>Posso vedere più film nella stessa serata?</dt>
     <dd>Sì: la <a href="/maratona">Maratona</a> propone le combinazioni di spettacoli compatibili tra loro, anche in sale diverse.</dd>
     <dt>Come seguo il cinema che frequento?</dt>
-    <dd>Con il <a href="/calendario">calendario dei cinema</a> puoi abbonarti alla programmazione delle sale che preferisci, direttamente nella tua app.</dd>
+    <dd>Con la <a href="/newsletter">newsletter</a> ricevi una mail quando un film arriva nelle sale che scegli.</dd>
   </dl>
 </section>
+</div>
 
 <style>
+  .hub-page :global(h1), .hub-page .section-heading h2 { font-family: var(--poster); font-weight: 700; text-transform: uppercase; line-height: 1.05; }
+  .hub-page :global(h1) { font-size: clamp(34px, 8vw, 48px); }
+  .hub-page .section-heading h2 { font-size: 26px; }
   .hub-heading { flex-direction: column; align-items: flex-start; gap: 8px; }
   .hub-heading p { max-width: 780px; line-height: 1.65; }
   .hub-heading a, .hub-faq a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }

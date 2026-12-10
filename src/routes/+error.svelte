@@ -21,8 +21,8 @@
 <section class="venue-schedule-block">
   <div class="calendar-subscribe">
     <p class="calendar-help">
-      Torna alla <a href="/">programmazione dei cinema</a> oppure apri il
-      <a href="/calendario">calendario aggiornabile</a>.
+      Torna alla <a href="/">programmazione dei cinema</a> oppure iscriviti alla
+      <a href="/newsletter">newsletter</a>.
     </p>
   </div>
 </section>

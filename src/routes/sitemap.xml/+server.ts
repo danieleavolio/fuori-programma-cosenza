@@ -26,8 +26,6 @@ export const GET: RequestHandler = () => {
     { path: '/programmazione/stasera', lastmod: siteChanged },
     { path: '/programmazione/weekend', lastmod: siteChanged },
     { path: '/prossimamente', lastmod: siteChanged },
-    // La pagina del calendario cambia solo con il codice: niente lastmod inventato.
-    { path: '/calendario' },
     { path: '/newsletter' },
     { path: '/maratona', lastmod: siteChanged },
     { path: '/archivio', lastmod: siteChanged },

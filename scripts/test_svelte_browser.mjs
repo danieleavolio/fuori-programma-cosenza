@@ -92,7 +92,7 @@ try {
   let layouts = 0;
   for (const width of [320, 390, 768, 1280]) {
     await cdp('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 700 });
-    for (const pathname of ['/', '/calendario', '/programmazione/oggi', '/programmazione/stasera', '/prossimamente', '/cinema/andromeda-river']) {
+    for (const pathname of ['/', '/newsletter', '/programmazione/oggi', '/programmazione/stasera', '/prossimamente', '/cinema/andromeda-river']) {
       await navigate(new URL(pathname, base).href, 'h1');
       assert.ok(await evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), `Overflow ${pathname} at ${width}px`);
       assert.equal(await evaluate('document.querySelectorAll("h1").length'), 1);
@@ -169,25 +169,11 @@ try {
   if (optimizedPosters) assert.ok(optimizedPosters > 450, 'L’immagine in home usa la locandina più nitida');
   await cdp('Emulation.setTouchEmulationEnabled', { enabled: false });
 
-  // Il pulsante calendario scarica il file .ics sia da telefono sia da computer.
-  await cdp('Emulation.setDeviceMetricsOverride', { width: 390, height: 900, deviceScaleFactor: 3, mobile: true });
-  await cdp('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 });
-  await navigate(new URL('/', base).href, '#calendar-open');
-  await waitFor('document.querySelectorAll("#venue-filter option").length > 1', 'programmazione caricata');
-  await evaluate('document.querySelector("#calendar-open").click()');
-  assert.ok(await evaluate('document.querySelector("#calendar-dialog").open'));
-  await waitFor('document.querySelector("#calendar-google").getAttribute("href")', 'link file .ics');
-  const googleHref = await evaluate('document.querySelector("#calendar-google").getAttribute("href")');
-  assert.ok(googleHref.endsWith('.ics'), googleHref);
-  assert.ok(!googleHref.includes('calendar.google.com'), googleHref);
-  await cdp('Emulation.setTouchEmulationEnabled', { enabled: false });
+  // La home porta alla newsletter dalla testata.
   await cdp('Emulation.setDeviceMetricsOverride', { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
-  await navigate(new URL('/', base).href, '#calendar-open');
+  await navigate(new URL('/', base).href, '.newsletter-link');
   await waitFor('document.querySelectorAll("#venue-filter option").length > 1', 'programmazione caricata');
-  await evaluate('document.querySelector("#calendar-open").click()');
-  await waitFor('document.querySelector("#calendar-google").getAttribute("href")', 'link file .ics desktop');
-  const googleDesktop = await evaluate('document.querySelector("#calendar-google").getAttribute("href")');
-  assert.ok(googleDesktop.endsWith('.ics'), googleDesktop);
+  assert.equal(await evaluate('document.querySelector(".newsletter-link").getAttribute("href")'), '/newsletter');
 
   // Offline: dopo l'installazione il service worker deve servire la home dalla cache.
   await waitFor('Boolean(navigator.serviceWorker.controller)', 'service worker attivo');
@@ -208,20 +194,15 @@ try {
     assert.equal(await evaluate('document.querySelectorAll(".movie-catalog-card").length'), cards);
     assert.equal(await evaluate('document.querySelectorAll(".movie-grid").length'), 0);
   }
-  await evaluate('document.querySelector("a.calendar-btn").click()');
-  await waitFor('location.pathname === "/calendario" && document.querySelector(".page-enter h1")', 'navigazione interna a /calendario');
+  await evaluate('document.querySelector(".newsletter-link").click()');
+  await waitFor('location.pathname === "/newsletter" && document.querySelector(".page-enter h1")', 'navigazione interna a /newsletter');
   assert.equal(await evaluate('document.querySelectorAll("h1").length'), 1);
   await cdp('Emulation.setScriptExecutionDisabled', { value: true });
   await navigate(new URL('/', base).href, '.today-cta');
   assert.equal(await evaluate('document.querySelector(".today-cta").getAttribute("href")'), '/programmazione/oggi');
   assert.equal(await evaluate('document.querySelectorAll("#cinema-list a.venue-tile").length'), 5);
-  await navigate(new URL('/calendario?cinema=garden', base).href, 'form');
-  assert.equal(await evaluate('document.querySelectorAll("input[type=checkbox]:checked").length'), 1);
-  assert.ok(await evaluate('document.querySelector("input[type=url]").value.endsWith("/garden.ics")'));
-  assert.ok(await evaluate('document.querySelector("a[href^=webcal]").getAttribute("href").endsWith("/garden.ics")'));
-  assert.ok(await evaluate('[...document.querySelectorAll("a.calendar-app-link")].some((a) => a.getAttribute("href")?.endsWith("/garden.ics"))'));
   assert.equal(runtimeErrors.length, 0, runtimeErrors.join('\n'));
-  console.log(JSON.stringify({ layouts, widths: [320, 390, 768, 1280], comingSoonReturn: ['schedule', 'movies'], optimizedPosterWidth: optimizedPosters, calendarWithoutJavaScript: true, runtimeErrors }));
+  console.log(JSON.stringify({ layouts, widths: [320, 390, 768, 1280], comingSoonReturn: ['schedule', 'movies'], optimizedPosterWidth: optimizedPosters, runtimeErrors }));
 } finally {
   socket?.close();
   chrome.kill();

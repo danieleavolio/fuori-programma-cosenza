@@ -129,9 +129,14 @@ if (['127.0.0.1', 'localhost'].includes(new URL(base).hostname)) {
     return '{}';
   }));
   if (Object.keys(variants).length) assert.ok(poster, 'La build deve usare le locandine WebP generate');
-  const announced = (schedule.comingSoon || []).map(item => variants[item.poster]).filter(Boolean);
-  for (const src of new Set(announced)) {
-    assert.ok(prossimamente.text.includes(`src="${src}"`), `Locandina ottimizzata mancante in Prossimamente: ${src}`);
+  // Una scheda per film (V.O. e sale unite): basta una delle sue locandine ottimizzate.
+  const films = new Map();
+  for (const item of schedule.comingSoon || []) {
+    const key = item.title.replace(/[\s\-–(]*\bv\.\s?o\.\)?\s*$/i, '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    if (variants[item.poster]) films.set(key, [...(films.get(key) || []), variants[item.poster]]);
+  }
+  for (const [film, sources] of films) {
+    assert.ok(sources.some(src => prossimamente.text.includes(`src="${src}"`)), `Locandina ottimizzata mancante in Prossimamente: ${film}`);
   }
 }
 if (poster) {
@@ -240,21 +245,13 @@ assert.ok(lastmods.length > 5 && lastmods.every((value) => !Number.isNaN(Date.pa
 assert.ok(new Set(lastmods).size > 1, 'lastmod diversi per pagina');
 if (endedSlug) assert.doesNotMatch(sitemap.text, new RegExp(`/film/${endedSlug}<`));
 
-const calendar = await get('/calendario');
+// La pagina calendario non esiste più: `get` segue il redirect alla newsletter.
+const calendar = await get('/calendario?cinema=garden');
 assert.equal(calendar.response.status, 200);
-assert.match(calendar.text, /webcal:/);
-assert.match(calendar.text, /Google Calendar/);
-assert.match(calendar.text, /https:\/\/danieleavolio.github.io\/fuori-programma-cosenza\/calendars\/all.ics/);
-const subset = await get('/calendario?cinema=garden&cinema=citrigno');
-assert.equal(subset.response.status, 200);
-assert.match(subset.text, /calendars\/citrigno_garden.ics/);
-assert.doesNotMatch(subset.text, /calendars\/all.ics/);
-const unknown = await get('/calendario?cinema=unknown');
-assert.match(unknown.text, /Nessun cinema riconosciuto/);
-assert.doesNotMatch(unknown.text, /href="webcal:/);
+assert.equal(new URL(calendar.response.url).pathname, '/newsletter');
 
 for (const path of ['/film/inesistente', '/cinema/inesistente', '/programmazione/inesistente']) {
   assert.equal((await get(path)).response.status, 404, path);
 }
 
-console.log(JSON.stringify({ status: 'passed', homeMovies: (home.text.match(/class="movie-catalog-card/g) || []).length, sampleFilm: filmSlug, calendar: 'all/subset/invalid', eventDates: 'winter/leap/invalid' }));
+console.log(JSON.stringify({ status: 'passed', homeMovies: (home.text.match(/class="movie-catalog-card/g) || []).length, sampleFilm: filmSlug, calendar: 'redirect', eventDates: 'winter/leap/invalid' }));
