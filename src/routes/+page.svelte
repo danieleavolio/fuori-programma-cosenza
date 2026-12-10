@@ -146,7 +146,7 @@
   <div class="venue-directory" id="cinema-list" data-ssr>
     {#each data.venues as venue (venue.id)}
       <a class="venue-tile" href={venue.path}>
-        <span class="venue-tile-name">{venue.name} <span aria-hidden="true">→</span></span>
+        <span class="venue-tile-name"><b>{venue.name}</b> <span aria-hidden="true">→</span></span>
         <span class="venue-tile-address">{[venue.address, venue.city || venue.location].filter(Boolean).join(' · ')}</span>
         <span class="venue-tile-today" data-venue-today={venue.id}></span>
         {#if venue.status === 'stale' || venue.status === 'unavailable'}
@@ -155,10 +155,14 @@
       </a>
     {/each}
   </div>
-  <p class="venue-guide-text">
-    Guida ai cinema di <a href="/cinema/cosenza">Cosenza</a> e <a href="/cinema/rende">Rende</a>: in centro a Cosenza il <a href="/cinema/citrigno">Cinema Citrigno</a> e il <a href="/cinema/cinema-teatro-italia">Cinema Teatro Italia</a>, a Rende il <a href="/cinema/garden">Cinema Garden</a> e <a href="/cinema/unical">Unical Cinema</a> nel campus di Arcavacata, a Zumpano il multisala <a href="/cinema/andromeda-river">Andromeda River</a>.
-    Per decidere in fretta guarda <a href="/programmazione/oggi">il cinema di oggi</a>, <a href="/programmazione/stasera">di stasera</a> o <a href="/programmazione/weekend">del weekend</a>; tutte le sale sono nell’<a href="/cinema">elenco dei cinema</a>.
-  </p>
+  <nav class="venue-shortcuts" aria-label="Guide ai cinema">
+    <a href="/programmazione/oggi">Cinema oggi</a>
+    <a href="/programmazione/stasera">Stasera</a>
+    <a href="/programmazione/weekend">Nel weekend</a>
+    <a href="/cinema/cosenza">Cinema a Cosenza</a>
+    <a href="/cinema/rende">Cinema a Rende</a>
+    <a href="/cinema">Indirizzi e telefoni</a>
+  </nav>
   <details class="venue-source-note">
     <summary>Da dove arrivano gli orari?</summary>
     <p>Fuori programma confronta gli orari pubblicati dalle sale di Cosenza, Rende e Zumpano. È una guida indipendente: orari e disponibilità si confermano sulla biglietteria ufficiale del cinema.</p>
@@ -219,16 +223,24 @@
     :global(.home-ctas .cta-icon) { width: 32px; height: 32px; }
     :global(.home-ctas .cta-text small), :global(.home-ctas .cta-arrow) { display: none; }
   }
-  .venue-guide-text { max-width: 820px; margin: 16px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
-  .venue-guide-text a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
-  .venue-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 10px; }
-  .venue-tile { display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-  .venue-tile:hover { border-color: var(--link); background: var(--surface-alt); }
-  .venue-tile-name { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; }
-  .venue-tile-name span, .venue-tile-today { color: var(--link); }
-  .venue-tile-address { color: var(--muted); font-size: 13px; }
-  .venue-tile-today { margin-top: auto; padding-top: 4px; font-size: 12px; }
+  .venue-directory { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
+  .venue-tile { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) auto; grid-template-areas: 'name today arrow' 'address today arrow'; align-content: center; align-items: center; gap: 2px 20px; min-height: 72px; padding: 12px 18px; }
+  .venue-tile + .venue-tile { border-top: 1px solid var(--line); }
+  .venue-tile:hover { background: var(--surface-alt); }
+  .venue-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: -3px; }
+  .venue-tile-name { display: contents; }
+  .venue-tile-name b { grid-area: name; font: 700 21px/1.2 var(--poster); text-transform: uppercase; }
+  .venue-tile-name span { grid-area: arrow; color: var(--link); font-size: 18px; }
+  .venue-tile-address { grid-area: address; color: var(--muted); font-size: 13px; }
+  .venue-tile-today { grid-area: today; font-size: 13px; }
   .venue-tile-today:empty { display: none; }
+  .venue-shortcuts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .venue-shortcuts a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; font-weight: 600; }
+  .venue-shortcuts a:hover { border-color: var(--link); color: var(--link); }
+  @media (max-width: 640px) {
+    .venue-tile { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'name arrow' 'address arrow' 'today arrow'; padding: 12px 14px; }
+    .venue-tile-today { margin-top: 4px; }
+  }
   .venue-source-note { margin-top: 16px; max-width: 720px; color: var(--muted); font-size: 13px; line-height: 1.6; }
   .venue-source-note summary { min-height: 44px; align-content: center; cursor: pointer; }
   .venue-source-note a { color: var(--link); text-decoration: underline; }
