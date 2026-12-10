@@ -1619,6 +1619,19 @@
     "changedAt": "2026-12-08T08:31:07.032Z",
     "hash": "bd5cdb37a3f57529"
   },
+  "se-domani-non-torno-23": {
+    "id": "23",
+    "title": "Se Domani Non Torno",
+    "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+    "firstDate": "2026-12-10",
+    "lastDate": "2026-12-14",
+    "venues": [
+      "garden"
+    ],
+    "firstSeenAt": "2026-12-10T11:29:18.538Z",
+    "changedAt": "2026-12-10T11:29:18.538Z",
+    "hash": "bd933d8d74ba0319"
+  },
   "se-domani-non-torno-24": {
     "id": "24",
     "title": "Se Domani Non Torno",
@@ -1774,11 +1787,12 @@
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-14",
     "venues": [
-      "andromeda-river"
+      "andromeda-river",
+      "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-10T02:07:45.933Z",
-    "hash": "ac11179c8ccef619"
+    "changedAt": "2026-12-10T11:29:18.538Z",
+    "hash": "8b9bc76028178084"
   },
   "shrek-25esimo-anniversario-20": {
     "id": "20",
