@@ -1,16 +1,23 @@
 <script lang="ts">
   import { enhance } from '$app/forms';
+  import { page } from '$app/state';
   import Seo from '../../lib/Seo.svelte';
+  import TicketPrinted from '../../lib/newsletter/TicketPrinted.svelte';
   import PrefsFields from '../../lib/newsletter/PrefsFields.svelte';
   import { DEFAULT_PREFS } from '../../lib/newsletter/core.mjs';
   let { data, form } = $props();
   let busy = $state(false);
+  // In locale /newsletter?anteprima mostra la schermata senza spedire nulla.
+  const sent = $derived(Boolean(form?.sent) || (import.meta.env.DEV && page.url.searchParams.has('anteprima')));
   const allVenues = $derived(data.venues.map((venue: { id: string }) => venue.id));
 </script>
 
 <Seo title="Newsletter: i film nei cinema di Cosenza e Rende" description="Ricevi una mail quando un film arriva in programmazione o viene annunciato nei cinema di Cosenza e Rende. Scegli i cinema e ogni quanto riceverla." canonical={data.canonical} image={data.ogImage} imageAlt="Newsletter Fuori programma: le novità dei cinema di Cosenza e Rende" />
 
 <div class="nl">
+  {#if sent}
+    <TicketPrinted email={form?.email ?? ''} />
+  {:else}
   <header class="hero">
     <div class="fan" aria-hidden="true">
       {#each data.highlights as film, index (film.title)}
@@ -22,12 +29,7 @@
     <p class="lead">Le novità dei cinema di Cosenza e Rende nella tua posta, solo quando ci sono.</p>
   </header>
 
-  {#if form?.sent}
-    <section class="ticket" role="status">
-      <h2>Controlla la tua posta 🎟️</h2>
-      <p class="small">Ti abbiamo scritto{form.email ? ` a ${form.email}` : ''}: clicca il link nella mail per confermare l’iscrizione. Se non la trovi, guarda anche nello spam. Il link vale 3 giorni.</p>
-    </section>
-  {:else if !data.enabled}
+  {#if !data.enabled}
     <section class="ticket">
       <p class="small">Le iscrizioni alla newsletter non sono ancora attive. Torna a trovarci fra qualche giorno.</p>
     </section>
@@ -89,6 +91,7 @@
     <li><strong>I tuoi diritti:</strong> puoi chiedere accesso, correzione o cancellazione rispondendo a una qualsiasi mail della newsletter. Annullando l’iscrizione smetti di ricevere messaggi.</li>
   </ul>
   </details>
+  {/if}
 </div>
 
 <style>
@@ -100,7 +103,6 @@
   h1 { margin: 0 0 10px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: clamp(34px, 9vw, 52px); line-height: 1.12; text-wrap: balance; }
   .lead { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
   .ticket { position: relative; display: block; margin-bottom: 30px; padding: 22px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: 0 14px 34px rgba(0, 0, 0, .08); }
-  .ticket h2 { margin: 0 0 8px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 22px; }
   .email-label { display: block; margin-bottom: 10px; font-family: var(--serif); font-weight: 700; text-transform: uppercase; font-size: 22px; }
   .signup { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
   .email { flex: 1 1 220px; min-width: 0; min-height: 50px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); font-size: 16px; }
