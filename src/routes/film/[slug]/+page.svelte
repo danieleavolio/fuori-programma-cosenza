@@ -45,7 +45,7 @@
     <p><strong>Al momento nessun cinema di Cosenza, Rende e Zumpano ha questo film in programmazione.</strong></p>
     {#if data.ended.period}<p class="movie-credits">{data.ended.period}{data.ended.venues.length ? ` · ${data.ended.venues.map((venue) => venue.name).join(', ')}` : ''}</p>{/if}
     {#if film.director}<p class="movie-credits">Regia: {film.director}</p>{/if}
-    {#if film.synopsis}<p>{film.synopsis}</p>{/if}
+    {#if film.synopsis}<p class="film-synopsis">{film.synopsis}</p>{/if}
     <div class="film-summary-actions">
       <a class="film-action primary" href="/programmazione/oggi">Cosa danno oggi</a>
       <a class="film-action" href="/prossimamente">Prossimamente</a>
@@ -73,7 +73,7 @@
     <p class="movie-credits">
       {#if data.movie.director}Regia: {data.movie.director}{/if}{#if data.movie.year}{data.movie.director ? ' · ' : ''}{data.movie.year}{/if}
     </p>
-    {#if data.movie.synopsis}<p>{data.movie.synopsis}</p>{/if}
+    {#if data.movie.synopsis}<p class="film-synopsis">{data.movie.synopsis}</p>{/if}
     {#if data.movie.cast}<p class="movie-cast"><strong>Con</strong> {data.movie.cast}</p>{/if}
     {#if data.movie.external?.rating}
       <p class="movie-rating"><span class="rating-value"><span aria-hidden="true">★</span> {data.movie.external.rating.toFixed(1)}<small>/5</small></span><span class="rating-source">MYmovies</span></p>
@@ -148,10 +148,10 @@
   .related-links { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
   .related-links a, a.related-all { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
   .film-summary { display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: start; }
-  .film-summary-poster { width: 100%; display: block; border: 1px solid var(--line); border-radius: 8px; }
+  .film-summary-poster { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; display: block; border: 1px solid var(--line); border-radius: 8px; }
   .film-summary-copy p { margin: 0 0 10px; }
   .film-summary-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-  .film-action { min-height: 44px; display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); background: var(--surface); font-size: 12px; font-weight: 600; }
+  .film-action { border-radius: 10px; min-height: 44px; display: inline-flex; align-items: center; padding: 8px 12px; border: 1px solid var(--line); background: var(--surface); font-size: 12px; font-weight: 600; }
   .film-action:hover { background: var(--green); }
   .film-action.primary { background: var(--blue); border-color: var(--blue); color: var(--on-blue); }
   .film-action.primary:hover { background: var(--blue); text-decoration: underline; }
@@ -162,7 +162,21 @@
   .show-entry-links a:hover { color: var(--ink); text-decoration: underline; }
   a { color: inherit; }
   @media (max-width: 620px) {
-    .film-summary { grid-template-columns: 110px 1fr; gap: 12px; }
+    .film-summary { grid-template-columns: 110px 1fr; gap: 8px 12px; }
     .film-summary-copy p { font-size: 14px; }
+    .film-summary-actions { flex-direction: column; align-items: stretch; }
+    /* Accanto alla locandina solo regia, voto e pulsanti; trama e cast, che sono
+       lunghi, scorrono a tutta larghezza sotto invece che in una colonna stretta. */
+    .film-summary:has(.film-summary-poster) {
+      grid-template-rows: auto auto 1fr auto auto;
+      grid-template-areas: 'poster credits' 'poster rating' 'poster actions' 'synopsis synopsis' 'cast cast';
+    }
+    .film-summary:has(.film-summary-poster) .film-summary-copy { display: contents; }
+    .film-summary:has(.film-summary-poster) .film-summary-poster { grid-area: poster; }
+    .film-summary:has(.film-summary-poster) .movie-credits { grid-area: credits; margin: 0; }
+    .film-summary:has(.film-summary-poster) .movie-rating { grid-area: rating; margin: 0; }
+    .film-summary:has(.film-summary-poster) .film-summary-actions { grid-area: actions; align-self: end; margin-top: 0; }
+    .film-summary:has(.film-summary-poster) .film-synopsis { grid-area: synopsis; margin: 6px 0 0; font-size: 15px; line-height: 1.6; }
+    .film-summary:has(.film-summary-poster) .movie-cast { grid-area: cast; margin: 0; }
   }
 </style>

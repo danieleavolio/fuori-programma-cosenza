@@ -8,7 +8,7 @@
   <meta name="google-site-verification" content="pcJ4_jepxpSEoTyEsHGYJ2XLyoelCmPYbdCb5JisBgE" />
   <JsonLd schema={data.schema} />
   {@html `<script>window.__FP_FILM_PATHS__=${JSON.stringify(data.paths).replace(/</g, '\\u003c')};window.__FP_POSTERS__=${JSON.stringify(data.posters).replace(/</g, '\\u003c')}</script>`}
-  <script src="/app.js?v=20261203a" defer></script>
+  <script src="/app.js?v=20261210a" defer></script>
 </svelte:head>
 
 <Seo title={data.title} description="Scopri cosa c’è al cinema oggi a Cosenza, Rende e Zumpano. Confronta film e orari di Andromeda River, Citrigno, Italia Tieri, Garden e Unical." canonical={data.canonical} image={data.ogImage} imageAlt="Fuori programma: film e orari dei cinema a Cosenza, Rende e Zumpano" />
@@ -27,6 +27,11 @@
     <a class="today-cta marathon-cta" href="/maratona">
       <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="7" height="12" rx="1.5"/><rect x="14" y="6" width="7" height="12" rx="1.5"/><path d="M10 12h4"/></svg></span>
       <span class="cta-text"><strong>Maratona</strong><small>Più film nella stessa sera</small></span>
+      <span class="cta-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="today-cta marathon-cta soon-cta" href="/prossimamente">
+      <span class="cta-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span>
+      <span class="cta-text"><strong>Prossimamente</strong><small>Le prossime uscite</small></span>
       <span class="cta-arrow" aria-hidden="true">→</span>
     </a>
   </div>
@@ -261,7 +266,10 @@
   :global(.home-ctas .marathon-cta) { border-color: var(--line); background: var(--surface); color: var(--ink); }
   :global(.home-ctas .marathon-cta .cta-icon) { background: linear-gradient(135deg, #c25a1c, #8250c4); color: #fff; }
   :global(.home-ctas .marathon-cta:hover) { border-color: var(--ink); background: var(--surface); color: var(--ink); }
+  /* Su mobile il link «Prossimamente» non sta più nell'header: qui è visibile. */
+  :global(.home-ctas .soon-cta) { display: none; }
   @media (max-width: 699px) {
+    :global(.home-ctas .soon-cta) { display: flex; grid-column: 1 / -1; }
     .home-ctas { display: grid; grid-template-columns: 1fr 1fr; align-self: stretch; gap: 8px; }
     :global(.home-ctas .today-cta) { padding: 8px 10px 8px 8px; gap: 9px; }
     :global(.home-ctas .cta-icon) { width: 32px; height: 32px; }

@@ -16,7 +16,7 @@
       layout = value;
       await tick();
     });
-    transition.ready.catch(() => {});
+    for (const promise of [transition.ready, transition.updateCallbackDone, transition.finished]) promise.catch(() => {});
   }
 </script>
 

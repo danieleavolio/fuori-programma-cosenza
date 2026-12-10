@@ -52,14 +52,16 @@
         await navigation.complete;
       });
       transition.types?.add('route');
-      transition.ready.catch(() => {});
+      // Se si cambia pagina mentre la transizione è in corso le promise vengono
+      // rifiutate (InvalidStateError): non è un errore da mostrare.
+      for (const promise of [transition.ready, transition.updateCallbackDone, transition.finished]) promise.catch(() => {});
     });
   });
 </script>
 
 <svelte:head>
   {@html `<script>${pageMotion}</script>`}
-  <link rel="stylesheet" href="/styles.css?v=20261203a" />
+  <link rel="stylesheet" href="/styles.css?v=20261210a" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
   <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
@@ -94,9 +96,12 @@
       <button class="view-pill" id="btn-view-schedule" role="tab" aria-selected="false" data-view="schedule">Per Giorno</button>
     </div>
   {:else}
-    <nav class="view-switcher" aria-label="Programmazione">
+    <nav class="view-switcher section-nav" aria-label="Programmazione">
       <a class="view-pill" href="/" data-sveltekit-reload>Per Film</a>
       <a class="view-pill" href="/?view=schedule" data-sveltekit-reload>Per Giorno</a>
+      <a class="view-pill section-pill" href="/prossimamente" aria-current={current('/prossimamente')}>Prossimamente</a>
+      <a class="view-pill section-pill" href="/maratona" aria-current={current('/maratona')}>Maratona</a>
+      <a class="view-pill section-pill" href="/cinema" aria-current={current('/cinema')}>Cinema</a>
     </nav>
   {/if}
 
@@ -233,8 +238,27 @@
     :global(.masthead .masthead-actions) { gap: 4px; }
     :global(.masthead .masthead-links a[href='/cinema']) { display: none; }
   }
+  /* I pulsanti Griglia/Lista seguono lo stesso raggio dello switcher dell'header. */
+  :global(.schedule-layout-switch) { border-radius: 10px; padding: 2px; overflow: hidden; }
+  :global(.schedule-layout-switch .layout-button) { border-radius: 8px; }
+  :global(.airing-now) { border-radius: 14px; overflow: hidden; }
+  :global(.masthead a.view-pill.section-pill) { display: none; }
+  /* Mobile: riga 1 = logo + icone; riga 2 = switcher (home) o sezioni (pagine
+     interne), scorrevole e con la sezione corrente evidenziata. Prima il link
+     "Prossimamente" andava a capo e lo switcher delle pagine interne non
+     aveva nessuna voce attiva. */
   @media (max-width: 699px) {
-    :global(.masthead .masthead-links) { margin-right: 0; }
-    :global(.masthead .masthead-actions .top-link) { padding: 6px 8px; font-size: 12px; }
+    :global(.masthead) { align-items: center; }
+    :global(.masthead .masthead-brand) { flex: 1 1 auto; min-width: 0; }
+    :global(.masthead .masthead-links) { display: none; }
+    :global(.masthead .masthead-actions) { flex: 0 0 auto; margin-left: 0; }
+    :global(.masthead .view-switcher) { flex: 1 0 100%; }
+    :global(.masthead .section-nav) { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+    :global(.masthead .section-nav::-webkit-scrollbar) { display: none; }
+    /* Sfumatura sul bordo destro: fa capire che la barra scorre. */
+    :global(.masthead .section-nav) { mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+    :global(.masthead .section-nav .view-pill) { flex: 0 0 auto; padding-inline: 14px; white-space: nowrap; }
+    :global(.masthead .section-nav .view-pill.section-pill) { display: inline-flex; }
+    :global(.masthead .section-nav .view-pill[aria-current='page']) { background: var(--ink); color: var(--on-ink); }
   }
 </style>
