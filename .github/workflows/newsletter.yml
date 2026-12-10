@@ -33,6 +33,7 @@ jobs:
       NEWSLETTER_SECRET: ${{ secrets.NEWSLETTER_SECRET }}
       NEWSLETTER_FROM_EMAIL: ${{ vars.NEWSLETTER_FROM_EMAIL }}
       NEWSLETTER_FROM_NAME: ${{ vars.NEWSLETTER_FROM_NAME }}
+      NEWSLETTER_GMAIL_FROM_EMAIL: ${{ vars.NEWSLETTER_GMAIL_FROM_EMAIL }}
       FP_SITE_URL: https://fuoriprogramma.dpdns.org
     steps:
       - name: Verifica la configurazione

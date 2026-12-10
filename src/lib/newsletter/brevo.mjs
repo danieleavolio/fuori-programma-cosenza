@@ -14,7 +14,12 @@ export class BrevoError extends Error {
   }
 }
 
-export function createBrevo({ apiKey, listId, fetchImpl = fetch }) {
+// Gmail rifiuta come spam (550-5.7.1) le mail del dominio gratuito: per quei
+// destinatari si usa il mittente di riserva. Il rifiuto arriva solo dopo l'invio,
+// quindi non si può ritentare: si sceglie prima, in base all'indirizzo.
+const GMAIL = /@(gmail|googlemail)\.com$/i;
+
+export function createBrevo({ apiKey, listId, fetchImpl = fetch, gmailFrom = globalThis.process?.env.NEWSLETTER_GMAIL_FROM_EMAIL }) {
   if (!apiKey) throw new Error('BREVO_API_KEY mancante');
 
   // Brevo risponde a volte 401 "unrecognised IP" quando la restrizione degli IP è stata
@@ -86,7 +91,7 @@ export function createBrevo({ apiKey, listId, fetchImpl = fetch }) {
      */
     async sendEmail({ from, to, subject, html, text, headers, tags }) {
       const { data } = await call('POST', '/smtp/email', {
-        sender: from, to: [{ email: to }], subject, htmlContent: html, textContent: text, headers, tags
+        sender: gmailFrom && GMAIL.test(to) ? { ...from, email: gmailFrom } : from, to: [{ email: to }], subject, htmlContent: html, textContent: text, headers, tags
       });
       return data;
     }
