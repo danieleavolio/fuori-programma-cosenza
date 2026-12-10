@@ -156,6 +156,7 @@
       <a href="/programmazione/weekend">Cinema nel weekend</a>
       <a href="/prossimamente">Prossimamente</a>
       <a href="/archivio">Film passati</a>
+      <a href="/newsletter">Newsletter</a>
     </div>
     <div>
       <h2>Cinema a Cosenza e Rende</h2>

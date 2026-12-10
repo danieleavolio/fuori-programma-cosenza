@@ -1,0 +1,112 @@
+name: Newsletter
+
+# Parte dopo ogni aggiornamento della programmazione (ogni 4 ore circa):
+# rileva i film nuovi o annunciati, salva lo stato nel repository e invia ai
+# singoli iscritti solo i riepiloghi dovuti (cinema, tipi e frequenza scelti).
+on:
+  workflow_run:
+    workflows: ['Aggiorna la programmazione dei cinema']
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Simula: non invia mail né aggiorna Brevo'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+# Un solo giro alla volta: due invii in parallelo manderebbero mail doppie.
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
+      NEWSLETTER_SECRET: ${{ secrets.NEWSLETTER_SECRET }}
+      NEWSLETTER_FROM_EMAIL: ${{ vars.NEWSLETTER_FROM_EMAIL }}
+      NEWSLETTER_FROM_NAME: ${{ vars.NEWSLETTER_FROM_NAME }}
+      FP_SITE_URL: https://fuoriprogramma.dpdns.org
+    steps:
+      - name: Verifica la configurazione
+        id: config
+        run: |
+          missing=""
+          for name in BREVO_API_KEY BREVO_LIST_ID NEWSLETTER_SECRET NEWSLETTER_FROM_EMAIL; do
+            if [ -z "${!name}" ]; then missing="$missing $name"; fi
+          done
+          if [ -n "$missing" ]; then
+            echo "::notice title=Newsletter non configurata::Mancano:$missing. Giro saltato."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.config.outputs.ready == 'true'
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/setup-node@v4
+        if: steps.config.outputs.ready == 'true'
+        with:
+          node-version: '22'
+
+      # Stessa programmazione che vede il sito: dati pubblicati, poi normalizzati
+      # (titoli e schede duplicate) come nella build Vercel.
+      - name: Scarica e normalizza la programmazione pubblicata
+        if: steps.config.outputs.ready == 'true'
+        env:
+          FP_PULL_PUBLISHED: '1'
+        run: |
+          node scripts/pull_published_data.mjs
+          node scripts/normalize_schedule.mjs
+
+      - name: Rileva le novità
+        if: steps.config.outputs.ready == 'true'
+        # Aspetta fino a 12 minuti che Vercel pubblichi le schede dei nuovi film.
+        run: node scripts/newsletter.mjs detect --wait-minutes 12
+
+      # Lo stato deve essere salvato PRIMA di inviare: se il push fallisce il giro
+      # si ferma, così non si rischiano invii doppi al giro successivo.
+      - name: Salva lo stato nel repository
+        if: steps.config.outputs.ready == 'true' && inputs.dry_run != true
+        shell: bash
+        env:
+          SCHEDULE_TOKEN: ${{ secrets.SCHEDULE_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/newsletter-state.json
+          if git diff --staged --quiet; then
+            echo "Stato invariato."
+            exit 0
+          fi
+          git commit -m "Aggiorna lo stato della newsletter"
+          if [ -n "$SCHEDULE_TOKEN" ]; then
+            git remote set-url origin "https://x-access-token:${SCHEDULE_TOKEN}@github.com/${{ github.repository }}.git"
+            git config --local --unset-all http.https://github.com/.extraheader || true
+          fi
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase --autostash origin main
+          done
+          echo "::error title=Stato non salvato::Push su main non riuscito: nessuna mail inviata in questo giro."
+          exit 1
+
+      - name: Invia i riepiloghi
+        if: steps.config.outputs.ready == 'true'
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/newsletter.mjs send --dry-run | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            node scripts/newsletter.mjs send | tee -a "$GITHUB_STEP_SUMMARY"
+          fi

@@ -89,7 +89,7 @@ for (const url of urls) {
     assert.equal(iconMetadata.width, 192);
     assert.equal(iconMetadata.height, 192);
   }
-  if (path !== '/calendario') assert.match(html, /application\/ld\+json/, path);
+  if (!['/calendario', '/newsletter'].includes(path)) assert.match(html, /application\/ld\+json/, path);
   if (path === '/prossimamente') {
     assert.doesNotMatch(html, /class="period-nav/);
     assert.match(html, /<h1\b[^>]*id="page-title"[^>]*>Prossimamente<\/h1>/);
