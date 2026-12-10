@@ -4,7 +4,7 @@
 
 const API = 'https://api.brevo.com/v3';
 
-export const ATTRIBUTES = ['FP_VENUES', 'FP_TYPES', 'FP_FREQ', 'FP_LAST_SENT', 'FP_LAST_WEEKEND', 'FP_CONSENT_AT'];
+export const ATTRIBUTES = ['FP_VENUES', 'FP_TYPES', 'FP_FREQ', 'FP_LAST_SENT', 'FP_CONSENT_AT'];
 
 export class BrevoError extends Error {
   constructor(status, body) {

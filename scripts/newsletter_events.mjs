@@ -6,7 +6,7 @@
 //   events:  eventi pronti da inviare (con `at`), il cursore degli iscritti è FP_LAST_SENT
 import { titleToken } from './normalize_schedule.mjs';
 import { filmSlug } from './update_archive.mjs';
-import { isoFromItalian, romeISODate } from '../src/lib/newsletter/core.mjs';
+import { isoFromItalian, lastShowDays, romeISODate } from '../src/lib/newsletter/core.mjs';
 
 export const SEEN_REFRESH_DAYS = 7;
 export const SEEN_EXPIRE_DAYS = 90;
@@ -25,6 +25,9 @@ export function emptyState() {
  * - Prima esecuzione (stato non seminato): registra tutto senza creare eventi.
  * - "now": il cinema ha, per la prima volta, spettacoli da oggi in poi per quel film.
  * - "soon": un annuncio nuovo nella sezione Prossimamente del cinema.
+ * - "last": il film è al suo ultimo giorno (stessa regola della card sul sito).
+ * - Un annuncio già visto da un altro cinema porta in `earlier` quei cinema,
+ *   così chi li segue non lo riceve due volte.
  * - Un film che passa da annunciato a in programmazione nello stesso giro
  *   genera solo "now".
  */
@@ -71,6 +74,30 @@ export function detect(schedule, previous, { now = new Date(), origin }) {
     });
   }
 
+  const lastDates = new Map();
+  for (const { movie, date, venues } of lastShowDays(schedule.movies || [], today)) {
+    const token = titleToken(movie.title);
+    if (!token) continue;
+    lastDates.set(token, date);
+    for (const venue of venues) {
+      found.push({
+        key: `last|${venue}|${token}|${date}`,
+        event: { type: 'last', venue, title: movie.title, poster: movie.poster, url: `${origin}/film/${filmSlug(movie)}`, detail: { date } }
+      });
+    }
+  }
+  // Date aggiunte dopo l'avviso: quell'«ultimo giorno» non è più vero.
+  const stillTrue = (event) => event.type !== 'last' || lastDates.get(titleToken(event.title)) === event.detail.date;
+  state.events = state.events.filter(stillTrue);
+
+  const known = new Map();
+  for (const key of Object.keys(state.seen)) {
+    const [kind, venue, token] = key.split('|');
+    if (kind === 'last') continue;
+    if (!known.has(token)) known.set(token, new Set());
+    known.get(token).add(venue);
+  }
+
   const nowKeys = new Set(found.filter((entry) => entry.event.type === 'now').map((entry) => entry.key.slice(4)));
   const queuedKeys = new Set(state.pending.map((event) => event.key));
   const created = [];
@@ -86,7 +113,8 @@ export function detect(schedule, previous, { now = new Date(), origin }) {
     // Già in programmazione: l'annuncio non serve più.
     if (event.type === 'soon' && nowKeys.has(key.slice(5))) continue;
     if (queuedKeys.has(key)) continue;
-    created.push({ ...event, key, since: nowIso });
+    const earlier = event.type === 'soon' ? [...(known.get(key.split('|')[2]) || [])] : [];
+    created.push({ ...event, ...(earlier.length ? { earlier } : {}), key, since: nowIso });
   }
 
   for (const key of Object.keys(state.seen)) {

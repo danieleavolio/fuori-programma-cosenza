@@ -3,7 +3,7 @@ import { ogForPage } from '../../lib/server/og';
 import { siteOrigin } from '../../lib/server/site';
 import { movies, venues } from '../../lib/server/data';
 import { newsletterConfig, tooMany, turnstileOk, venueIds } from '../../lib/server/newsletter';
-import { FREQUENCY_LABELS, TYPE_LABELS, cleanEmail, normalizePrefs, signToken } from '../../lib/newsletter/core.mjs';
+import { TYPE_LABELS, cleanEmail, frequencyLabel, normalizePrefs, signToken } from '../../lib/newsletter/core.mjs';
 import { renderConfirmEmail } from '../../lib/newsletter/mail.mjs';
 import type { Actions, PageServerLoad } from './$types';
 
@@ -43,7 +43,7 @@ export const actions: Actions = {
     const email = cleanEmail(form.get('email'));
     if (!email) return fail(400, { error: 'Controlla l’indirizzo email.' });
     const checked = normalizePrefs({
-      venues: form.getAll('cinema'), types: form.getAll('tipo'), frequency: form.get('frequenza')
+      venues: form.getAll('cinema'), types: form.getAll('tipo'), frequency: form.get('frequenza'), days: form.getAll('giorno')
     }, venueIds);
     if (checked.error) return fail(400, { error: checked.error, email });
     const prefs = checked.prefs!;
@@ -63,7 +63,7 @@ export const actions: Actions = {
       origin: siteOrigin,
       venueNames: venues.filter((venue) => prefs.venues.includes(venue.id)).map((venue) => venue.name),
       typeLabels: prefs.types.map((type: string) => TYPE_LABELS[type as keyof typeof TYPE_LABELS]),
-      frequencyLabel: FREQUENCY_LABELS[prefs.frequency as keyof typeof FREQUENCY_LABELS]
+      frequencyLabel: frequencyLabel(prefs)
     });
     try {
       await config.brevo.sendEmail({ from: config.from, to: email, ...mail, tags: ['conferma'] });

@@ -132,9 +132,9 @@ Il sito è una PWA: `manifest.webmanifest` e `sw.js` mettono in cache la shell e
 
 ## Newsletter
 
-`/newsletter` permette di iscriversi per email scegliendo **cinema** (uno, alcuni o tutti), **avvisi** (nuovi film in programmazione, nuovi annunci in Prossimamente, weekend al cinema) e **frequenza** (subito a ogni aggiornamento, un riepilogo al giorno alle 8, uno a settimana il giovedì).
+`/newsletter` permette di iscriversi per email scegliendo **cinema** (uno, alcuni o tutti), **avvisi** (nuovi film in programmazione, nuovi annunci in Prossimamente, ultimo giorno in sala) e **quando** (subito a ogni aggiornamento, oppure solo nei giorni della settimana scelti, dalle 8). Un annuncio già mandato non si ripete.
 
-- **Nessun database**: gli iscritti sono contatti della lista Brevo «Newsletter Fuori programma», con gli attributi `FP_VENUES`, `FP_TYPES`, `FP_FREQ`, `FP_LAST_SENT`, `FP_LAST_WEEKEND`, `FP_CONSENT_AT`. Nel repository non c'è nessun indirizzo email.
+- **Nessun database**: gli iscritti sono contatti della lista Brevo «Newsletter Fuori programma», con gli attributi `FP_VENUES`, `FP_TYPES`, `FP_FREQ`, `FP_LAST_SENT`, `FP_CONSENT_AT`. Nel repository non c'è nessun indirizzo email.
 - **Doppio opt-in senza stato**: l'iscrizione manda un link firmato (HMAC, 3 giorni) che contiene le preferenze; il contatto viene creato solo al clic. Preferenze e disiscrizione usano altri link firmati in fondo a ogni mail.
 - **Invio**: `.github/workflows/newsletter.yml` parte dopo ogni aggiornamento della programmazione. `scripts/newsletter.mjs detect` confronta la programmazione normalizzata con `data/newsletter-state.json` (annunci nuovi e film con spettacoli da oggi, per cinema), aspetta che la scheda film sia online e salva lo stato nel repository **prima** di inviare. Poi `send` manda a ogni iscritto solo ciò che è dovuto dopo il suo ultimo invio. Nessuna mail vuota.
 - **Anteprima e prove**: `npm run test:newsletter` (logica pura); `node scripts/newsletter.mjs preview --out <cartella>`; `send --dry-run` non invia nulla.

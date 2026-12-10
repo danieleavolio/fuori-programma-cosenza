@@ -97,7 +97,8 @@ Non presentare la fine stimata come certa e non inventare durate: senza durata s
 ### Ultimo giorno
 
 La card rossa «Ultimo giorno» usa `lastShowDates()` (id film → data dell'ultimo
-giorno), duplicata in `app.js` e `src/lib/server/legacy-cards.ts`: cambiarle insieme.
+giorno), duplicata in `app.js`, `src/lib/server/legacy-cards.ts` e (per la newsletter) `lastShowDays()`
+in `src/lib/newsletter/core.mjs`: cambiarle insieme.
 Compare quando quella data è il giorno che si guarda: oggi in «Per Film», il giorno
 scelto in «Per Giorno». Il giorno D è l'ultimo solo se è l'ultima data del film, ha
 spettacoli e **ogni sala che lo proietta in D ha già pubblicato il giorno dopo**

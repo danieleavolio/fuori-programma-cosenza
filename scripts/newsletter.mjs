@@ -106,25 +106,23 @@ async function runSend() {
     if (!email || contact.emailBlacklisted || (only && email !== only)) continue;
     if (!attributes.FP_FREQ && !attributes.FP_TYPES) continue; // contatto non della newsletter
 
-    const consent = parseDate(attributes.FP_CONSENT_AT);
-    let lastSent = parseDate(attributes.FP_LAST_SENT) || consent;
-    let lastWeekend = parseDate(attributes.FP_LAST_WEEKEND) || consent;
-    if (!lastSent || !lastWeekend) {
+    let lastSent = parseDate(attributes.FP_LAST_SENT) || parseDate(attributes.FP_CONSENT_AT);
+    if (!lastSent) {
       // Iscritto senza date (inserito a mano): riparte da adesso, senza arretrati.
-      lastSent ||= now; lastWeekend ||= now;
-      if (!dryRun) await client.updateContact(email, { FP_LAST_SENT: lastSent.toISOString(), FP_LAST_WEEKEND: lastWeekend.toISOString() });
+      lastSent = now;
+      if (!dryRun) await client.updateContact(email, { FP_LAST_SENT: lastSent.toISOString() });
     }
 
     const prefs = prefsFromAttributes(attributes, venueIds);
     const manageToken = await signToken({ p: 'manage', e: email }, secret);
     const manageUrl = `${origin}/newsletter/preferenze?d=${manageToken}`;
     const unsubscribeUrl = `${origin}/newsletter/disiscrizione?d=${await signToken({ p: 'unsubscribe', e: email }, secret)}`;
-    const digest = buildDigest({ subscriber: { prefs, lastSent, lastWeekend }, state, schedule, venues, origin, now, manageUrl, unsubscribeUrl });
+    const digest = buildDigest({ subscriber: { prefs, lastSent }, state, venues, origin, now, manageUrl, unsubscribeUrl });
     if (!digest) { skipped += 1; continue; }
     if (sent >= max) { console.log(`Limite di ${max} invii per giro raggiunto: il resto al prossimo.`); break; }
 
     if (dryRun) {
-      console.log(`[dry-run] ${email}: "${digest.mail.subject}" (${digest.eventCount} eventi${digest.weekend ? ', weekend' : ''})`);
+      console.log(`[dry-run] ${email}: "${digest.mail.subject}" (${digest.eventCount} eventi)`);
     } else {
       await client.sendEmail({
         from: { name: process.env.NEWSLETTER_FROM_NAME || 'Fuori programma', email: fromEmail },
@@ -132,9 +130,7 @@ async function runSend() {
         // Solo il link: il POST "one-click" senza Origin è rifiutato dal controllo CSRF di SvelteKit.
         headers: { 'List-Unsubscribe': `<${unsubscribeUrl}>` }
       });
-      const update = { FP_LAST_SENT: now.toISOString() };
-      if (digest.weekend) update.FP_LAST_WEEKEND = now.toISOString();
-      await client.updateContact(email, update);
+      await client.updateContact(email, { FP_LAST_SENT: now.toISOString() });
     }
     sent += 1;
   }
@@ -145,20 +141,22 @@ async function runPreview() {
   const out = path.resolve(option('out') || 'newsletter-preview');
   const now = option('now') ? new Date(option('now')) : new Date();
   const schedule = await readJson(scheduleFile, null);
-  const state = await readJson(stateFile, emptyState());
+  // Esempio con la programmazione di oggi, come se fosse tutta nuova.
+  const sample = detect(schedule, { ...emptyState(), seeded: true }, { now, origin }).created;
+  const state = { ...emptyState(), events: sample.map((event) => ({ ...event, at: now.toISOString() })) };
   const venues = schedule.venues;
   // Anteprima senza rete: tutti i cinema, tutti i tipi, arretrato di 30 giorni.
-  const prefs = { venues: venues.map((venue) => venue.id), types: ['now', 'soon', 'weekend'], frequency: option('frequency') || DEFAULT_PREFS.frequency };
+  const prefs = { venues: venues.map((venue) => venue.id), types: [...DEFAULT_PREFS.types], frequency: 'instant', days: [] };
   const since = new Date(now.getTime() - 30 * 86_400_000);
   const digest = buildDigest({
-    subscriber: { prefs, lastSent: since, lastWeekend: since }, state, schedule, venues, origin, now,
+    subscriber: { prefs, lastSent: since }, state, venues, origin, now,
     manageUrl: `${origin}/newsletter/preferenze?d=ANTEPRIMA`, unsubscribeUrl: `${origin}/newsletter/disiscrizione?d=ANTEPRIMA`
   });
   await mkdir(out, { recursive: true });
   if (!digest) { console.log('Nessun contenuto per questa anteprima.'); return; }
   await writeFile(path.join(out, 'digest.html'), digest.mail.html);
   await writeFile(path.join(out, 'digest.txt'), digest.mail.text);
-  console.log(`Oggetto: ${digest.mail.subject}\nScritto in ${out} (eventi: ${digest.eventCount}, weekend: ${digest.weekend})`);
+  console.log(`Oggetto: ${digest.mail.subject}\nScritto in ${out} (eventi: ${digest.eventCount})`);
 }
 
 const commands = { setup, detect: runDetect, send: runSend, preview: runPreview };

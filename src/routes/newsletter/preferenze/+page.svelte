@@ -18,7 +18,7 @@
   </section>
 {:else if data.status === 'ok'}
   <form method="POST" action="?/save&d={data.token}" class="venue-schedule-block" use:enhance={() => async ({ update }) => update({ reset: false })}>
-    <PrefsFields venues={data.venues} venuesSelected={data.prefs.venues} types={data.prefs.types} frequency={data.prefs.frequency} />
+    <PrefsFields venues={data.venues} venuesSelected={data.prefs.venues} types={data.prefs.types} frequency={data.prefs.frequency} days={data.prefs.days} />
     {#if form?.error}<p class="error" role="alert">{form.error}</p>{/if}
     {#if form?.saved}<p class="saved" role="status">Preferenze salvate.</p>{/if}
     <button class="submit" type="submit">Salva</button>

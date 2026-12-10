@@ -12,7 +12,7 @@
   const allVenues = $derived(data.venues.map((venue: { id: string }) => venue.id));
 </script>
 
-<Seo title="Newsletter: i film nei cinema di Cosenza e Rende" description="Ricevi una mail quando un film arriva in programmazione o viene annunciato nei cinema di Cosenza e Rende. Scegli i cinema e ogni quanto riceverla." canonical={data.canonical} image={data.ogImage} imageAlt="Newsletter Fuori programma: le novità dei cinema di Cosenza e Rende" />
+<Seo title="Newsletter: i film nei cinema di Cosenza e Rende" description="Ricevi una mail quando un film arriva in programmazione o viene annunciato nei cinema di Cosenza e Rende. Scegli i cinema e i giorni in cui riceverla." canonical={data.canonical} image={data.ogImage} imageAlt="Newsletter Fuori programma: le novità dei cinema di Cosenza e Rende" />
 
 <div class="nl">
   {#if sent}
@@ -60,7 +60,7 @@
         <summary>
           <span><strong>Scegli sale e avvisi</strong><small>Di base: tutti i cinema, tutti gli avvisi, il giovedì</small></span>
         </summary>
-        <PrefsFields venues={data.venues} venuesSelected={allVenues} types={DEFAULT_PREFS.types} frequency={DEFAULT_PREFS.frequency} />
+        <PrefsFields venues={data.venues} venuesSelected={allVenues} types={DEFAULT_PREFS.types} frequency={DEFAULT_PREFS.frequency} days={DEFAULT_PREFS.days} />
       </details>
     </form>
   {/if}
@@ -70,7 +70,7 @@
       <h2 id="preview-title">Cosa ti arriva</h2>
       <div class="letter">
         <p class="kicker">Esempio di mail</p>
-        <p class="letter-title">Il weekend al cinema</p>
+        <p class="letter-title">Da oggi in programmazione</p>
         {#each data.highlights.slice(0, 2) as film (film.title)}
           <div class="letter-card">
             <img src={film.poster} alt="" width="52" height="78" loading="lazy" />

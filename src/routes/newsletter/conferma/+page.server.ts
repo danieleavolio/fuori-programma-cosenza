@@ -18,7 +18,7 @@ export const load: PageServerLoad = async ({ url }) => {
     // Chi è già iscritto aggiorna solo le preferenze; un nuovo iscritto parte da adesso, senza arretrati.
     const attributes = active
       ? prefsToAttributes(checked.prefs, venueIds)
-      : { ...prefsToAttributes(checked.prefs, venueIds), FP_CONSENT_AT: now, FP_LAST_SENT: now, FP_LAST_WEEKEND: now };
+      : { ...prefsToAttributes(checked.prefs, venueIds), FP_CONSENT_AT: now, FP_LAST_SENT: now };
     await config.brevo.upsertContact(payload.e, attributes, { unblock: Boolean(existing?.emailBlacklisted) });
     return { ...base, status: 'ok' as const };
   } catch (error) {

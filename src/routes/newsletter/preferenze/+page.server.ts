@@ -31,7 +31,7 @@ export const actions: Actions = {
     const { config, email } = await member(url.searchParams.get('d'));
     if (!config || !email) return fail(400, { error: 'Link non valido.' });
     const form = await request.formData();
-    const checked = normalizePrefs({ venues: form.getAll('cinema'), types: form.getAll('tipo'), frequency: form.get('frequenza') }, venueIds);
+    const checked = normalizePrefs({ venues: form.getAll('cinema'), types: form.getAll('tipo'), frequency: form.get('frequenza'), days: form.getAll('giorno') }, venueIds);
     if (checked.error) return fail(400, { error: checked.error });
     try {
       await config.brevo.updateContact(email, prefsToAttributes(checked.prefs!, venueIds));
