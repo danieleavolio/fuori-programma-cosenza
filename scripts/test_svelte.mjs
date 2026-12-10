@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { titleToken } from './normalize_schedule.mjs';
+import { sameTitle, titleToken } from './normalize_schedule.mjs';
 
 const base = process.argv[2] || 'http://127.0.0.1:5173';
 const get = async (path) => {
@@ -41,7 +41,7 @@ assert.ok(Array.isArray(schedule.movies) && schedule.movies.length);
 const seenTitles = [];
 for (const movie of schedule.movies) {
   const token = titleToken(movie.title);
-  const duplicate = seenTitles.find((item) => item.token === token
+  const duplicate = seenTitles.find((item) => sameTitle(item.token, token)
     && (!item.year || !movie.year || String(item.year) === String(movie.year)));
   assert.equal(duplicate, undefined, `Film duplicato in programmazione: ${movie.title}`);
   seenTitles.push({ token, year: movie.year });

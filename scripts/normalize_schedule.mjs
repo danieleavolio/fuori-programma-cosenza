@@ -9,15 +9,112 @@ import { fileURLToPath } from 'node:url';
 //
 // Il file normalizzato viene usato sia dal rendering SSR sia da app.js, che
 // scarica /data/schedule.json nel browser.
+//
+// Lo stesso film arriva spesso con nomi diversi da sale diverse ("SHREK - 25°
+// ANNIVERSARIO" / "SHREK - 25ESIMO ANNIVERSARIO", "... BRAND NEW DAY" /
+// "... BRAND NEW DAY - V. O."). Il raggruppamento ha due livelli:
+//   1. titleToken(): chiave canonica, senza accenti, punteggiatura, parentesi e
+//      "rumore" di edizione (V.O., 3D, 4K, ried., ordinali dell'anniversario);
+//      va tenuta allineata a title_key() in scripts/update_schedule.py;
+//   2. sameTitle(): per le varianti che la chiave non prevede, similarità tra
+//      n-grammi di caratteri, con vincoli che tengono distinti sequel e
+//      remake (numeri, numeri romani, parole diverse come "due" / "tre").
+const ORDINAL = /\b(\d+)\s*(?:esim[oa]|th|st|nd|rd|°|º|ª)(?![a-z])/g; // 25° / 25esimo / 25th -> 25
+const NOISE = [
+  /(?<![a-z0-9])v\.?\s*o\.?(?![a-z0-9])/g, // V.O. / V. O. / VO
+  /\b(?:versione|lingua)\s+originale\b/g,
+  /\bsub\s*(?:ita|eng)\b/g,
+  /\b(?:3d|4k|imax|dolby|atmos)\b/g,
+  /\b(?:ried|riedizione|re[- ]?release|ed\.?\s*rest(?:aurata)?|restaurato)(?![a-z])/g,
+  /\b(?:oggi\s+)?sospeso\b/g,
+];
+const STOPWORDS = new Set([
+  'il', 'lo', 'la', 'i', 'gli', 'le', 'l', 'un', 'uno', 'una', 'di', 'a', 'e', 'o', 'ed', 'da', 'in', 'con',
+  'su', 'per', 'del', 'della', 'dei', 'delle', 'dello', 'al', 'alla', 'the', 'of', 'and',
+]);
+
 export function titleToken(value) {
-  return String(value || '')
+  let text = String(value || '')
     .replace(/\([^)]*\)/g, ' ')
     .replace(/[’'`´‘]/g, ' ')
     .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
-    .trim();
+    .replace(ORDINAL, '$1')
+    .replace(/\banniversary\b/g, 'anniversario');
+  for (const pattern of NOISE) text = text.replace(pattern, ' ');
+  return text.replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+const ROMAN_TOKEN = /^(?:i{1,3}|iv|v|vi{1,3}|ix|x)$/;
+const significantTokens = (token) => token.split(' ').filter((word) => word && !STOPWORDS.has(word));
+
+function editDistance(left, right) {
+  let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
+  for (let i = 1; i <= left.length; i += 1) {
+    const current = [i];
+    for (let j = 1; j <= right.length; j += 1) {
+      current[j] = Math.min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + (left[i - 1] === right[j - 1] ? 0 : 1));
+    }
+    previous = current;
+  }
+  return previous[right.length];
+}
+
+const similarWords = (left, right) =>
+  1 - editDistance(left, right) / Math.max(left.length, right.length) >= 0.7;
+
+function ngrams(text, size = 3) {
+  const padded = `  ${text} `;
+  const grams = new Map();
+  for (let i = 0; i + size <= padded.length; i += 1) {
+    const gram = padded.slice(i, i + size);
+    grams.set(gram, (grams.get(gram) || 0) + 1);
+  }
+  return grams;
+}
+
+/** Coefficiente di Dice sui trigrammi di caratteri (0..1). */
+export function titleSimilarity(leftToken, rightToken) {
+  const left = ngrams(leftToken);
+  const right = ngrams(rightToken);
+  let shared = 0;
+  let total = 0;
+  for (const count of left.values()) total += count;
+  for (const count of right.values()) total += count;
+  for (const [gram, count] of left) shared += Math.min(count, right.get(gram) || 0);
+  return total ? (2 * shared) / total : 0;
+}
+
+/**
+ * Due token di titolo (da titleToken) indicano lo stesso film?
+ * Uguali, oppure molto simili senza differire in numeri, numeri romani o
+ * parole che non siano semplici refusi ("Dune parte due" ≠ "Dune parte tre").
+ */
+export function sameTitle(leftToken, rightToken) {
+  if (!leftToken || !rightToken) return false;
+  if (leftToken === rightToken) return true;
+  const left = significantTokens(leftToken);
+  const right = significantTokens(rightToken);
+  if (left.join('').length < 8 || right.join('').length < 8) return false;
+  if (left.join('') === right.join('')) return true; // "Spider-Man" / "Spiderman"
+  const rightPool = [...right];
+  const onlyLeft = [];
+  for (const word of left) {
+    const at = rightPool.indexOf(word);
+    if (at >= 0) rightPool.splice(at, 1);
+    else onlyLeft.push(word);
+  }
+  if (!onlyLeft.length && !rightPool.length) return true; // stesse parole, articoli/ordine diversi
+  if (onlyLeft.length !== rightPool.length) return false;
+  const isFixed = (word) => /\d/.test(word) || ROMAN_TOKEN.test(word);
+  for (const word of onlyLeft) {
+    if (isFixed(word)) return false;
+    const at = rightPool.findIndex((other) => !isFixed(other) && similarWords(word, other));
+    if (at < 0) return false;
+    rightPool.splice(at, 1);
+  }
+  return titleSimilarity(left.join(' '), right.join(' ')) >= 0.75;
 }
 
 // Le sale pubblicano quasi sempre i titoli in MAIUSCOLO: nei risultati di
@@ -101,11 +198,13 @@ export function normalizeSchedule(schedule) {
   for (const [index, movie] of source.entries()) {
     const token = titleToken(movie.title);
     const cluster = token
-      ? [...clusters].reverse().find((item) => item.token === token
+      ? [...clusters].reverse().find((item) => item.tokens.some((other) => sameTitle(other, token))
         && item.entries.every((entry) => yearsCompatible(entry.movie, movie)))
       : undefined;
-    if (cluster) cluster.entries.push({ movie, index });
-    else clusters.push({ token, entries: [{ movie, index }] });
+    if (cluster) {
+      cluster.entries.push({ movie, index });
+      if (!cluster.tokens.includes(token)) cluster.tokens.push(token);
+    } else clusters.push({ tokens: [token], entries: [{ movie, index }] });
   }
   const movies = clusters.map((cluster) => {
     if (cluster.entries.length === 1) return cluster.entries[0].movie;

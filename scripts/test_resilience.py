@@ -363,6 +363,9 @@ def test_title_key_merges_typographic_apostrophes() -> None:
     pairs = [
         ("HUNGER GAMES L'ALBA SULLA MIETITURA", "Hunger Games: L’Alba sulla Mietitura"),
         ("L'ESSERE AMATO (EL SER QUERIDO)", "L’Essere Amato"),
+        ("SHREK - 25° ANNIVERSARIO", "SHREK - 25ESIMO ANNIVERSARIO"),
+        ("SPIDER-MAN: (BRAND NEW) BRAND NEW DAY", "SPIDER-MAN: BRAND NEW DAY - V. O."),
+        ("KEN IL GUERRIERO - IL FILM (40° ANNIVERSARIO) V.O.", "KEN IL GUERRIERO - IL FILM (40°ANNIVERSARIO)"),
     ]
     for existing, announced in pairs:
         assert upd.title_key(existing) == upd.title_key(announced), (
@@ -371,7 +374,10 @@ def test_title_key_merges_typographic_apostrophes() -> None:
             upd.title_key(existing),
             upd.title_key(announced),
         )
-    print("  ok chiavi titolo: apostrofi diritti e tipografici si uniscono")
+    # Sequel e remake non devono confondersi.
+    assert upd.title_key("DUNE - PARTE TRE") != upd.title_key("DUNE")
+    assert upd.title_key("SHREK 2") != upd.title_key("SHREK 3")
+    print("  ok chiavi titolo: apostrofi, V.O. e ordinali si uniscono; sequel restano distinti")
 
 
 def main() -> int:

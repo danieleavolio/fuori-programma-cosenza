@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { normalizeSchedule, titleToken } from './normalize_schedule.mjs';
+import { normalizeSchedule, sameTitle, titleToken } from './normalize_schedule.mjs';
 
 const scheduled = {
   id: '2',
@@ -68,4 +68,27 @@ const remake = normalizeSchedule({
 });
 assert.equal(remake.movies.length, 2, 'Film omonimi di anni diversi restano distinti');
 assert.notEqual(titleToken('DUNE'), '');
+// Varianti di nome tra sale diverse: un solo film, spettacoli aggregati.
+const show = (venue, time) => [{ date: '20/11/2026', venue, shows: [{ time }] }];
+const variants = normalizeSchedule({
+  movies: [
+    { id: 'a', title: 'SHREK - 25° ANNIVERSARIO', year: '2001', shows: show('andromeda-river', '16:00'), announcedDates: [] },
+    { id: 'b', title: 'SHREK - 25ESIMO ANNIVERSARIO', year: '', shows: show('garden', '17:00'), announcedDates: [] },
+    { id: 'c', title: 'SPIDER-MAN: BRAND NEW DAY', year: '2026', shows: show('garden', '18:00'), announcedDates: [] },
+    { id: 'd', title: 'SPIDER-MAN: BRAND NEW DAY - V. O.', year: '2026', shows: show('unical', '21:00'), announcedDates: [] },
+    { id: 'e', title: 'Spiderman Brand New Day', year: '', shows: show('citrigno', '20:00'), announcedDates: [] },
+  ],
+});
+assert.equal(variants.movies.length, 2, 'Varianti di nome dello stesso film si aggregano');
+assert.equal(variants.movies.flatMap((movie) => movie.shows).length, 5, 'Nessuno spettacolo va perso');
+
+// Sequel e capitoli diversi restano schede distinte.
+for (const [left, right] of [
+  ['Dune - Parte Due', 'Dune - Parte Tre'],
+  ['Shrek 2', 'Shrek 3'],
+  ['Rocky II', 'Rocky III'],
+  ['Toy Story 4', 'Toy Story 5'],
+  ["Hunger Games: La ballata dell'usignolo", "Hunger Games L'alba sulla mietitura"],
+]) assert.equal(sameTitle(titleToken(left), titleToken(right)), false, `${left} / ${right}`);
+
 console.log(JSON.stringify({ status: 'passed', merged: normalized.movies.length, remakes: remake.movies.length }));

@@ -122,7 +122,10 @@ Senza normalizzazione nascono due schede: una con locandina e orari, l'altra vuo
 - Python: `title_key()` in `scripts/update_schedule.py`;
 - JavaScript: `titleToken()` in `scripts/normalize_schedule.mjs`.
 
-`npm run data:normalize` unisce le schede già presenti e tiene come principale quella
+Oltre alla chiave esatta, `sameTitle()` (n-grammi di caratteri + vincoli su numeri, numeri romani
+e parole diverse) unisce le varianti di nome tra sale (`25°` / `25ESIMO`, `V.O.`, `4K`, `Spiderman` /
+`Spider-Man`) senza confondere sequel come «Parte due» / «Parte tre». Il rumore di edizione tolto da
+`titleToken()` va tenuto allineato in `title_key()`. `npm run data:normalize` unisce le schede già presenti e tiene come principale quella
 con più spettacoli reali. Il test in `scripts/test_svelte.mjs` fallisce se in
 `data/schedule.json` restano duplicati compatibili.
 
@@ -137,6 +140,14 @@ Sono informazioni diverse: non vanno fuse né usate come se fossero orari prenot
 La pagina `/prossimamente` non deve avere la barra Oggi / Stasera / Weekend.
 Ha titolo e descrizione propri. Gli annunci delle sale e le uscite italiane restano distinti.
 In caso di fonte fallita si conservano gli annunci precedenti; una lista vuota valida li sostituisce.
+
+### Animazioni di pagina
+
+`@view-transition` in `styles.css` anima i cambi pagina dove il browser supporta le transizioni tra
+documenti. Altrove (Firefox, Safari vecchi) la home (`csr = false`) è un caricamento completo: lo
+script inline in `src/routes/+layout.svelte` (`pageMotion`) simula uscita e ingresso con le classi
+`fp-leave` / `fp-arrive` su `<html>`; `fp-intro` abilita la comparsa scaglionata dei blocchi.
+Gli stili sono nel `<style>` del layout, quindi non serve aggiornare il service worker.
 
 ### Service worker
 

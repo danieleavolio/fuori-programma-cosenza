@@ -1,10 +1,47 @@
 <script lang="ts">
   import { page } from '$app/state';
-  import { onNavigate } from '$app/navigation';
+  import { afterNavigate, onNavigate } from '$app/navigation';
 
   let { children } = $props();
   const isHome = $derived(page.url.pathname === '/');
   const current = (path: string) => (page.url.pathname.startsWith(path) ? 'page' : undefined);
+
+
+  // Movimento di pagina uguale ovunque. Dove il browser supporta le view
+  // transition tra documenti (Chrome, Safari 18.2+) ci pensa @view-transition in
+  // styles.css. Altrove (Firefox, Safari più vecchi) la home e le altre pagine
+  // senza router sono caricamenti completi: qui l'uscita e l'ingresso sono
+  // simulati con due classi su <html> (fp-leave, fp-arrive). fp-intro tiene
+  // accesa per un attimo la comparsa scaglionata dei blocchi.
+  // Lo script è inline per girare anche sulla home, che non viene idratata.
+  const pageMotion = `(function(){
+    var d=document.documentElement;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var vt='onpagereveal' in window;
+    var clear=function(c,ms){setTimeout(function(){d.classList.remove(c)},ms)};
+    d.classList.add('fp-intro');clear('fp-intro',1100);
+    if(vt){addEventListener('pagereveal',function(e){if(!e.viewTransition){d.classList.add('fp-arrive');clear('fp-arrive',400)}})}
+    else{d.classList.add('fp-arrive');clear('fp-arrive',400);
+      addEventListener('click',function(e){
+        var a=e.target&&e.target.closest&&e.target.closest('a[href]');
+        if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+        if((a.target&&a.target!=='_self')||a.hasAttribute('download'))return;
+        var u=new URL(a.href,location.href);
+        if(u.origin!==location.origin||(u.pathname===location.pathname&&u.search===location.search))return;
+        e.preventDefault();d.classList.add('fp-leave');
+        setTimeout(function(){location.assign(u.href)},150);
+      });
+      addEventListener('pageshow',function(e){if(e.persisted)d.classList.remove('fp-leave')});
+    }
+  })();`;
+
+  // Cambio pagina dal router: i blocchi della nuova pagina compaiono in sequenza.
+  afterNavigate(({ from, to }) => {
+    if (!from || from.url.pathname === to?.url.pathname || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const wrapper = document.querySelector('.page-enter');
+    wrapper?.classList.add('is-new');
+    setTimeout(() => wrapper?.classList.remove('is-new'), 1100);
+  });
 
   onNavigate((navigation) => {
     if (navigation.from?.url.pathname === navigation.to?.url.pathname
@@ -15,13 +52,16 @@
         await navigation.complete;
       });
       transition.types?.add('route');
-      transition.ready.catch(() => {});
+      // Se si cambia pagina mentre la transizione è in corso le promise vengono
+      // rifiutate (InvalidStateError): non è un errore da mostrare.
+      for (const promise of [transition.ready, transition.updateCallbackDone, transition.finished]) promise.catch(() => {});
     });
   });
 </script>
 
 <svelte:head>
-  <link rel="stylesheet" href="/styles.css?v=20261203a" />
+  {@html `<script>${pageMotion}</script>`}
+  <link rel="stylesheet" href="/styles.css?v=20261210a" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
   <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />
@@ -56,9 +96,12 @@
       <button class="view-pill" id="btn-view-schedule" role="tab" aria-selected="false" data-view="schedule">Per Giorno</button>
     </div>
   {:else}
-    <nav class="view-switcher" aria-label="Programmazione">
+    <nav class="view-switcher section-nav" aria-label="Programmazione">
       <a class="view-pill" href="/" data-sveltekit-reload>Per Film</a>
       <a class="view-pill" href="/?view=schedule" data-sveltekit-reload>Per Giorno</a>
+      <a class="view-pill section-pill" href="/prossimamente" aria-current={current('/prossimamente')}>Prossimamente</a>
+      <a class="view-pill section-pill" href="/maratona" aria-current={current('/maratona')}>Maratona</a>
+      <a class="view-pill section-pill" href="/cinema" aria-current={current('/cinema')}>Cinema</a>
     </nav>
   {/if}
 
@@ -134,6 +177,37 @@
 </footer>
 
 <style>
+  /* Movimento: ingresso e uscita di pagina senza view transition tra documenti,
+     comparsa scaglionata dei blocchi, stati hover/premuto con transizione. */
+  @keyframes -global-fp-rise { from { opacity: 0; transform: translateY(14px); } }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html.fp-arrive .page-enter) { animation: page-arrive 280ms var(--ease) both; }
+    :global(html.fp-leave main) { opacity: 0; transform: translateY(-6px); transition: opacity 150ms ease, transform 150ms var(--ease); }
+    /* Il primo caricamento accende fp-intro su <html>; ai cambi pagina del router
+       il wrapper nuovo .page-enter riceve is-new (la classe su <html> a metà
+       transizione fa abortire la view transition). */
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new) > *),
+    :global(:is(html.fp-intro, .page-enter.is-new) :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block) > *) {
+      animation: fp-rise 420ms var(--ease) both;
+      animation-delay: calc(var(--fp-i, 0) * 55ms);
+    }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(1)) { --fp-i: 0; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(2)) { --fp-i: 1; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(3)) { --fp-i: 2; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(4)) { --fp-i: 3; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(5)) { --fp-i: 4; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(6)) { --fp-i: 5; }
+    :global(:is(html.fp-intro .page-enter, .page-enter.is-new, html.fp-intro :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block), .page-enter.is-new :is(.movies-catalog-grid, .movies-catalog, .hub-grid, .airing-grid, .posters, .cinema-section, .venue-schedule-block)) > :nth-child(n + 7)) { --fp-i: 6; }
+    /* Anche gli stati hover/premuto/focus si muovono invece di scattare. */
+    :global(a), :global(button), :global(summary), :global(label.chip span), :global(.movie-catalog-card), :global(.venue-card), :global(.airing-item) {
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 200ms ease, transform 160ms var(--ease), opacity 160ms ease;
+    }
+    :global(button:active:not(:disabled)), :global(a.today-cta:active), :global(a.film-action:active), :global(summary:active) { transform: scale(.97); }
+    @media (hover: hover) {
+      :global(.venue-card:hover), :global(.airing-item:hover) { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, .08); }
+      :global(.movie-catalog-card:hover) { box-shadow: 0 6px 18px rgba(0, 0, 0, .08); }
+    }
+  }
   /* Header: link di sezione come testo, azioni come pulsanti-icona. */
   :global(.masthead .view-switcher) { border-radius: 10px; }
   :global(.masthead .view-pill) { border-radius: 8px; }
@@ -164,8 +238,27 @@
     :global(.masthead .masthead-actions) { gap: 4px; }
     :global(.masthead .masthead-links a[href='/cinema']) { display: none; }
   }
+  /* I pulsanti Griglia/Lista seguono lo stesso raggio dello switcher dell'header. */
+  :global(.schedule-layout-switch) { border-radius: 10px; padding: 2px; overflow: hidden; }
+  :global(.schedule-layout-switch .layout-button) { border-radius: 8px; }
+  :global(.airing-now) { border-radius: 14px; overflow: hidden; }
+  :global(.masthead a.view-pill.section-pill) { display: none; }
+  /* Mobile: riga 1 = logo + icone; riga 2 = switcher (home) o sezioni (pagine
+     interne), scorrevole e con la sezione corrente evidenziata. Prima il link
+     "Prossimamente" andava a capo e lo switcher delle pagine interne non
+     aveva nessuna voce attiva. */
   @media (max-width: 699px) {
-    :global(.masthead .masthead-links) { margin-right: 0; }
-    :global(.masthead .masthead-actions .top-link) { padding: 6px 8px; font-size: 12px; }
+    :global(.masthead) { align-items: center; }
+    :global(.masthead .masthead-brand) { flex: 1 1 auto; min-width: 0; }
+    :global(.masthead .masthead-links) { display: none; }
+    :global(.masthead .masthead-actions) { flex: 0 0 auto; margin-left: 0; }
+    :global(.masthead .view-switcher) { flex: 1 0 100%; }
+    :global(.masthead .section-nav) { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+    :global(.masthead .section-nav::-webkit-scrollbar) { display: none; }
+    /* Sfumatura sul bordo destro: fa capire che la barra scorre. */
+    :global(.masthead .section-nav) { mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent); }
+    :global(.masthead .section-nav .view-pill) { flex: 0 0 auto; padding-inline: 14px; white-space: nowrap; }
+    :global(.masthead .section-nav .view-pill.section-pill) { display: inline-flex; }
+    :global(.masthead .section-nav .view-pill[aria-current='page']) { background: var(--ink); color: var(--on-ink); }
   }
 </style>

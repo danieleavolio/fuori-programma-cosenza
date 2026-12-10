@@ -65,7 +65,9 @@ function withViewTransition(update) {
   }
   const transition = document.startViewTransition(update);
   // Chrome può saltare l'animazione durante una navigazione, ma esegue update.
-  transition.ready.catch(() => {});
+  // Se si cambia pagina a transizione in corso le promise vengono rifiutate:
+  // non è un errore (altrimenti compare come «Uncaught (in promise)»).
+  for (const promise of [transition.ready, transition.updateCallbackDone, transition.finished]) promise.catch(() => {});
   return transition;
 }
 
