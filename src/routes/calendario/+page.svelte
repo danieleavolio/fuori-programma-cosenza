@@ -65,6 +65,13 @@
 
 <aside class="venue-schedule-block">
   <div class="calendar-subscribe">
+    <h3>Preferisci una mail?</h3>
+    <p class="calendar-help">Con la <a href="/newsletter">newsletter</a> ricevi un avviso quando un film arriva nei cinema che segui o viene annunciato.</p>
+  </div>
+</aside>
+
+<aside class="venue-schedule-block">
+  <div class="calendar-subscribe">
     <h3>Vuoi un solo spettacolo?</h3>
     <p class="calendar-help">Apri la <a href="/">scheda del film</a> e scegli Google Calendar oppure il file per altre app accanto all’orario. È un appuntamento singolo: non si aggiorna con il feed.</p>
     <p class="calendar-help">L’apertura dell’app installata dipende dal telefono e dal browser. Se sei nel browser interno di un social, apri la pagina in Safari o Chrome.</p>

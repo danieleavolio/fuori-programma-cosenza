@@ -44,6 +44,7 @@ Istruzioni operative per chi lavora su **Fuori programma Cosenza**.
 | SEO su server attivo | `npm run test:seo` | default `http://127.0.0.1:5173`, oppure `node scripts/test_seo.mjs <url>` |
 | Griglia, liste e locandine | `node scripts/test_catalog_browser.mjs <url>` | richiede Chrome/Chromium |
 | Test scraper | `python scripts/test_resilience.py` | deterministico, senza rete |
+| Test newsletter | `npm run test:newsletter` | logica pura: token, orari, rilevamento, mail |
 | Test metadati | `python scripts/test_enrichment.py` | cache, voti e date italiane |
 | Sintassi app legacy | `node --check app.js` | |
 | Rigenera anteprime social | `npm run og:build` | immagini 1200×630 in `static/og/` |
@@ -140,6 +141,20 @@ Sono informazioni diverse: non vanno fuse né usate come se fossero orari prenot
 La pagina `/prossimamente` non deve avere la barra Oggi / Stasera / Weekend.
 Ha titolo e descrizione propri. Gli annunci delle sale e le uscite italiane restano distinti.
 In caso di fonte fallita si conservano gli annunci precedenti; una lista vuota valida li sostituisce.
+
+### Newsletter
+
+Iscritti su Brevo (nessun database), stato delle novità in `data/newsletter-state.json`, invio dal workflow
+`newsletter.yml`. Cose da non rompere:
+
+- le chiavi degli eventi usano `titleToken()` (come i duplicati): cambiarla altera le chiavi `seen` e
+  rimanderebbe mail per film già annunciati;
+- lo stato va salvato su `main` **prima** di inviare (il workflow si ferma se il push fallisce);
+- la prima esecuzione semina lo stato senza creare eventi: non cancellare `data/newsletter-state.json`;
+- gli iscritti partono da «adesso» (`FP_LAST_SENT`), mai con arretrati;
+- il POST «one-click» di List-Unsubscribe non è usato: il controllo CSRF di SvelteKit rifiuta i POST senza `Origin`;
+- la conferma è GET (effetto innocuo), la disiscrizione richiede un POST dalla pagina: gli scanner dei client mail non devono disiscrivere nessuno;
+- non scrivere indirizzi email, chiavi Brevo o `NEWSLETTER_SECRET` nel repository.
 
 ### Animazioni di pagina
 

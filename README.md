@@ -130,6 +130,17 @@ La logica è in `src/lib/marathon.ts` (modulo puro, condiviso fra SSR e browser)
 
 Il sito è una PWA: `manifest.webmanifest` e `sw.js` mettono in cache la shell e i dati (`data/schedule.json`, `data/venues-info.json`), quindi l'app si apre e resta consultabile anche senza rete. La versione della cache va aggiornata in `sw.js` a ogni modifica di file della shell o dei dati. Da Chrome o Safari si può aggiungere alla schermata Home; le scorciatoie del manifest aprono direttamente la programmazione (`?view=schedule`) o i film salvati (`?view=favorites`).
 
+## Newsletter
+
+`/newsletter` permette di iscriversi per email scegliendo **cinema** (uno, alcuni o tutti), **avvisi** (nuovi film in programmazione, nuovi annunci in Prossimamente, weekend al cinema) e **frequenza** (subito a ogni aggiornamento, un riepilogo al giorno alle 8, uno a settimana il giovedì).
+
+- **Nessun database**: gli iscritti sono contatti della lista Brevo «Newsletter Fuori programma», con gli attributi `FP_VENUES`, `FP_TYPES`, `FP_FREQ`, `FP_LAST_SENT`, `FP_LAST_WEEKEND`, `FP_CONSENT_AT`. Nel repository non c'è nessun indirizzo email.
+- **Doppio opt-in senza stato**: l'iscrizione manda un link firmato (HMAC, 3 giorni) che contiene le preferenze; il contatto viene creato solo al clic. Preferenze e disiscrizione usano altri link firmati in fondo a ogni mail.
+- **Invio**: `.github/workflows/newsletter.yml` parte dopo ogni aggiornamento della programmazione. `scripts/newsletter.mjs detect` confronta la programmazione normalizzata con `data/newsletter-state.json` (annunci nuovi e film con spettacoli da oggi, per cinema), aspetta che la scheda film sia online e salva lo stato nel repository **prima** di inviare. Poi `send` manda a ogni iscritto solo ciò che è dovuto dopo il suo ultimo invio. Nessuna mail vuota.
+- **Anteprima e prove**: `npm run test:newsletter` (logica pura); `node scripts/newsletter.mjs preview --out <cartella>`; `send --dry-run` non invia nulla.
+- **Configurazione**: secret `BREVO_API_KEY`, `NEWSLETTER_SECRET` (almeno 16 caratteri casuali) e variabili `BREVO_LIST_ID`, `NEWSLETTER_FROM_EMAIL`, `NEWSLETTER_FROM_NAME` su GitHub Actions; le stesse cinque (come variabili d'ambiente) su Vercel, più facoltativi `TURNSTILE_SITEKEY` e `TURNSTILE_SECRET` per l'antispam Cloudflare. Senza configurazione `/newsletter` mostra «iscrizioni non ancora attive» e il workflow salta il giro. `node scripts/newsletter.mjs setup` crea attributi e lista su Brevo.
+- **Mittente**: Brevo richiede un mittente verificato; per arrivare in inbox serve un dominio con SPF, DKIM e DMARC.
+
 ## Pubblicazione
 
 Il flusso è: **bot GitHub → GitHub Pages (dati) → Vercel (sito)**.

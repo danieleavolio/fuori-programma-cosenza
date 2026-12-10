@@ -20,7 +20,9 @@
     "test:svelte:browser": "node scripts/test_svelte_browser.mjs",
     "test:preview": "node scripts/verify_preview.mjs",
     "test:seo": "node scripts/test_seo.mjs",
-    "test:normalize": "node scripts/test_normalize.mjs"
+    "test:normalize": "node scripts/test_normalize.mjs",
+    "test:newsletter": "node scripts/test_newsletter.mjs",
+    "newsletter": "node scripts/newsletter.mjs"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "8.0.1",

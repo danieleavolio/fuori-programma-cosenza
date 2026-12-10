@@ -48,6 +48,8 @@
 
 <CatalogLayout bind:layout />
 
+<p class="source-note newsletter-note">Vuoi saperlo appena un film viene annunciato o arriva in sala? <a href="/newsletter">Iscriviti alla newsletter</a> e scegli i cinema.</p>
+
 <p class="source-note">Film annunciati dalle sale, divisi per cinema. Le date pubblicate dal cinema sono distinte dalle uscite italiane e non indicano necessariamente orari già prenotabili.</p>
 
 {#each data.localAnnouncements as group (group.venue.id)}
