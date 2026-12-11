@@ -1,7 +1,7 @@
 {
   "avengersdoomsday:2026": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -109,9 +109,9 @@
       "criticsRating": 3.0,
       "audienceRating": 3.9,
       "releaseDateIT": "2026-11-12",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "lastoriainfinitaried:1984": {
     "data": {
@@ -144,11 +144,11 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
       "rating": 3.5,
-      "reviewCount": 1,
+      "reviewCount": 2,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -259,13 +259,13 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/ti-presento-i-fotter/",
-      "rating": 2.85,
-      "reviewCount": 6,
-      "criticsRating": 2.7,
+      "rating": 2.79,
+      "reviewCount": 7,
+      "criticsRating": 2.58,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "hexeilregnodellestreghe:2026": {
     "data": {
@@ -277,9 +277,9 @@
       "criticsRating": 2.69,
       "audienceRating": 3.33,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "lanottedellefragole:2026": {
     "data": {
@@ -291,9 +291,9 @@
       "criticsRating": 2.56,
       "audienceRating": 3.82,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "lorenzolincredibileavventuradijovanotti:2026": {
     "data": {
@@ -352,7 +352,7 @@
   },
   "spidermanbrandnewbrandnewday:2026": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "kenilguerrieroilfilm40anniversario:1986": {
     "data": {},
@@ -360,25 +360,25 @@
   },
   "shrek25anniversario:2001": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "ilredeirelapiugrandestoriamairaccontata:2026": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "succederaquestanotte:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-      "rating": 3.63,
-      "ratingCount": 39,
-      "reviewCount": 16,
+      "rating": 3.54,
+      "ratingCount": 41,
+      "reviewCount": 17,
       "criticsRating": 3.91,
-      "audienceRating": 2.99,
+      "audienceRating": 2.71,
       "releaseDateIT": "2026-12-03",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "behemothunavitadaricomporre:2026": {
     "data": {},
@@ -398,7 +398,7 @@
   },
   "buddy:2026": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "novembre1963lassassiniodijfkennedy:2026": {
     "data": {},
@@ -406,11 +406,11 @@
   },
   "rocky4k50anniversario:1976": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "kikiconsegneadomiciliokikisdeliveryservice:1989": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "detectiveconanlangeloribelledellautostrada:2026": {
     "data": {
@@ -419,9 +419,9 @@
       "rating": 2.5,
       "reviewCount": 2,
       "releaseDateIT": "2026-12-07",
-      "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+      "checkedAt": "2026-12-11T12:15:21.229753+00:00"
     },
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "shrek25esimoanniversario:": {
     "data": {},
@@ -429,11 +429,11 @@
   },
   "dunererelease:2021": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "duneparteduererelease:2026": {
     "data": {},
-    "retryAt": "2026-12-11T11:29:01.395441+00:00"
+    "retryAt": "2026-12-12T12:15:21.229753+00:00"
   },
   "bentornatialsud:2026": {
     "data": {

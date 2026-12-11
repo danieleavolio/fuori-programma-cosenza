@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:58:52.684214+00:00",
+  "updatedAt": "2026-12-11T12:15:21.229426+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -571,11 +571,11 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/ti-presento-i-fotter/",
-        "rating": 2.85,
-        "reviewCount": 6,
-        "criticsRating": 2.7,
+        "rating": 2.79,
+        "reviewCount": 7,
+        "criticsRating": 2.58,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -976,7 +976,7 @@
         "criticsRating": 2.69,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -984,11 +984,11 @@
       "id": "8",
       "title": "SUCCEDERA' QUESTA NOTTE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95624",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/95624",
       "duration": "1h 45m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95624",
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95624",
         "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263"
       },
       "genres": [
@@ -1218,13 +1218,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.63,
-        "ratingCount": 39,
-        "reviewCount": 16,
+        "rating": 3.54,
+        "ratingCount": 41,
+        "reviewCount": 17,
         "criticsRating": 3.91,
-        "audienceRating": 2.99,
+        "audienceRating": 2.71,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1495,7 +1495,7 @@
         "criticsRating": 2.56,
         "audienceRating": 3.82,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -1760,7 +1760,7 @@
         "criticsRating": 3.0,
         "audienceRating": 3.9,
         "releaseDateIT": "2026-11-12",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-11-12"
     },
@@ -2126,9 +2126,9 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
         "rating": 3.5,
-        "reviewCount": 1,
+        "reviewCount": 2,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -2349,7 +2349,7 @@
         "rating": 2.5,
         "reviewCount": 2,
         "releaseDateIT": "2026-12-07",
-        "checkedAt": "2026-12-10T11:29:01.395441+00:00"
+        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
       },
       "releaseDateIT": "2026-12-07"
     },
