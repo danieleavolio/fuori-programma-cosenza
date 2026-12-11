@@ -440,36 +440,39 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-10T02:07:30.078330+00:00"
+      "checkedAt": "2026-12-11T09:58:52.686668+00:00"
     },
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "iswearepiufortedime:2026": {
     "data": {},
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "ilmionemicoimmaginario:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
       "releaseDateIT": "2026-12-10",
-      "checkedAt": "2026-12-10T02:07:30.078330+00:00"
+      "checkedAt": "2026-12-11T09:58:52.686668+00:00"
     },
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "exit8:2025": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2025/exit-8/",
-      "criticsRating": 3.2,
+      "rating": 3.34,
+      "ratingCount": 8,
+      "reviewCount": 6,
+      "criticsRating": 3.17,
       "releaseDateIT": "2026-12-10",
-      "checkedAt": "2026-12-10T02:07:30.078330+00:00"
+      "checkedAt": "2026-12-11T09:58:52.686668+00:00"
     },
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "youcanseeeverything:2026": {
     "data": {
@@ -479,13 +482,13 @@
       "ratingCount": 9,
       "reviewCount": 8,
       "criticsRating": 4.71,
-      "releaseDateIT": "2026-11-27",
-      "checkedAt": "2026-12-10T02:07:30.078330+00:00"
+      "releaseDateIT": "2026-12-13",
+      "checkedAt": "2026-12-11T09:58:52.686668+00:00"
     },
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   },
   "sedomaninontorno:": {
     "data": {},
-    "retryAt": "2026-12-11T02:07:30.078330+00:00"
+    "retryAt": "2026-12-12T09:58:52.686668+00:00"
   }
 }
