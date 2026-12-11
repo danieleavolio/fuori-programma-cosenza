@@ -54,8 +54,146 @@
     "soon|garden|la notte delle fragole": "2026-12-10T09:38:04.691Z",
     "soon|garden|e andata cosi": "2026-12-10T09:38:04.691Z",
     "soon|garden|hexe": "2026-12-10T09:38:04.691Z",
-    "soon|garden|nella gioia e nel dolore": "2026-12-10T09:38:04.691Z"
+    "soon|garden|nella gioia e nel dolore": "2026-12-10T09:38:04.691Z",
+    "now|garden|scrooge e gli spiriti del natale": "2026-12-11T09:59:28.919Z",
+    "now|garden|dune parte tre": "2026-12-11T09:59:28.919Z",
+    "last|citrigno|la notte delle fragole|2026-12-15": "2026-12-11T09:59:28.919Z",
+    "last|andromeda-river|dune|2026-12-11": "2026-12-11T09:59:28.919Z",
+    "last|cinema-teatro-italia|minotaur nel labirinto del potere|2026-12-15": "2026-12-11T09:59:28.919Z",
+    "last|unical|il mio nemico immaginario|2026-12-12": "2026-12-11T09:59:28.919Z",
+    "last|unical|detective conan l angelo ribelle dell autostrada|2026-12-12": "2026-12-11T09:59:28.919Z",
+    "last|unical|kiki consegne a domicilio|2026-12-12": "2026-12-11T09:59:28.919Z",
+    "last|unical|you can see everything|2026-12-15": "2026-12-11T09:59:28.919Z"
   },
   "pending": [],
-  "events": []
+  "events": [
+    {
+      "type": "now",
+      "venue": "garden",
+      "title": "Scrooge e gli Spiriti del Natale",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/scrooge-e-gli-spiriti-del-natale-2026",
+      "detail": {
+        "from": "2026-12-11",
+        "days": 4,
+        "genres": [
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "1h 58m"
+      },
+      "key": "now|garden|scrooge e gli spiriti del natale",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "now",
+      "venue": "garden",
+      "title": "Dune - Parte Tre",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
+      "url": "https://fuoriprogramma.dpdns.org/film/dune-parte-tre-2026",
+      "detail": {
+        "from": "2026-12-11",
+        "days": 5,
+        "genres": [
+          "Fantascienza"
+        ],
+        "duration": "2h 20m"
+      },
+      "key": "now|garden|dune parte tre",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "citrigno",
+      "title": "La Notte delle Fragole",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/la-notte-delle-fragole-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|citrigno|la notte delle fragole|2026-12-15",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "andromeda-river",
+      "title": "Dune (Re-Release)",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98990/standard_f807c0a2-a41f-48b2-a50b-b0320f09e908.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/dune-re-release-2021",
+      "detail": {
+        "date": "2026-12-11"
+      },
+      "key": "last|andromeda-river|dune|2026-12-11",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "cinema-teatro-italia",
+      "title": "Minotaur nel Labirinto del Potere (Minotaure)",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118210/standard_54bcdf13-b0c7-4c51-bc50-0b94a984e1e6.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/minotaur-nel-labirinto-del-potere-minotaure-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|cinema-teatro-italia|minotaur nel labirinto del potere|2026-12-15",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "unical",
+      "title": "Il Mio Nemico Immaginario",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118177/standard_412b1a7b-c41b-444b-bacb-b9fca909b401.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/il-mio-nemico-immaginario-2026",
+      "detail": {
+        "date": "2026-12-12"
+      },
+      "key": "last|unical|il mio nemico immaginario|2026-12-12",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "unical",
+      "title": "Detective Conan : L'Angelo Ribelle dell'Autostrada",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/117088/standard_9f875225-a785-467b-90aa-a325dbc3692d.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/detective-conan-l-angelo-ribelle-dell-autostrada-2026",
+      "detail": {
+        "date": "2026-12-12"
+      },
+      "key": "last|unical|detective conan l angelo ribelle dell autostrada|2026-12-12",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "unical",
+      "title": "Kiki - Consegne a Domicilio (Kiki's Delivery Service)",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116329/standard_c2587a84-5195-494c-a228-ebfeb9899f30.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/kiki-consegne-a-domicilio-kiki-s-delivery-service-1989",
+      "detail": {
+        "date": "2026-12-12"
+      },
+      "key": "last|unical|kiki consegne a domicilio|2026-12-12",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    },
+    {
+      "type": "last",
+      "venue": "unical",
+      "title": "You Can See Everything",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118178/standard_b8a98dc6-8f85-4a75-b92a-bc2c95b6bcb1.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/you-can-see-everything-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|unical|you can see everything|2026-12-15",
+      "since": "2026-12-11T09:59:28.919Z",
+      "at": "2026-12-11T09:59:28.926Z"
+    }
+  ]
 }
