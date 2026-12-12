@@ -80,8 +80,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-10T02:07:45.933Z",
-    "hash": "f86a57b5b7fccdba",
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "340449ed895d5ca6",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -175,13 +175,13 @@
     ],
     "synopsis": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "2f1ab96e6e47c725"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "2b9598c22fa0c7f7"
   },
   "clayface-3": {
     "id": "3",
@@ -250,8 +250,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-03T17:46:49.889Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "f224223eede8ca83"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "3e575672259e433a"
   },
   "dio-ride-2": {
     "id": "2",
@@ -337,7 +337,7 @@
     "hash": "87b99e53651d4fc2"
   },
   "dune-parte-due-re-release-2026": {
-    "id": "14",
+    "id": "12",
     "title": "Dune: Parte Due (Re-Release)",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99056/standard_e81d5e37-ac1e-4da3-aff3-6b67e3eafe40.jpg",
@@ -353,8 +353,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-12-08T08:31:07.032Z",
-    "changedAt": "2026-12-10T02:07:45.933Z",
-    "hash": "455018147d0a282d"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "e5ceb07ce5624852"
   },
   "dune-parte-tre-10": {
     "id": "10",
@@ -384,7 +384,7 @@
     "hash": "5a70974701b34f2b"
   },
   "dune-parte-tre-2026": {
-    "id": "15",
+    "id": "14",
     "title": "Dune - Parte Tre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
@@ -401,8 +401,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "eca073ab73e7a42a",
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "69a1400c74752a60",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -517,13 +517,13 @@
     ],
     "synopsis": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
     "firstDate": "2026-12-10",
-    "lastDate": "2026-12-13",
+    "lastDate": "2026-12-15",
     "venues": [
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "cd4d16dd53974ce0"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "8f20f707e1086549"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -731,15 +731,15 @@
     ],
     "synopsis": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "5e2395fd7103f34c"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "022129442d2ab629"
   },
   "hope-13": {
     "id": "13",
@@ -844,13 +844,13 @@
     ],
     "synopsis": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
     "firstDate": "2026-12-10",
-    "lastDate": "2026-12-13",
+    "lastDate": "2026-12-15",
     "venues": [
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "2a3c4c12538870e8"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "83077f9ee30e6944"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -1017,13 +1017,13 @@
     ],
     "synopsis": "Emma, una bambina di nove anni curiosa e fantasiosa, adora gli unicorni, le astronavi e gli alberi di Natale. Vive con la sua stravagante famiglia: la madre Sara, appassionata di gastronomia molecolare, l’arguta nonna Loredana e il severo padre Leo, insegnante di scienze preoccupato per il mondo fantastico in cui vive Emma. L’amico immaginario di Emma, Mojito, la aiuta a sfuggire alla realtà, ma suoi genitori, sul punto di separarsi, faticano a capirla. Nel frattempo, ricompare Bob, l’amico immaginario dimenticato da Leo, che cerca di riallacciare i rapporti con lui prima di scomparire per sempre. La storia esplora il viaggio di Emma per trovare un equilibrio tra i suoi sogni, la realtà e le dinamiche della sua famiglia.",
     "firstDate": "2026-12-10",
-    "lastDate": "2026-12-12",
+    "lastDate": "2026-12-15",
     "venues": [
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "f6ff07194d8e40ce"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "42a7a0eceb78c284"
   },
   "il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026": {
     "id": "6",
@@ -1040,14 +1040,14 @@
     ],
     "synopsis": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "citrigno"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "91c7ed9a3606e021"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "7503b1384866d947"
   },
   "il-rumore-delle-cose-nuove-2026": {
     "id": "6",
@@ -1210,8 +1210,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "33e7bebb159fd5da"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "58711d85f7ec90d7"
   },
   "kontinental-25-13": {
     "id": "13",
@@ -1325,8 +1325,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "c926ed0a6d4bf05a"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "60125ca6dd91e6b6"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1443,6 +1443,26 @@
     "changedAt": "2026-12-10T02:07:45.933Z",
     "hash": "a7957bb797104d82"
   },
+  "nella-gioia-e-nel-dolore-2026": {
+    "id": "15",
+    "title": "Nella Gioia e nel Dolore",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
+    "director": "Ferzan özpetek",
+    "duration": "1h 30m",
+    "genres": [
+      "Dramma"
+    ],
+    "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+    "firstDate": "2026-12-17",
+    "lastDate": "2026-12-18",
+    "venues": [
+      "andromeda-river"
+    ],
+    "firstSeenAt": "2026-12-12T04:57:57.255Z",
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "beb61037b7f642f9"
+  },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
     "title": "Novembre 1963 - L'Assassinio di J.F. Kennedy",
@@ -1519,14 +1539,14 @@
     ],
     "synopsis": "IN OCCASIONE DEL SUO 50° ANNIVERSARIO, IL CAPOLAVORO DI SYLVESTER STALLONE, VINCITORE DI TRE PREMI OSCAR®, TORNA SUL GRANDE SCHERMO IN UNA SPETTACOLARE VERSIONE RESTAURATA IN 4K, PER FAR RIVIVERE AI F",
     "firstDate": "2026-12-07",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "citrigno"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "045de9625ba8a242"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "198cb426689bd9a8"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
@@ -1556,15 +1576,15 @@
     ],
     "synopsis": "UN'EMOZIONANTE STORIA DI FANTASMI AMBIENTATA NELLA LONDRA DI DICKENS, CHE SEGUE IL VIAGGIO SOPRANNATURALE DI UN UOMO PER AFFRONTARE IL SUO PASSATO, PRESENTE E FUTURO MENTRE LOTTA PER UNA SECONDA POSSI",
     "firstDate": "2026-11-12",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "b8a38132f466ce0d"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "19beeff642a7d5f3"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1630,8 +1650,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-12-10T11:29:18.538Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "3c535773eea990c2"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "84b71692b21a79b3"
   },
   "se-domani-non-torno-24": {
     "id": "24",
@@ -1786,14 +1806,14 @@
     ],
     "synopsis": "RACCONTA LA STORIA DI SHREK, UN GROSSO ORCO VERDE CHE VIVE BEATAMENTE IN SOLITUDINE NELLA SUA PALUDE.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "df90d9b514401b76"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "01b1bd04933e5f0b"
   },
   "shrek-25esimo-anniversario-20": {
     "id": "20",
@@ -1861,14 +1881,14 @@
     ],
     "synopsis": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "594c1ae0e6c5953a"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "4dd983ec82c31f14"
   },
   "spider-man-brand-new-day-v-o-2026": {
     "id": "22",
@@ -1910,8 +1930,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-11T09:59:07.695Z",
-    "hash": "8b0b27e3892fb1fd"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "b036f8d9d4318164"
   },
   "ti-presento-i-fotter-2026": {
     "id": "4",
@@ -1926,14 +1946,14 @@
     ],
     "synopsis": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "firstDate": "2026-11-26",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-10T19:10:10.766Z",
-    "hash": "515e864a857f0f41"
+    "changedAt": "2026-12-12T04:57:57.255Z",
+    "hash": "4134cee9375d3d3b"
   },
   "un-altra-notte-violenta-e-silenziosa-2026": {
     "id": "14",

@@ -490,5 +490,15 @@
   "sedomaninontorno:": {
     "data": {},
     "retryAt": "2026-12-12T09:58:52.686668+00:00"
+  },
+  "nellagioiaeneldolore:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
+      "criticsRating": 2.8,
+      "releaseDateIT": "2026-12-17",
+      "checkedAt": "2026-12-12T04:57:50.284096+00:00"
+    },
+    "retryAt": "2026-12-13T04:57:50.284096+00:00"
   }
 }
