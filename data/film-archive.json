@@ -73,15 +73,15 @@
     ],
     "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
     "firstDate": "2026-12-16",
-    "lastDate": "2026-12-20",
+    "lastDate": "2026-12-23",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "340449ed895d5ca6",
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "96def1de7991352e",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -153,16 +153,16 @@
     ],
     "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
     "firstDate": "2026-12-25",
-    "lastDate": "2026-12-25",
+    "lastDate": "2026-12-26",
     "venues": [
       "andromeda-river"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-08T22:58:43.154Z",
-    "hash": "28f7b9ceaddfe010"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "e906ffaffe5a5a31"
   },
   "buddy-2026": {
-    "id": "13",
+    "id": "14",
     "title": "Buddy",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
@@ -180,8 +180,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "2b9598c22fa0c7f7"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "45a42d3bf3ceb594"
   },
   "clayface-3": {
     "id": "3",
@@ -337,7 +337,7 @@
     "hash": "87b99e53651d4fc2"
   },
   "dune-parte-due-re-release-2026": {
-    "id": "12",
+    "id": "13",
     "title": "Dune: Parte Due (Re-Release)",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99056/standard_e81d5e37-ac1e-4da3-aff3-6b67e3eafe40.jpg",
@@ -353,8 +353,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-12-08T08:31:07.032Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "e5ceb07ce5624852"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "148d788c4f1826b9"
   },
   "dune-parte-tre-10": {
     "id": "10",
@@ -384,7 +384,7 @@
     "hash": "5a70974701b34f2b"
   },
   "dune-parte-tre-2026": {
-    "id": "14",
+    "id": "4",
     "title": "Dune - Parte Tre",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
@@ -394,15 +394,16 @@
     ],
     "synopsis": "AMBIENTATO QUASI DUE DECENNI DOPO CHE PAUL ATREIDES HA PRESO IL CONTROLLO DELL’IMPERO. ORA UN IMPERATORE SPIETATO, PAUL DEVE AFFRONTARE LE CONSEGUENZE DEL SUO REGNO MENTRE VECCHI ALLEATI FANNO RITORNO",
     "firstDate": "2026-12-10",
-    "lastDate": "2026-12-20",
+    "lastDate": "2026-12-23",
     "venues": [
       "andromeda-river",
+      "citrigno",
       "garden",
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "69a1400c74752a60",
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "9a7715b0afb619d9",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -522,8 +523,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "8f20f707e1086549"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "aaa3ae9ec486f998"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -716,7 +717,7 @@
     "duration": "2h 15m"
   },
   "hexe-il-regno-delle-streghe-2026": {
-    "id": "7",
+    "id": "8",
     "title": "Hexe: Il Regno delle Streghe",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
@@ -738,8 +739,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "022129442d2ab629"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "8a394ba069b114b4"
   },
   "hope-13": {
     "id": "13",
@@ -832,7 +833,7 @@
     "hash": "356d62f69621c508"
   },
   "i-swear-e-piu-forte-di-me-2026": {
-    "id": "17",
+    "id": "19",
     "title": "I Swear - È Piú Forte di Me",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118145/standard_8d9bde24-db0d-4a77-8495-acb7aa48e6b4.jpg",
@@ -849,8 +850,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "83077f9ee30e6944"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "06e4014a68e67af6"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -1022,8 +1023,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "42a7a0eceb78c284"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "f84bd94129e48336"
   },
   "il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026": {
     "id": "6",
@@ -1046,8 +1047,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "7503b1384866d947"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "cb11ed0e000f349a"
   },
   "il-rumore-delle-cose-nuove-2026": {
     "id": "6",
@@ -1307,7 +1308,7 @@
     "hash": "19a887937a846cab"
   },
   "la-notte-delle-fragole-2026": {
-    "id": "9",
+    "id": "10",
     "title": "La Notte delle Fragole",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
@@ -1325,8 +1326,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "60125ca6dd91e6b6"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "a37a485676d45735"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1455,13 +1456,14 @@
     ],
     "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
     "firstDate": "2026-12-17",
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-20",
     "venues": [
-      "andromeda-river"
+      "andromeda-river",
+      "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "beb61037b7f642f9"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "d52016e3faa01965"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1528,7 +1530,7 @@
     "hash": "f15d60cd0b085881"
   },
   "rocky-4k-50-anniversario-1976": {
-    "id": "10",
+    "id": "11",
     "title": "Rocky 4k - 50° Anniversario",
     "year": "1976",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
@@ -1545,8 +1547,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "198cb426689bd9a8"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "ec51bdab90452013"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
@@ -1564,7 +1566,7 @@
     "hash": "6fc28b222d98a8ce"
   },
   "scrooge-e-gli-spiriti-del-natale-2026": {
-    "id": "11",
+    "id": "12",
     "title": "Scrooge e gli Spiriti del Natale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
@@ -1583,8 +1585,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "19beeff642a7d5f3"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "78e3e9cbd3867eba"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1639,6 +1641,19 @@
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
     "changedAt": "2026-12-08T08:31:07.032Z",
     "hash": "bd5cdb37a3f57529"
+  },
+  "se-domani-non-torno-21": {
+    "id": "21",
+    "title": "Se Domani Non Torno",
+    "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+    "firstDate": "2026-12-13",
+    "lastDate": "2026-12-14",
+    "venues": [
+      "garden"
+    ],
+    "firstSeenAt": "2026-12-12T23:37:26.760Z",
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "ec3962d56551cff5"
   },
   "se-domani-non-torno-23": {
     "id": "23",
@@ -1795,7 +1810,7 @@
     "hash": "3bdae79a11b59a04"
   },
   "shrek-25-anniversario-2001": {
-    "id": "5",
+    "id": "7",
     "title": "Shrek - 25° Anniversario",
     "year": "2001",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
@@ -1812,8 +1827,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "01b1bd04933e5f0b"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "51547068a62b6510"
   },
   "shrek-25esimo-anniversario-20": {
     "id": "20",
@@ -1887,8 +1902,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "4dd983ec82c31f14"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "684d040cbb9f8f4b"
   },
   "spider-man-brand-new-day-v-o-2026": {
     "id": "22",
@@ -1911,7 +1926,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "8",
+    "id": "9",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1930,11 +1945,11 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "b036f8d9d4318164"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "55ce21214bb132c7"
   },
   "ti-presento-i-fotter-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Ti Presento i Fotter",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93844/standard_0dba84c4-34f7-4cef-b2f7-6cbc09116798.jpg",
@@ -1952,8 +1967,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-12T04:57:57.255Z",
-    "hash": "4134cee9375d3d3b"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "e72bbd8495df8396"
   },
   "un-altra-notte-violenta-e-silenziosa-2026": {
     "id": "14",
@@ -2163,7 +2178,7 @@
     "hash": "8e15e8a2743e1c1a"
   },
   "you-can-see-everything-2026": {
-    "id": "22",
+    "id": "17",
     "title": "You Can See Everything",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118178/standard_b8a98dc6-8f85-4a75-b92a-bc2c95b6bcb1.jpg",
@@ -2179,7 +2194,7 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-10T02:07:45.933Z",
-    "hash": "92a7056acc09df76"
+    "changedAt": "2026-12-12T23:37:26.760Z",
+    "hash": "02e5f828c704efa2"
   }
 }
