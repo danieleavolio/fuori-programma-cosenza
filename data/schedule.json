@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:57:50.283737+00:00",
+  "updatedAt": "2026-12-12T12:27:13.746948+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -560,7 +560,7 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-11T09:58:52.686668+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -639,7 +639,7 @@
         "reviewCount": 7,
         "criticsRating": 2.58,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -996,7 +996,7 @@
         "criticsRating": 2.69,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -1233,13 +1233,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.54,
-        "ratingCount": 41,
+        "rating": 3.55,
+        "ratingCount": 42,
         "reviewCount": 17,
         "criticsRating": 3.91,
-        "audienceRating": 2.71,
+        "audienceRating": 2.74,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1473,7 +1473,7 @@
         "criticsRating": 2.56,
         "audienceRating": 3.82,
         "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-11-26"
     },
@@ -1711,7 +1711,7 @@
         "criticsRating": 3.0,
         "audienceRating": 3.9,
         "releaseDateIT": "2026-11-12",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-11-12"
     },
@@ -2077,7 +2077,7 @@
         "rating": 3.5,
         "reviewCount": 2,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -2342,7 +2342,7 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
         "releaseDateIT": "2026-12-10",
-        "checkedAt": "2026-12-11T09:58:52.686668+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-10"
     },
@@ -2387,9 +2387,10 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/detective-conan-langelo-ribelle-dellautostrada/",
         "rating": 2.5,
+        "ratingCount": 3,
         "reviewCount": 2,
         "releaseDateIT": "2026-12-07",
-        "checkedAt": "2026-12-11T12:15:21.229753+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-07"
     },
@@ -2464,12 +2465,12 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2025/exit-8/",
-        "rating": 3.34,
-        "ratingCount": 8,
-        "reviewCount": 6,
-        "criticsRating": 3.17,
+        "rating": 3.32,
+        "ratingCount": 10,
+        "reviewCount": 8,
+        "criticsRating": 3.13,
         "releaseDateIT": "2026-12-10",
-        "checkedAt": "2026-12-11T09:58:52.686668+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-10"
     },
@@ -2584,12 +2585,12 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/you-can-see-everything/",
-        "rating": 4.36,
-        "ratingCount": 9,
-        "reviewCount": 8,
-        "criticsRating": 4.71,
+        "rating": 4.25,
+        "ratingCount": 10,
+        "reviewCount": 9,
+        "criticsRating": 4.5,
         "releaseDateIT": "2026-12-13",
-        "checkedAt": "2026-12-11T09:58:52.686668+00:00"
+        "checkedAt": "2026-12-12T12:27:13.747335+00:00"
       },
       "releaseDateIT": "2026-12-13"
     },
