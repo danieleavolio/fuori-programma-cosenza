@@ -74,7 +74,15 @@
     "last|andromeda-river|rocky 50 anniversario|2026-12-15": "2026-12-12T04:58:29.796Z",
     "last|andromeda-river|scrooge e gli spiriti del natale|2026-12-15": "2026-12-12T04:58:29.796Z",
     "last|andromeda-river|dune parte due|2026-12-14": "2026-12-12T04:58:29.796Z",
-    "last|andromeda-river|buddy|2026-12-15": "2026-12-12T04:58:29.796Z"
+    "last|andromeda-river|buddy|2026-12-15": "2026-12-12T04:58:29.796Z",
+    "now|citrigno|dune parte tre": "2026-12-12T23:37:50.281Z",
+    "now|cinema-teatro-italia|nella gioia e nel dolore": "2026-12-12T23:37:50.281Z",
+    "soon|citrigno|nella gioia e nel dolore": "2026-12-12T23:37:50.281Z",
+    "soon|cinema-teatro-italia|nella gioia e nel dolore": "2026-12-12T23:37:50.281Z",
+    "soon|unical|nella gioia e nel dolore": "2026-12-12T23:37:50.281Z",
+    "last|andromeda-river|succedera questa notte|2026-12-16": "2026-12-12T23:37:50.281Z",
+    "last|cinema-teatro-italia|succedera questa notte|2026-12-16": "2026-12-12T23:37:50.281Z",
+    "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z"
   },
   "pending": [],
   "events": [
@@ -138,32 +146,6 @@
         "date": "2026-12-15"
       },
       "key": "last|cinema-teatro-italia|minotaur nel labirinto del potere|2026-12-15",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "last",
-      "venue": "unical",
-      "title": "Detective Conan : L'Angelo Ribelle dell'Autostrada",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/117088/standard_9f875225-a785-467b-90aa-a325dbc3692d.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/detective-conan-l-angelo-ribelle-dell-autostrada-2026",
-      "detail": {
-        "date": "2026-12-12"
-      },
-      "key": "last|unical|detective conan l angelo ribelle dell autostrada|2026-12-12",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "last",
-      "venue": "unical",
-      "title": "Kiki - Consegne a Domicilio (Kiki's Delivery Service)",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/116329/standard_c2587a84-5195-494c-a228-ebfeb9899f30.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/kiki-consegne-a-domicilio-kiki-s-delivery-service-1989",
-      "detail": {
-        "date": "2026-12-12"
-      },
-      "key": "last|unical|kiki consegne a domicilio|2026-12-12",
       "since": "2026-12-11T09:59:28.919Z",
       "at": "2026-12-11T09:59:28.926Z"
     },
@@ -314,6 +296,117 @@
       "key": "now|andromeda-river|nella gioia e nel dolore",
       "since": "2026-12-12T04:58:29.796Z",
       "at": "2026-12-12T04:59:30.754Z"
+    },
+    {
+      "type": "now",
+      "venue": "citrigno",
+      "title": "Dune - Parte Tre",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
+      "url": "https://fuoriprogramma.dpdns.org/film/dune-parte-tre-2026",
+      "detail": {
+        "from": "2026-12-16",
+        "days": 8,
+        "genres": [
+          "Fantascienza"
+        ],
+        "duration": "2h 20m"
+      },
+      "key": "now|citrigno|dune parte tre",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "now",
+      "venue": "cinema-teatro-italia",
+      "title": "Nella Gioia e nel Dolore",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/nella-gioia-e-nel-dolore-2026",
+      "detail": {
+        "from": "2026-12-17",
+        "days": 4,
+        "genres": [
+          "Dramma"
+        ],
+        "duration": "1h 30m"
+      },
+      "key": "now|cinema-teatro-italia|nella gioia e nel dolore",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "soon",
+      "venue": "citrigno",
+      "title": "Nella Gioia e nel Dolore",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/119464/standard_0c099e98-3119-4d96-bff5-6a2d47fb8b7f.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-17",
+        "releaseDateIT": "2026-12-17"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|citrigno|nella gioia e nel dolore",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "soon",
+      "venue": "unical",
+      "title": "Nella Gioia e nel Dolore",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/119464/standard_0c099e98-3119-4d96-bff5-6a2d47fb8b7f.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-17",
+        "releaseDateIT": "2026-12-17"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|unical|nella gioia e nel dolore",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "last",
+      "venue": "andromeda-river",
+      "title": "Succedera' Questa Notte",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/succedera-questa-notte-2026",
+      "detail": {
+        "date": "2026-12-16"
+      },
+      "key": "last|andromeda-river|succedera questa notte|2026-12-16",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "last",
+      "venue": "cinema-teatro-italia",
+      "title": "Succedera' Questa Notte",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/succedera-questa-notte-2026",
+      "detail": {
+        "date": "2026-12-16"
+      },
+      "key": "last|cinema-teatro-italia|succedera questa notte|2026-12-16",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "last",
+      "venue": "citrigno",
+      "title": "Rocky 4k - 50° Anniversario",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/rocky-4k-50-anniversario-1976",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|citrigno|rocky 50 anniversario|2026-12-15",
+      "since": "2026-12-12T23:37:50.281Z",
+      "at": "2026-12-12T23:37:50.288Z"
     }
   ]
 }
