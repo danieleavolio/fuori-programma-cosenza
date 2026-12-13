@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:37:23.921673+00:00",
+  "updatedAt": "2026-12-13T10:12:42.261052+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -537,11 +537,11 @@
       "id": "3",
       "title": "BENTORNATI AL SUD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/99023",
+      "url": "https://zumpano.andromeda.18tickets.it/film/99023",
       "duration": "1h 30m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/99023"
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/99023"
       },
       "genres": [
         "Commedia"
@@ -559,22 +559,22 @@
             {
               "time": "16:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init"
             },
             {
               "time": "18:10",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/1ad104fc-6547-47f4-8a6e-8d11d59f04de#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/1ad104fc-6547-47f4-8a6e-8d11d59f04de#theater-init"
             },
             {
               "time": "20:20",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/e38fcab8-06f8-4436-929c-5d8c195cc695#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/e38fcab8-06f8-4436-929c-5d8c195cc695#theater-init"
             },
             {
               "time": "22:30",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -585,22 +585,22 @@
             {
               "time": "16:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/5ed51186-3d1f-4601-8397-a122e44c692d#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/5ed51186-3d1f-4601-8397-a122e44c692d#theater-init"
             },
             {
               "time": "18:10",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/1d733b99-4c32-4e96-8652-d429962e5ebc#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/1d733b99-4c32-4e96-8652-d429962e5ebc#theater-init"
             },
             {
               "time": "20:20",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/a8f7060d-d67d-4b32-8da6-1d0d37a83309#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/a8f7060d-d67d-4b32-8da6-1d0d37a83309#theater-init"
             },
             {
               "time": "22:30",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99023/1cd6d493-af93-4fc9-bd5e-408691ea17c0#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/1cd6d493-af93-4fc9-bd5e-408691ea17c0#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -620,7 +620,7 @@
       "id": "4",
       "title": "DUNE - PARTE TRE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/76088",
+      "url": "https://zumpano.andromeda.18tickets.it/film/76088",
       "duration": "2h 20m",
       "tags": [
         "#ANTEPRIMA"
@@ -647,7 +647,7 @@
             {
               "time": "21:30",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/76088/e5f7f485-0b27-4475-9ec5-9383858d04c7#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/76088/e5f7f485-0b27-4475-9ec5-9383858d04c7#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1327,11 +1327,11 @@
       "id": "9",
       "title": "SUCCEDERA' QUESTA NOTTE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/95624",
+      "url": "https://zumpano.andromeda.18tickets.it/film/95624",
       "duration": "1h 45m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95624",
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95624",
         "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/116263"
       },
       "genres": [
@@ -1352,17 +1352,17 @@
             {
               "time": "17:15",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/28d0e124-59f1-4eb6-996c-4d4a0fd1d2d6#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/28d0e124-59f1-4eb6-996c-4d4a0fd1d2d6#theater-init"
             },
             {
               "time": "19:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/f1dfcc3c-c64a-41ec-bdaf-15e2340a1b06#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/f1dfcc3c-c64a-41ec-bdaf-15e2340a1b06#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/8a6a5c1f-6c14-4d13-bf47-fe7833a5a1ae#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/8a6a5c1f-6c14-4d13-bf47-fe7833a5a1ae#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1373,17 +1373,17 @@
             {
               "time": "17:15",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/1604c01b-c105-4a2c-a7d7-8eabc4eac238#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/1604c01b-c105-4a2c-a7d7-8eabc4eac238#theater-init"
             },
             {
               "time": "19:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/6cb55f0e-5d48-487f-83e8-15cb8a97dce0#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/6cb55f0e-5d48-487f-83e8-15cb8a97dce0#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/9c39cfa1-461b-413a-bc2b-a82583166bb4#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/9c39cfa1-461b-413a-bc2b-a82583166bb4#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1394,17 +1394,17 @@
             {
               "time": "17:15",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/01ce4964-814d-4622-826d-1cfe957b1d5d#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/01ce4964-814d-4622-826d-1cfe957b1d5d#theater-init"
             },
             {
               "time": "19:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/311722f1-ac84-4519-b7ce-5166b4d9ac09#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/311722f1-ac84-4519-b7ce-5166b4d9ac09#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/1d7c639e-1864-4bdf-90fa-16d2018e9de7#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/1d7c639e-1864-4bdf-90fa-16d2018e9de7#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1415,17 +1415,17 @@
             {
               "time": "17:15",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/4fe1700d-1882-4a45-8fd2-c36a2459c6e6#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/4fe1700d-1882-4a45-8fd2-c36a2459c6e6#theater-init"
             },
             {
               "time": "19:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/ebef8702-5123-49d2-8944-3e1fbbcbabac#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/ebef8702-5123-49d2-8944-3e1fbbcbabac#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95624/9a3c9fdd-8f82-405d-9d39-67a854b2cc14#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/9a3c9fdd-8f82-405d-9d39-67a854b2cc14#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1975,13 +1975,13 @@
       "id": "14",
       "title": "BUDDY",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/95690",
+      "url": "https://zumpano.andromeda.18tickets.it/film/95690",
       "duration": "1h 36m",
       "tags": [
         "14+"
       ],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/95690"
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95690"
       },
       "genres": [
         "Commedia",
@@ -2001,7 +2001,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/3615b9a9-a878-4559-bc6d-8e5a0ff2f1c2#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95690/3615b9a9-a878-4559-bc6d-8e5a0ff2f1c2#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2012,7 +2012,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/9553254b-4f18-4319-b330-bebadf1e0ecb#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95690/9553254b-4f18-4319-b330-bebadf1e0ecb#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2023,7 +2023,7 @@
             {
               "time": "22:30",
               "room": "Sala 3",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/95690/0fead18b-7a91-496a-9708-2a152bc155b1#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/95690/0fead18b-7a91-496a-9708-2a152bc155b1#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2036,11 +2036,11 @@
       "id": "15",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/98759",
+      "url": "https://zumpano.andromeda.18tickets.it/film/98759",
       "duration": "1h 30m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/98759",
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98759",
         "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464"
       },
       "genres": [
@@ -2059,17 +2059,17 @@
             {
               "time": "16:00",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/d48866cc-01a5-4f1b-bfab-4c30f9bcb9fb#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/d48866cc-01a5-4f1b-bfab-4c30f9bcb9fb#theater-init"
             },
             {
               "time": "19:00",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/69c0c732-95a2-4ebb-a4dc-74328009e9c4#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/69c0c732-95a2-4ebb-a4dc-74328009e9c4#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/5031a66f-f35e-436c-bb20-7632ef0f38f4#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/5031a66f-f35e-436c-bb20-7632ef0f38f4#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2080,17 +2080,17 @@
             {
               "time": "16:00",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/30357554-3aa0-41df-b80b-2bbc5e8bdc6d#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/30357554-3aa0-41df-b80b-2bbc5e8bdc6d#theater-init"
             },
             {
               "time": "19:00",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/0288f977-e9f0-4aa1-8c37-090abd2f5982#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/0288f977-e9f0-4aa1-8c37-090abd2f5982#theater-init"
             },
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/106d8f17-6645-45da-b5cc-117aa3e0c2dd#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/106d8f17-6645-45da-b5cc-117aa3e0c2dd#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -2182,7 +2182,7 @@
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
         "criticsRating": 2.8,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-12T04:57:50.284096+00:00"
+        "checkedAt": "2026-12-13T10:12:42.261464+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -2711,12 +2711,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "coming-soon-failed",
