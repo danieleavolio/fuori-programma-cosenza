@@ -82,7 +82,9 @@
     "soon|unical|nella gioia e nel dolore": "2026-12-12T23:37:50.281Z",
     "last|andromeda-river|succedera questa notte|2026-12-16": "2026-12-12T23:37:50.281Z",
     "last|cinema-teatro-italia|succedera questa notte|2026-12-16": "2026-12-12T23:37:50.281Z",
-    "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z"
+    "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z",
+    "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15": "2026-12-14T03:05:15.680Z",
+    "last|citrigno|hexe il regno delle streghe|2026-12-15": "2026-12-14T03:05:15.680Z"
   },
   "pending": [],
   "events": [
@@ -407,6 +409,32 @@
       "key": "last|citrigno|rocky 50 anniversario|2026-12-15",
       "since": "2026-12-12T23:37:50.281Z",
       "at": "2026-12-12T23:37:50.288Z"
+    },
+    {
+      "type": "last",
+      "venue": "citrigno",
+      "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15",
+      "since": "2026-12-14T03:05:15.680Z",
+      "at": "2026-12-14T03:05:15.691Z"
+    },
+    {
+      "type": "last",
+      "venue": "citrigno",
+      "title": "Hexe: Il Regno delle Streghe",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|citrigno|hexe il regno delle streghe|2026-12-15",
+      "since": "2026-12-14T03:05:15.680Z",
+      "at": "2026-12-14T03:05:15.691Z"
     }
   ]
 }
