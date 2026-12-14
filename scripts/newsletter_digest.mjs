@@ -29,9 +29,9 @@ export function buildDigest({ subscriber, state, venues, origin, now = new Date(
   const sections = [];
 
   const events = (isDue(prefs, lastSent, now) ? selectEvents(state.events, prefs, lastSent) : [])
-    // Annunci già arrivati da un altro cinema dell'iscritto, e ultimi giorni ormai passati.
+    // Annunci già arrivati da un altro cinema dell'iscritto, e «ultimo giorno» che non è oggi.
     .filter((event) => !event.earlier?.some((venue) => prefs.venues.includes(venue)))
-    .filter((event) => event.type !== 'last' || event.detail.date >= today);
+    .filter((event) => event.type !== 'last' || event.detail.date === today);
 
   const nowEvents = events.filter((event) => event.type === 'now');
   if (nowEvents.length) {
@@ -59,7 +59,7 @@ export function buildDigest({ subscriber, state, venues, origin, now = new Date(
     });
   }
 
-  const lastEvents = events.filter((event) => event.type === 'last').sort((a, b) => a.detail.date.localeCompare(b.detail.date));
+  const lastEvents = events.filter((event) => event.type === 'last');
   if (lastEvents.length) {
     sections.push({
       kicker: 'Prima che sia tardi',
@@ -67,7 +67,7 @@ export function buildDigest({ subscriber, state, venues, origin, now = new Date(
       compact: true,
       items: byFilm(lastEvents.map((event) => ({
         venue: event.venue, title: event.title, url: event.url, poster: event.poster,
-        detail: event.detail.date === today ? 'oggi' : `il ${longDate(event.detail.date)}`
+        detail: 'oggi'
       })), venues)
     });
   }

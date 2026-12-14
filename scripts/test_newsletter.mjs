@@ -153,6 +153,7 @@ await test('mail: annunci distinti e ultimo giorno', () => {
   const last = (date) => ({ type: 'last', venue: 'a', title: 'Esce', url: `${origin}/film/esce`, at, detail: { date } });
   assert.equal(build([last('2026-12-10')]).mail.subject, 'Ultimo giorno al cinema: Esce');
   assert.equal(build([last('2026-12-09')]), null, 'ultimo giorno passato');
+  assert.equal(build([last('2026-12-11')]), null, 'solo chi se ne va oggi');
 });
 
 await test('prossimamente: un annuncio già visto non torna', () => {

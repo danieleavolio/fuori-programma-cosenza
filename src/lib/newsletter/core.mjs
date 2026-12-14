@@ -6,7 +6,7 @@ export const TYPES = ['now', 'soon', 'last'];
 export const TYPE_LABELS = {
   now: 'Nuovi film in programmazione',
   soon: 'Nuovi annunci in Prossimamente',
-  last: 'Ultimo giorno: i film che stanno per lasciare le sale'
+  last: 'Ultimo giorno: i film che oggi lasciano le sale'
 };
 export const FREQUENCIES = ['instant', 'days'];
 export const FREQUENCY_LABELS = {

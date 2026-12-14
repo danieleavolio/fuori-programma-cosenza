@@ -85,7 +85,7 @@
 <svelte:head>
   {@html `<script>${pageMotion}</script>`}
   {@html `<script>${mastheadScroll}</script>`}
-  <link rel="stylesheet" href="/styles.css?v=20261210c" />
+  <link rel="stylesheet" href="/styles.css?v=20261214a" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
   <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192" />

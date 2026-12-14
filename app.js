@@ -1294,8 +1294,7 @@ function airingNowFilms(movies, venuesMap, now = new Date()) {
     // Senza durata dichiarata si assume un film medio: serve solo a capire
     // se la proiezione è ancora in corso, non a mostrare un orario di fine.
     const length = durationKnown ? parsedDuration : 110;
-    let current = null;
-
+    // Una card per proiezione: lo stesso film in due sale compare due volte.
     for (const group of movie.shows || []) {
       // Anche la programmazione di ieri può essere ancora in corso dopo mezzanotte.
       if (group.date !== today && group.date !== yesterday) continue;
@@ -1304,25 +1303,19 @@ function airingNowFilms(movies, venuesMap, now = new Date()) {
         const end = addMinutes(start, length);
         if (now < start || now >= end) continue;
 
-        // Un film può essere in più sale: nella card conta una volta sola,
-        // con la proiezione iniziata da più tempo.
-        if (!current || start < current.start) {
-          current = {
-            movie,
-            venue: venuesMap[group.venue] || { id: group.venue, name: group.venue, location: '' },
-            room: entry.room || '',
-            start,
-            end,
-            durationMinutes: length,
-            durationKnown,
-            progress: (now - start) / (end - start),
-            minutesLeft: Math.max(0, Math.ceil((end - now) / 60000)),
-          };
-        }
+        playing.push({
+          movie,
+          venue: venuesMap[group.venue] || { id: group.venue, name: group.venue, location: '' },
+          room: entry.room || '',
+          start,
+          end,
+          durationMinutes: length,
+          durationKnown,
+          progress: (now - start) / (end - start),
+          minutesLeft: Math.max(0, Math.ceil((end - now) / 60000)),
+        });
       }
     }
-
-    if (current) playing.push(current);
   }
 
   playing.sort((a, b) => a.start - b.start);
@@ -1360,7 +1353,7 @@ function airingCardHtml(item) {
       <span class="airing-item-times">
         <strong>${escapeHtml(timeLabel(item.start))}</strong>
         <span class="airing-arrow" aria-hidden="true">&rarr;</span>
-        <span class="airing-end">${item.durationKnown ? escapeHtml(timeLabel(item.end)) : 'in corso'}</span>
+        <span class="airing-end">${item.durationKnown ? `circa ${escapeHtml(timeLabel(item.end))}` : 'in corso'}</span>
       </span>
       <span class="airing-item-title">${escapeHtml(item.movie.title)}</span>
       <span class="airing-item-venue">${escapeHtml(venueLine)}</span>
@@ -1371,7 +1364,7 @@ function airingCardHtml(item) {
       ` : ''}
       <span class="airing-item-foot">
         <span>${item.durationKnown ? `Durata ${formatDuration(item.durationMinutes)}` : 'Durata n.d.'}</span>
-        ${item.durationKnown ? `<span>${item.minutesLeft} min alla fine</span>` : ''}
+        ${item.durationKnown ? `<span>circa ${item.minutesLeft} min alla fine</span>` : ''}
       </span>
     </a>
   `;
@@ -1391,7 +1384,7 @@ function renderAiringNow() {
   airingNowSection.hidden = false;
 
   if (airingNowStatus) {
-    airingNowStatus.textContent = `${timeLabel(now)} · ${playing.length ? `${playing.length} film in corso` : 'nessun film in corso'}`;
+    airingNowStatus.textContent = `${timeLabel(now)} · ${playing.length ? `${playing.length} ${playing.length === 1 ? 'spettacolo' : 'spettacoli'} in corso` : 'nessuno spettacolo in corso'}`;
   }
 
   if (!playing.length) {
@@ -1411,12 +1404,10 @@ function renderAiringNow() {
     return;
   }
 
-  const visible = playing.slice(0, window.matchMedia('(max-width: 699px)').matches ? 1 : 3);
-  const hidden = playing.length - visible.length;
-  airingNowBody.innerHTML = `
-    <div class="airing-grid">${visible.map(airingCardHtml).join('')}</div>
-    ${hidden ? `<p class="airing-more">+${hidden} ${hidden === 1 ? 'altro film in corso' : 'altri film in corso'}</p>` : ''}
-  `;
+  // Il banner si ridisegna ogni minuto: non deve tornare all'inizio dello scorrimento.
+  const scrolled = airingNowBody.querySelector('.airing-grid')?.scrollLeft || 0;
+  airingNowBody.innerHTML = `<div class="airing-grid">${playing.map(airingCardHtml).join('')}</div>`;
+  airingNowBody.querySelector('.airing-grid').scrollLeft = scrolled;
 }
 
 // Dal banner alla scheda del film, anche se una vista o un filtro la nascondono.

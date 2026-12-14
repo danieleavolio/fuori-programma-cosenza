@@ -1,13 +1,13 @@
 // Service worker: la programmazione deve restare leggibile anche senza rete.
 // La shell viene precaricata, i dati sono serviti prima dalla rete e poi dalla cache.
-const VERSION = 'fp-20261210-3';
+const VERSION = 'fp-20261214-1';
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
 
 const SHELL_ASSETS = [
   './',
-  './styles.css?v=20261210c',
-  './app.js?v=20261210c',
+  './styles.css?v=20261214a',
+  './app.js?v=20261214a',
   './icon.svg',
   './manifest.webmanifest',
   './icons/icon-192.png',

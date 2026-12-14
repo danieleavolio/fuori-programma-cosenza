@@ -25,7 +25,7 @@ export function emptyState() {
  * - Prima esecuzione (stato non seminato): registra tutto senza creare eventi.
  * - "now": il cinema ha, per la prima volta, spettacoli da oggi in poi per quel film.
  * - "soon": un annuncio nuovo nella sezione Prossimamente del cinema.
- * - "last": il film è al suo ultimo giorno (stessa regola della card sul sito).
+ * - "last": oggi è l'ultimo giorno del film (stessa regola della card sul sito).
  * - Un annuncio già visto da un altro cinema porta in `earlier` quei cinema,
  *   così chi li segue non lo riceve due volte.
  * - Un film che passa da annunciato a in programmazione nello stesso giro
@@ -79,6 +79,8 @@ export function detect(schedule, previous, { now = new Date(), origin }) {
     const token = titleToken(movie.title);
     if (!token) continue;
     lastDates.set(token, date);
+    // L'avviso nasce solo il giorno stesso: la mail elenca chi se ne va oggi.
+    if (date !== today) continue;
     for (const venue of venues) {
       found.push({
         key: `last|${venue}|${token}|${date}`,
