@@ -143,6 +143,12 @@ La pagina `/prossimamente` non deve avere la barra Oggi / Stasera / Weekend.
 Ha titolo e descrizione propri. Gli annunci delle sale e le uscite italiane restano distinti.
 In caso di fonte fallita si conservano gli annunci precedenti; una lista vuota valida li sostituisce.
 
+### IndexNow
+
+L'ultimo passo del workflow del bot (`scripts/indexnow.mjs`) segnala home, oggi / stasera / weekend
+e le schede dei film nuovi. La chiave è pubblica e sta in `static/feca65fdc6dc404ca28a96851e134181.txt`:
+se cambia il dominio o la chiave, aggiornare file e script insieme.
+
 ### Newsletter
 
 Iscritti su Brevo (nessun database), stato delle novità in `data/newsletter-state.json`, invio dal workflow

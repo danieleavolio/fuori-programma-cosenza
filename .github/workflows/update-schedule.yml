@@ -61,7 +61,9 @@ jobs:
 
       - name: Aggiorna l'archivio dei film
         if: success()
-        run: node scripts/update_archive.mjs
+        run: |
+          cp data/film-archive.json "$RUNNER_TEMP/film-archive.before.json"
+          node scripts/update_archive.mjs
 
       - name: Salva la programmazione aggiornata nel repository
         if: success()
@@ -108,3 +110,9 @@ jobs:
           fi
           curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
           echo "Deploy Vercel richiesto."
+
+      # Dopo il deploy: le schede dei film nuovi devono già essere online.
+      - name: Segnala le pagine aggiornate a IndexNow
+        if: success()
+        continue-on-error: true
+        run: node scripts/indexnow.mjs "$RUNNER_TEMP/film-archive.before.json"
