@@ -84,7 +84,8 @@
     "last|cinema-teatro-italia|succedera questa notte|2026-12-16": "2026-12-12T23:37:50.281Z",
     "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z",
     "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15": "2026-12-14T03:05:15.680Z",
-    "last|citrigno|hexe il regno delle streghe|2026-12-15": "2026-12-14T03:05:15.680Z"
+    "last|citrigno|hexe il regno delle streghe|2026-12-15": "2026-12-14T03:05:15.680Z",
+    "soon|andromeda-river|jumanji open word": "2026-12-14T20:20:30.599Z"
   },
   "pending": [],
   "events": [
@@ -258,19 +259,6 @@
     {
       "type": "last",
       "venue": "andromeda-river",
-      "title": "Dune: Parte Due (Re-Release)",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99056/standard_e81d5e37-ac1e-4da3-aff3-6b67e3eafe40.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/dune-parte-due-re-release-2026",
-      "detail": {
-        "date": "2026-12-14"
-      },
-      "key": "last|andromeda-river|dune parte due|2026-12-14",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
       "title": "Buddy",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
       "url": "https://fuoriprogramma.dpdns.org/film/buddy-2026",
@@ -373,32 +361,6 @@
     },
     {
       "type": "last",
-      "venue": "andromeda-river",
-      "title": "Succedera' Questa Notte",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/succedera-questa-notte-2026",
-      "detail": {
-        "date": "2026-12-16"
-      },
-      "key": "last|andromeda-river|succedera questa notte|2026-12-16",
-      "since": "2026-12-12T23:37:50.281Z",
-      "at": "2026-12-12T23:37:50.288Z"
-    },
-    {
-      "type": "last",
-      "venue": "cinema-teatro-italia",
-      "title": "Succedera' Questa Notte",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/succedera-questa-notte-2026",
-      "detail": {
-        "date": "2026-12-16"
-      },
-      "key": "last|cinema-teatro-italia|succedera questa notte|2026-12-16",
-      "since": "2026-12-12T23:37:50.281Z",
-      "at": "2026-12-12T23:37:50.288Z"
-    },
-    {
-      "type": "last",
       "venue": "citrigno",
       "title": "Rocky 4k - 50° Anniversario",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
@@ -435,6 +397,20 @@
       "key": "last|citrigno|hexe il regno delle streghe|2026-12-15",
       "since": "2026-12-14T03:05:15.680Z",
       "at": "2026-12-14T03:05:15.691Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Jumanji: Open Word",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-23",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|jumanji open word",
+      "since": "2026-12-14T20:20:30.599Z",
+      "at": "2026-12-14T20:20:30.605Z"
     }
   ]
 }
