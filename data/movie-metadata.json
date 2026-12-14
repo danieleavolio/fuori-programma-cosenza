@@ -1,7 +1,7 @@
 {
   "avengersdoomsday:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -109,9 +109,9 @@
       "criticsRating": 3.0,
       "audienceRating": 3.9,
       "releaseDateIT": "2026-11-12",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "lastoriainfinitaried:1984": {
     "data": {
@@ -146,9 +146,9 @@
       "rating": 3.5,
       "reviewCount": 2,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -260,26 +260,27 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/ti-presento-i-fotter/",
       "rating": 2.79,
+      "ratingCount": 8,
       "reviewCount": 7,
       "criticsRating": 2.58,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "hexeilregnodellestreghe:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/hexe-il-regno-delle-streghe/",
-      "rating": 3.01,
-      "ratingCount": 12,
+      "rating": 2.98,
+      "ratingCount": 13,
       "reviewCount": 9,
       "criticsRating": 2.69,
-      "audienceRating": 3.33,
+      "audienceRating": 3.25,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "lanottedellefragole:2026": {
     "data": {
@@ -291,9 +292,9 @@
       "criticsRating": 2.56,
       "audienceRating": 3.82,
       "releaseDateIT": "2026-11-26",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "lorenzolincredibileavventuradijovanotti:2026": {
     "data": {
@@ -352,7 +353,7 @@
   },
   "spidermanbrandnewbrandnewday:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "kenilguerrieroilfilm40anniversario:1986": {
     "data": {},
@@ -360,25 +361,25 @@
   },
   "shrek25anniversario:2001": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "ilredeirelapiugrandestoriamairaccontata:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "succederaquestanotte:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-      "rating": 3.55,
+      "rating": 3.56,
       "ratingCount": 42,
       "reviewCount": 17,
       "criticsRating": 3.91,
-      "audienceRating": 2.74,
+      "audienceRating": 2.78,
       "releaseDateIT": "2026-12-03",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "behemothunavitadaricomporre:2026": {
     "data": {},
@@ -398,7 +399,7 @@
   },
   "buddy:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "novembre1963lassassiniodijfkennedy:2026": {
     "data": {},
@@ -406,7 +407,7 @@
   },
   "rocky4k50anniversario:1976": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "kikiconsegneadomiciliokikisdeliveryservice:1989": {
     "data": {},
@@ -434,33 +435,36 @@
   },
   "duneparteduererelease:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "bentornatialsud:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "iswearepiufortedime:2026": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "ilmionemicoimmaginario:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
+      "rating": 2.0,
+      "ratingCount": 3,
+      "reviewCount": 2,
       "releaseDateIT": "2026-12-10",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "exit8:2025": {
     "data": {
@@ -471,26 +475,26 @@
       "reviewCount": 8,
       "criticsRating": 3.13,
       "releaseDateIT": "2026-12-10",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "youcanseeeverything:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/you-can-see-everything/",
       "rating": 4.25,
-      "ratingCount": 10,
+      "ratingCount": 11,
       "reviewCount": 9,
       "criticsRating": 4.5,
       "releaseDateIT": "2026-12-13",
-      "checkedAt": "2026-12-12T12:27:13.747335+00:00"
+      "checkedAt": "2026-12-14T03:04:10.227175+00:00"
     },
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "sedomaninontorno:": {
     "data": {},
-    "retryAt": "2026-12-13T12:27:13.747335+00:00"
+    "retryAt": "2026-12-15T03:04:10.227175+00:00"
   },
   "nellagioiaeneldolore:2026": {
     "data": {
