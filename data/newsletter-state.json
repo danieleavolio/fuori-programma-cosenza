@@ -89,7 +89,8 @@
     "last|garden|la notte delle fragole|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|scrooge e gli spiriti del natale|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|hexe il regno delle streghe|2026-12-15": "2026-12-15T17:08:48.410Z",
-    "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z"
+    "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z",
+    "soon|andromeda-river|werwulf": "2026-12-15T17:56:23.221Z"
   },
   "pending": [],
   "events": [
@@ -428,6 +429,20 @@
       "key": "last|garden|se domani non torno|2026-12-15",
       "since": "2026-12-15T17:08:48.410Z",
       "at": "2026-12-15T17:08:48.418Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Werwulf",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-01",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|werwulf",
+      "since": "2026-12-15T17:56:23.221Z",
+      "at": "2026-12-15T17:56:23.229Z"
     }
   ]
 }
