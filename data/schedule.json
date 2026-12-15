@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:58:12.392005+00:00",
+  "updatedAt": "2026-12-15T17:55:52.635124+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -1216,139 +1216,6 @@
     },
     {
       "id": "5",
-      "title": "LA NOTTE DELLE FRAGOLE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/93908",
-      "duration": "1h 31m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/93908",
-        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113986",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-      },
-      "genres": [
-        "Commedia"
-      ],
-      "director": "Alessandro Genovesi",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Salvatore Ficarra, Valentino Picone, Vittoria Puccini, Anna Foglietta, Giulia...",
-      "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
-      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-      "shows": [
-        {
-          "date": "15/12/2026",
-          "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93908/0b115a89-f3bf-4310-a4f8-ff4e5f6f7182#theater-init"
-            },
-            {
-              "time": "20:40",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/93908/cd5555cc-17f9-4595-b02b-787810341e9b#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "15/12/2026",
-          "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/c6f27f4c-0b2d-40a3-a933-e5c9ccc70612#theater-init"
-            },
-            {
-              "time": "20:30",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/10e6b09b-f721-4b1c-abc5-b429cbcc35b1#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/81914250-c288-48cd-b8f1-9637c06cff87#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "15/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            },
-            {
-              "time": "20:10",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
-            }
-          ],
-          "venue": "garden"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-23T19:45:17.011401+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/la-notte-delle-fragole/",
-        "rating": 3.13,
-        "ratingCount": 26,
-        "reviewCount": 9,
-        "criticsRating": 2.56,
-        "audienceRating": 3.82,
-        "releaseDateIT": "2026-11-26",
-        "checkedAt": "2026-12-15T16:58:12.392310+00:00"
-      },
-      "releaseDateIT": "2026-11-26"
-    },
-    {
-      "id": "6",
-      "title": "ROCKY 4K - 50° ANNIVERSARIO",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/98792",
-      "duration": "1h 59m",
-      "tags": [
-        "EVENTO"
-      ],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98792"
-      },
-      "genres": [
-        "Drammatico"
-      ],
-      "director": "J. G. Avildsen",
-      "year": "1976",
-      "language": "Italiano",
-      "cast": "S. Stallone, C. Weathers, B. Meredith",
-      "trailer": "",
-      "synopsis": "IN OCCASIONE DEL SUO 50° ANNIVERSARIO, IL CAPOLAVORO DI SYLVESTER STALLONE, VINCITORE DI TRE PREMI OSCAR®, TORNA SUL GRANDE SCHERMO IN UNA SPETTACOLARE VERSIONE RESTAURATA IN 4K, PER FAR RIVIVERE AI F",
-      "shows": [
-        {
-          "date": "15/12/2026",
-          "shows": [
-            {
-              "time": "18:50",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98792/9c750e78-5c68-463a-a235-78d1585baf77#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98792/429ebd6c-71b7-42c2-9e05-6dffcb43668e#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-12-02T13:30:21.542631+00:00"
-    },
-    {
-      "id": "7",
       "title": "SHREK - 25° ANNIVERSARIO",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/97208",
@@ -1383,7 +1250,7 @@
       "firstSeenAt": "2026-11-30T20:45:15.020055+00:00"
     },
     {
-      "id": "8",
+      "id": "6",
       "title": "SCROOGE E GLI SPIRITI DEL NATALE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/88595",
@@ -1443,7 +1310,7 @@
       "releaseDateIT": "2026-11-12"
     },
     {
-      "id": "9",
+      "id": "7",
       "title": "SUCCEDERA' QUESTA NOTTE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/95624",
@@ -1620,6 +1487,124 @@
         "checkedAt": "2026-12-15T16:58:12.392310+00:00"
       },
       "releaseDateIT": "2026-12-03"
+    },
+    {
+      "id": "8",
+      "title": "LA NOTTE DELLE FRAGOLE",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/93908",
+      "duration": "1h 31m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/93908",
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/113986",
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+      },
+      "genres": [
+        "Commedia"
+      ],
+      "director": "Alessandro Genovesi",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Salvatore Ficarra, Valentino Picone, Vittoria Puccini, Anna Foglietta, Giulia...",
+      "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI",
+      "synopsis": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+      "shows": [
+        {
+          "date": "15/12/2026",
+          "shows": [
+            {
+              "time": "20:40",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/93908/cd5555cc-17f9-4595-b02b-787810341e9b#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "15/12/2026",
+          "shows": [
+            {
+              "time": "20:30",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/10e6b09b-f721-4b1c-abc5-b429cbcc35b1#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/81914250-c288-48cd-b8f1-9637c06cff87#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "15/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-23T19:45:17.011401+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/la-notte-delle-fragole/",
+        "rating": 3.13,
+        "ratingCount": 26,
+        "reviewCount": 9,
+        "criticsRating": 2.56,
+        "audienceRating": 3.82,
+        "releaseDateIT": "2026-11-26",
+        "checkedAt": "2026-12-15T16:58:12.392310+00:00"
+      },
+      "releaseDateIT": "2026-11-26"
+    },
+    {
+      "id": "9",
+      "title": "ROCKY 4K - 50° ANNIVERSARIO",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/98792",
+      "duration": "1h 59m",
+      "tags": [
+        "EVENTO"
+      ],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98792"
+      },
+      "genres": [
+        "Drammatico"
+      ],
+      "director": "J. G. Avildsen",
+      "year": "1976",
+      "language": "Italiano",
+      "cast": "S. Stallone, C. Weathers, B. Meredith",
+      "trailer": "",
+      "synopsis": "IN OCCASIONE DEL SUO 50° ANNIVERSARIO, IL CAPOLAVORO DI SYLVESTER STALLONE, VINCITORE DI TRE PREMI OSCAR®, TORNA SUL GRANDE SCHERMO IN UNA SPETTACOLARE VERSIONE RESTAURATA IN 4K, PER FAR RIVIVERE AI F",
+      "shows": [
+        {
+          "date": "15/12/2026",
+          "shows": [
+            {
+              "time": "21:30",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98792/429ebd6c-71b7-42c2-9e05-6dffcb43668e#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-02T13:30:21.542631+00:00"
     },
     {
       "id": "10",
@@ -1924,11 +1909,6 @@
         {
           "date": "15/12/2026",
           "shows": [
-            {
-              "time": "18:00",
-              "room": "Sala FILM",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/118210/03c014eb-6d23-4473-acaf-dbf4b785c32f#theater-init"
-            },
             {
               "time": "20:30",
               "room": "Sala FILM",
@@ -2297,8 +2277,8 @@
     },
     {
       "title": "DUNE - PARTE TRE - V. O.",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101036/standard_8dc7617c-deb5-4fbe-ae6e-0b8e2375e187.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/101036",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98858/standard_dfe444d5-6812-4bb0-95b9-4ca1ddcc0b67.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/98858",
       "venue": "andromeda-river",
       "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
       "sourceName": "Andromeda River",
@@ -2330,6 +2310,15 @@
       "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
       "sourceName": "Andromeda River",
       "localDate": "2026-12-25"
+    },
+    {
+      "title": "WERWULF",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/101069",
+      "venue": "andromeda-river",
+      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
+      "sourceName": "Andromeda River",
+      "localDate": "2027-01-01"
     },
     {
       "title": "NELLA GIOIA E NEL DOLORE",
