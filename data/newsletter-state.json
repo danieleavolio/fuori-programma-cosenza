@@ -85,7 +85,11 @@
     "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z",
     "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15": "2026-12-14T03:05:15.680Z",
     "last|citrigno|hexe il regno delle streghe|2026-12-15": "2026-12-14T03:05:15.680Z",
-    "soon|andromeda-river|jumanji open word": "2026-12-14T20:20:30.599Z"
+    "soon|andromeda-river|jumanji open word": "2026-12-14T20:20:30.599Z",
+    "last|garden|la notte delle fragole|2026-12-15": "2026-12-15T17:08:48.410Z",
+    "last|garden|scrooge e gli spiriti del natale|2026-12-15": "2026-12-15T17:08:48.410Z",
+    "last|garden|hexe il regno delle streghe|2026-12-15": "2026-12-15T17:08:48.410Z",
+    "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z"
   },
   "pending": [],
   "events": [
@@ -168,19 +172,6 @@
     {
       "type": "last",
       "venue": "andromeda-river",
-      "title": "Ti Presento i Fotter",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93844/standard_0dba84c4-34f7-4cef-b2f7-6cbc09116798.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/ti-presento-i-fotter-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|ti presento i fotter|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
       "title": "Shrek - 25° Anniversario",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
       "url": "https://fuoriprogramma.dpdns.org/film/shrek-25-anniversario-2001",
@@ -188,19 +179,6 @@
         "date": "2026-12-15"
       },
       "key": "last|andromeda-river|shrek 25 anniversario|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|il re dei re la piu grande storia mai raccontata|2026-12-15",
       "since": "2026-12-12T04:58:29.796Z",
       "at": "2026-12-12T04:58:29.802Z"
     },
@@ -375,19 +353,6 @@
     {
       "type": "last",
       "venue": "citrigno",
-      "title": "Il Re dei Re. la Più Grande Storia Mai Raccontata",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/96682/standard_ce1e0e1b-0159-442a-9a31-907045af5a7e.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15",
-      "since": "2026-12-14T03:05:15.680Z",
-      "at": "2026-12-14T03:05:15.691Z"
-    },
-    {
-      "type": "last",
-      "venue": "citrigno",
       "title": "Hexe: Il Regno delle Streghe",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
       "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
@@ -411,6 +376,58 @@
       "key": "soon|andromeda-river|jumanji open word",
       "since": "2026-12-14T20:20:30.599Z",
       "at": "2026-12-14T20:20:30.605Z"
+    },
+    {
+      "type": "last",
+      "venue": "garden",
+      "title": "La Notte delle Fragole",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/la-notte-delle-fragole-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|garden|la notte delle fragole|2026-12-15",
+      "since": "2026-12-15T17:08:48.410Z",
+      "at": "2026-12-15T17:08:48.418Z"
+    },
+    {
+      "type": "last",
+      "venue": "garden",
+      "title": "Scrooge e gli Spiriti del Natale",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/scrooge-e-gli-spiriti-del-natale-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|garden|scrooge e gli spiriti del natale|2026-12-15",
+      "since": "2026-12-15T17:08:48.410Z",
+      "at": "2026-12-15T17:08:48.418Z"
+    },
+    {
+      "type": "last",
+      "venue": "garden",
+      "title": "Hexe - Il Regno delle Streghe",
+      "poster": "https://cdn.cinemagarden.net/HEXE.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|garden|hexe il regno delle streghe|2026-12-15",
+      "since": "2026-12-15T17:08:48.410Z",
+      "at": "2026-12-15T17:08:48.418Z"
+    },
+    {
+      "type": "last",
+      "venue": "garden",
+      "title": "Se Domani Non Torno - Oggi Sospeso",
+      "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/se-domani-non-torno-oggi-sospeso-17",
+      "detail": {
+        "date": "2026-12-15"
+      },
+      "key": "last|garden|se domani non torno|2026-12-15",
+      "since": "2026-12-15T17:08:48.410Z",
+      "at": "2026-12-15T17:08:48.418Z"
     }
   ]
 }
