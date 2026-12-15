@@ -162,7 +162,7 @@
     "hash": "e906ffaffe5a5a31"
   },
   "buddy-2026": {
-    "id": "8",
+    "id": "10",
     "title": "Buddy",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
@@ -180,8 +180,8 @@
       "andromeda-river"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "a4b03d5bda8b2ecd"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "87a7a5d6d811584a"
   },
   "clayface-3": {
     "id": "3",
@@ -402,8 +402,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "fc6d1d5aa9988a62",
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "7eef8517b8dc3082",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -506,7 +506,7 @@
     "hash": "0838c6b5824c01e5"
   },
   "exit-8-2025": {
-    "id": "16",
+    "id": "15",
     "title": "Exit 8",
     "year": "2025",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
@@ -523,8 +523,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "b102420253d351d3"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "96bcb068c4fca3d6"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -717,10 +717,10 @@
     "duration": "2h 15m"
   },
   "hexe-il-regno-delle-streghe-2026": {
-    "id": "11",
-    "title": "Hexe: Il Regno delle Streghe",
+    "id": "16",
+    "title": "Hexe - Il Regno delle Streghe",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
+    "poster": "https://cdn.cinemagarden.net/HEXE.jpg",
     "director": "Jason Hand, ฝน วีระสุนทร",
     "duration": "1h 49m",
     "genres": [
@@ -739,8 +739,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "6282e0c62932fb23"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "f5dde6ebc5f5f087"
   },
   "hope-13": {
     "id": "13",
@@ -833,7 +833,7 @@
     "hash": "356d62f69621c508"
   },
   "i-swear-e-piu-forte-di-me-2026": {
-    "id": "19",
+    "id": "13",
     "title": "I Swear - È Piú Forte di Me",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118145/standard_8d9bde24-db0d-4a77-8495-acb7aa48e6b4.jpg",
@@ -850,8 +850,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "032227949698c2f8"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "0fa63338f835fe12"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -1308,7 +1308,7 @@
     "hash": "19a887937a846cab"
   },
   "la-notte-delle-fragole-2026": {
-    "id": "12",
+    "id": "5",
     "title": "La Notte delle Fragole",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
@@ -1326,8 +1326,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-23T19:45:37.000Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "a4995372fb461f56"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "07ceae4546c34114"
   },
   "la-storia-infinita-die-unendliche-geschichte-ried-15": {
     "id": "15",
@@ -1423,7 +1423,7 @@
     "hash": "48ee2d1afeccfdef"
   },
   "minotaur-nel-labirinto-del-potere-minotaure-2026": {
-    "id": "15",
+    "id": "12",
     "title": "Minotaur nel Labirinto del Potere (Minotaure)",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118210/standard_54bcdf13-b0c7-4c51-bc50-0b94a984e1e6.jpg",
@@ -1441,11 +1441,11 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "6f971eb3d8d1c76e"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "3fc9b30895066f32"
   },
   "nella-gioia-e-nel-dolore-2026": {
-    "id": "14",
+    "id": "11",
     "title": "Nella Gioia e nel Dolore",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
@@ -1462,8 +1462,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "7d5aee74ef5c0e59"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "142ee35d7084c661"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1547,8 +1547,8 @@
       "citrigno"
     ],
     "firstSeenAt": "2026-12-02T13:31:06.786Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "407ff17ed564b0da"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "1ca6b904b3853c60"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
@@ -1566,7 +1566,7 @@
     "hash": "6fc28b222d98a8ce"
   },
   "scrooge-e-gli-spiriti-del-natale-2026": {
-    "id": "13",
+    "id": "8",
     "title": "Scrooge e gli Spiriti del Natale",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
@@ -1585,8 +1585,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "6817a0a591a5b542"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "b1d3869c2cfb4b7a"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1738,6 +1738,19 @@
     "changedAt": "2026-11-30T04:28:28.704Z",
     "hash": "cdb93a53c2503760"
   },
+  "se-domani-non-torno-oggi-sospeso-17": {
+    "id": "17",
+    "title": "Se Domani Non Torno - Oggi Sospeso",
+    "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+    "firstDate": "2026-12-15",
+    "lastDate": "2026-12-15",
+    "venues": [
+      "garden"
+    ],
+    "firstSeenAt": "2026-12-15T16:58:46.842Z",
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "57f3bb62e3d8e5c7"
+  },
   "se-domani-non-torno-oggi-sospeso-29": {
     "id": "29",
     "title": "SE DOMANI NON TORNO - oggi sospeso",
@@ -1823,7 +1836,7 @@
     "hash": "3bdae79a11b59a04"
   },
   "shrek-25-anniversario-2001": {
-    "id": "10",
+    "id": "7",
     "title": "Shrek - 25° Anniversario",
     "year": "2001",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
@@ -1840,8 +1853,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "c4379f3487594965"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "68dc87cf899bf81d"
   },
   "shrek-25esimo-anniversario-20": {
     "id": "20",
@@ -1915,8 +1928,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "8c314d08dd02bc11"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "23a4966767cd033c"
   },
   "spider-man-brand-new-day-v-o-2026": {
     "id": "22",
@@ -1939,7 +1952,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "7",
+    "id": "9",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1958,8 +1971,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "8650022b7b7cc013"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "a7a5722f003f4c17"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
@@ -2191,7 +2204,7 @@
     "hash": "8e15e8a2743e1c1a"
   },
   "you-can-see-everything-2026": {
-    "id": "17",
+    "id": "14",
     "title": "You Can See Everything",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118178/standard_b8a98dc6-8f85-4a75-b92a-bc2c95b6bcb1.jpg",
@@ -2207,7 +2220,7 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-14T20:19:30.596Z",
-    "hash": "8d2276e5f8df31b0"
+    "changedAt": "2026-12-15T16:58:46.842Z",
+    "hash": "2404d26d47ff26fc"
   }
 }
