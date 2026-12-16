@@ -94,7 +94,9 @@
     "soon|andromeda-river|salute": "2026-12-16T09:06:23.486Z",
     "soon|andromeda-river|rocky sono io": "2026-12-16T09:06:23.486Z",
     "soon|andromeda-river|cambiare l acqua ai fiori": "2026-12-16T09:06:23.486Z",
-    "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-16T09:06:23.486Z"
+    "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-16T09:06:23.486Z",
+    "soon|garden|bent": "2026-12-16T20:42:39.490Z",
+    "soon|garden|gioia": "2026-12-16T20:42:39.490Z"
   },
   "pending": [],
   "events": [
@@ -308,6 +310,34 @@
       "key": "soon|andromeda-river|o sang il miracolo di san gennaro",
       "since": "2026-12-16T09:06:23.486Z",
       "at": "2026-12-16T09:06:23.491Z"
+    },
+    {
+      "type": "soon",
+      "venue": "garden",
+      "title": "Bent",
+      "poster": "https://cdn.cinemagarden.net/Bent.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "",
+        "releaseDateIT": ""
+      },
+      "key": "soon|garden|bent",
+      "since": "2026-12-16T20:42:39.490Z",
+      "at": "2026-12-16T20:42:39.495Z"
+    },
+    {
+      "type": "soon",
+      "venue": "garden",
+      "title": "Gioia",
+      "poster": "https://cdn.cinemagarden.net/Gioia.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "",
+        "releaseDateIT": ""
+      },
+      "key": "soon|garden|gioia",
+      "since": "2026-12-16T20:42:39.490Z",
+      "at": "2026-12-16T20:42:39.495Z"
     }
   ]
 }
