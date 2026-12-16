@@ -90,7 +90,11 @@
     "last|garden|scrooge e gli spiriti del natale|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|hexe il regno delle streghe|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z",
-    "soon|andromeda-river|werwulf": "2026-12-15T17:56:23.221Z"
+    "soon|andromeda-river|werwulf": "2026-12-15T17:56:23.221Z",
+    "soon|andromeda-river|salute": "2026-12-16T09:06:23.486Z",
+    "soon|andromeda-river|rocky sono io": "2026-12-16T09:06:23.486Z",
+    "soon|andromeda-river|cambiare l acqua ai fiori": "2026-12-16T09:06:23.486Z",
+    "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-16T09:06:23.486Z"
   },
   "pending": [],
   "events": [
@@ -130,123 +134,6 @@
       "key": "now|garden|dune parte tre",
       "since": "2026-12-11T09:59:28.919Z",
       "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "last",
-      "venue": "citrigno",
-      "title": "La Notte delle Fragole",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/la-notte-delle-fragole-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|citrigno|la notte delle fragole|2026-12-15",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "last",
-      "venue": "cinema-teatro-italia",
-      "title": "Minotaur nel Labirinto del Potere (Minotaure)",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118210/standard_54bcdf13-b0c7-4c51-bc50-0b94a984e1e6.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/minotaur-nel-labirinto-del-potere-minotaure-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|cinema-teatro-italia|minotaur nel labirinto del potere|2026-12-15",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97274/standard_16f49d61-a6db-418a-8ca0-7ceb924dd3d6.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/spider-man-brand-new-brand-new-day-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|spider man brand new day|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Shrek - 25° Anniversario",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/97208/standard_f020a9ba-0a7d-4433-a8ef-dd871c9812ae.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/shrek-25-anniversario-2001",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|shrek 25 anniversario|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Hexe: Il Regno delle Streghe",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|hexe il regno delle streghe|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "La Notte delle Fragole",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/la-notte-delle-fragole-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|la notte delle fragole|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Rocky 4k - 50° Anniversario",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/rocky-4k-50-anniversario-1976",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|rocky 50 anniversario|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Scrooge e gli Spiriti del Natale",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/scrooge-e-gli-spiriti-del-natale-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|scrooge e gli spiriti del natale|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
-    },
-    {
-      "type": "last",
-      "venue": "andromeda-river",
-      "title": "Buddy",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95690/standard_3613d059-601d-4aee-b964-3d3a0214bb6e.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/buddy-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|andromeda-river|buddy|2026-12-15",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:58:29.802Z"
     },
     {
       "type": "now",
@@ -339,32 +226,6 @@
       "at": "2026-12-12T23:37:50.288Z"
     },
     {
-      "type": "last",
-      "venue": "citrigno",
-      "title": "Rocky 4k - 50° Anniversario",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98792/standard_55153948-5339-4588-b376-e63c2386dfa1.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/rocky-4k-50-anniversario-1976",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|citrigno|rocky 50 anniversario|2026-12-15",
-      "since": "2026-12-12T23:37:50.281Z",
-      "at": "2026-12-12T23:37:50.288Z"
-    },
-    {
-      "type": "last",
-      "venue": "citrigno",
-      "title": "Hexe: Il Regno delle Streghe",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95592/standard_ebb0c6ff-debe-4e7e-b155-4c43680cc733.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|citrigno|hexe il regno delle streghe|2026-12-15",
-      "since": "2026-12-14T03:05:15.680Z",
-      "at": "2026-12-14T03:05:15.691Z"
-    },
-    {
       "type": "soon",
       "venue": "andromeda-river",
       "title": "Jumanji: Open Word",
@@ -379,58 +240,6 @@
       "at": "2026-12-14T20:20:30.605Z"
     },
     {
-      "type": "last",
-      "venue": "garden",
-      "title": "La Notte delle Fragole",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/93908/standard_3b18afca-33f0-45ee-8c3e-ab3e1da24778.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/la-notte-delle-fragole-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|garden|la notte delle fragole|2026-12-15",
-      "since": "2026-12-15T17:08:48.410Z",
-      "at": "2026-12-15T17:08:48.418Z"
-    },
-    {
-      "type": "last",
-      "venue": "garden",
-      "title": "Scrooge e gli Spiriti del Natale",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/scrooge-e-gli-spiriti-del-natale-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|garden|scrooge e gli spiriti del natale|2026-12-15",
-      "since": "2026-12-15T17:08:48.410Z",
-      "at": "2026-12-15T17:08:48.418Z"
-    },
-    {
-      "type": "last",
-      "venue": "garden",
-      "title": "Hexe - Il Regno delle Streghe",
-      "poster": "https://cdn.cinemagarden.net/HEXE.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/hexe-il-regno-delle-streghe-2026",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|garden|hexe il regno delle streghe|2026-12-15",
-      "since": "2026-12-15T17:08:48.410Z",
-      "at": "2026-12-15T17:08:48.418Z"
-    },
-    {
-      "type": "last",
-      "venue": "garden",
-      "title": "Se Domani Non Torno - Oggi Sospeso",
-      "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/se-domani-non-torno-oggi-sospeso-17",
-      "detail": {
-        "date": "2026-12-15"
-      },
-      "key": "last|garden|se domani non torno|2026-12-15",
-      "since": "2026-12-15T17:08:48.410Z",
-      "at": "2026-12-15T17:08:48.418Z"
-    },
-    {
       "type": "soon",
       "venue": "andromeda-river",
       "title": "Werwulf",
@@ -443,6 +252,62 @@
       "key": "soon|andromeda-river|werwulf",
       "since": "2026-12-15T17:56:23.221Z",
       "at": "2026-12-15T17:56:23.229Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|salute",
+      "since": "2026-12-16T09:06:23.486Z",
+      "at": "2026-12-16T09:06:23.491Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Rocky Sono Io",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-31",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|rocky sono io",
+      "since": "2026-12-16T09:06:23.486Z",
+      "at": "2026-12-16T09:06:23.491Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Cambiare l'Acqua ai Fiori",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101135/standard_330b334b-7da5-46ba-9e4c-e7c63c7575eb.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-05",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|cambiare l acqua ai fiori",
+      "since": "2026-12-16T09:06:23.486Z",
+      "at": "2026-12-16T09:06:23.491Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "‘o Sang. il Miracolo di San Gennaro",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101070/standard_776c8784-8098-4621-9702-297efbc6c3cd.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-25",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|o sang il miracolo di san gennaro",
+      "since": "2026-12-16T09:06:23.486Z",
+      "at": "2026-12-16T09:06:23.491Z"
     }
   ]
 }
