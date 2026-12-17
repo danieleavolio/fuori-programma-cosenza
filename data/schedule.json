@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:29:29.337544+00:00",
+  "updatedAt": "2026-12-17T14:48:54.101943+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -70,11 +70,6 @@
         {
           "date": "17/12/2026",
           "shows": [
-            {
-              "time": "15:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/cac86347-425d-4a9c-8bd4-796495781c95#theater-init"
-            },
             {
               "time": "16:00",
               "room": "Sala 1",
@@ -771,11 +766,6 @@
         {
           "date": "17/12/2026",
           "shows": [
-            {
-              "time": "15:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/64d3338e-4136-4425-8027-8cff1df0da6e#theater-init"
-            },
             {
               "time": "19:00",
               "room": "Sala 1",
@@ -1815,8 +1805,8 @@
     },
     {
       "title": "SALUTE!",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/101102",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101630/standard_05207823-5f7c-4831-a4ff-c3eeede0d343.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/101630",
       "venue": "andromeda-river",
       "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
       "sourceName": "Andromeda River",
@@ -1887,12 +1877,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }

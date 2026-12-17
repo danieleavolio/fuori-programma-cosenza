@@ -1,17 +1,4 @@
 {
-  "c4697c6bcf9f571c49d64a6bffe80273@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-17T15:45:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/cac86347-425d-4a9c-8bd4-796495781c95#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261212T045755Z"
-  },
   "2ea9d0813ccf55ab5ab846064f4cf3d8@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "andromeda-river",
@@ -1337,19 +1324,6 @@
     "status": "CONFIRMED",
     "sequence": 3,
     "modified": "20261217T032737Z"
-  },
-  "a9fa6154953fcdfa8e8a1306845ac62c@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-17T15:30:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/64d3338e-4136-4425-8027-8cff1df0da6e#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261212T045755Z"
   },
   "0a33cd4046ab2a9de3bdf5bcef69ca22@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -2715,6 +2689,32 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261217T032737Z"
+  },
+  "c4697c6bcf9f571c49d64a6bffe80273@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-17T15:45:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/cac86347-425d-4a9c-8bd4-796495781c95#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261212T045755Z"
+  },
+  "a9fa6154953fcdfa8e8a1306845ac62c@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-17T15:30:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 140,
+    "url": "https://zumpano.andromeda.18tickets.it/film/99650/64d3338e-4136-4425-8027-8cff1df0da6e#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261212T045755Z"
   },
   "90c685ce6f6bebb9c8364d0198141032@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
