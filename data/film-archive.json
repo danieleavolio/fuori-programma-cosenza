@@ -80,8 +80,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-17T14:48:55.811Z",
-    "hash": "1cfcbd6d863ba764",
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "62296cba65bed161",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -402,8 +402,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-17T14:48:55.811Z",
-    "hash": "5ffb6a180d02774d",
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "351dfbef3b6349a5",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -506,7 +506,7 @@
     "hash": "0838c6b5824c01e5"
   },
   "exit-8-2025": {
-    "id": "7",
+    "id": "6",
     "title": "Exit 8",
     "year": "2025",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
@@ -523,8 +523,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-17T03:27:40.261Z",
-    "hash": "98705f7c7c514e37"
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "d29f621223143bfc"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -1445,7 +1445,7 @@
     "hash": "feaad0eb6528a040"
   },
   "nella-gioia-e-nel-dolore-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Nella Gioia e nel Dolore",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
@@ -1462,8 +1462,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-17T03:27:40.261Z",
-    "hash": "05f79e0dbe589b8e"
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "f52a0a4cf4527671"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1717,13 +1717,13 @@
     "title": "Se Domani Non Torno",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
     "firstDate": "2026-11-05",
-    "lastDate": "2026-11-10",
+    "lastDate": "2026-12-21",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-11-04T17:42:26.000Z",
-    "changedAt": "2026-11-04T17:42:26.000Z",
-    "hash": "7a64cc2c1d35c094"
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "94ab4afdd1863307"
   },
   "se-domani-non-torno-8": {
     "id": "8",
@@ -1965,7 +1965,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1984,8 +1984,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-17T03:27:40.261Z",
-    "hash": "d585e1c719423391"
+    "changedAt": "2026-12-17T20:14:27.481Z",
+    "hash": "203ff79c29322c3f"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
