@@ -80,8 +80,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "2956012a2f606348",
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "293a23982ec9d39c",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -402,8 +402,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "fd6c10bbe45ba064",
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "87dfd58b9b0b3152",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -506,7 +506,7 @@
     "hash": "0838c6b5824c01e5"
   },
   "exit-8-2025": {
-    "id": "6",
+    "id": "7",
     "title": "Exit 8",
     "year": "2025",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
@@ -523,8 +523,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "9378b1ee1e181efc"
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "98705f7c7c514e37"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -833,7 +833,7 @@
     "hash": "356d62f69621c508"
   },
   "i-swear-e-piu-forte-di-me-2026": {
-    "id": "7",
+    "id": "6",
     "title": "I Swear - È Piú Forte di Me",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118145/standard_8d9bde24-db0d-4a77-8495-acb7aa48e6b4.jpg",
@@ -850,8 +850,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "614e4b92feb6ea17"
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "dc11abfbb5e729ac"
   },
   "ice-cream-man-11": {
     "id": "11",
@@ -1462,8 +1462,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "50165c82e84e0917"
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "05f79e0dbe589b8e"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1730,13 +1730,13 @@
     "title": "Se Domani Non Torno",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
     "firstDate": "2026-12-16",
-    "lastDate": "2026-12-20",
+    "lastDate": "2026-12-21",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-12-16T09:05:23.276Z",
-    "changedAt": "2026-12-16T09:05:23.276Z",
-    "hash": "e55d7d39ae33be1d"
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "a85f2261fd60f3ee"
   },
   "se-domani-non-torno-oggi-sospeso-16": {
     "id": "16",
@@ -1984,8 +1984,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-16T20:41:48.940Z",
-    "hash": "07c442a9fc3ac240"
+    "changedAt": "2026-12-17T03:27:40.261Z",
+    "hash": "d585e1c719423391"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
