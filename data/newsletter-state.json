@@ -97,7 +97,8 @@
     "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-16T09:06:23.486Z",
     "soon|garden|bent": "2026-12-16T20:42:39.490Z",
     "soon|garden|gioia": "2026-12-16T20:42:39.490Z",
-    "soon|garden|salute": "2026-12-17T03:28:02.005Z"
+    "soon|garden|salute": "2026-12-17T03:28:02.005Z",
+    "now|garden|bentornati al sud": "2026-12-18T23:17:51.516Z"
   },
   "pending": [],
   "events": [
@@ -356,6 +357,24 @@
       "key": "soon|garden|salute",
       "since": "2026-12-17T03:28:02.005Z",
       "at": "2026-12-17T03:28:02.010Z"
+    },
+    {
+      "type": "now",
+      "venue": "garden",
+      "title": "Bentornati al Sud",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/bentornati-al-sud-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 1,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 30m"
+      },
+      "key": "now|garden|bentornati al sud",
+      "since": "2026-12-18T23:17:51.516Z",
+      "at": "2026-12-18T23:17:51.522Z"
     }
   ]
 }
