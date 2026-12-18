@@ -80,8 +80,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "62296cba65bed161",
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "0beaf704710cc65b",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -402,8 +402,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "351dfbef3b6349a5",
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "518dabea0e8afd63",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -523,8 +523,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "d29f621223143bfc"
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "91477ce5a9841968"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -1445,7 +1445,7 @@
     "hash": "feaad0eb6528a040"
   },
   "nella-gioia-e-nel-dolore-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Nella Gioia e nel Dolore",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
@@ -1456,14 +1456,14 @@
     ],
     "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
     "firstDate": "2026-12-17",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-27",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "f52a0a4cf4527671"
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "d26216aa1f9bd8f4"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1717,13 +1717,13 @@
     "title": "Se Domani Non Torno",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
     "firstDate": "2026-11-05",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-11-04T17:42:26.000Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "94ab4afdd1863307"
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "08cb807af0613742"
   },
   "se-domani-non-torno-8": {
     "id": "8",
@@ -1965,7 +1965,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1984,8 +1984,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-17T20:14:27.481Z",
-    "hash": "203ff79c29322c3f"
+    "changedAt": "2026-12-18T02:38:46.224Z",
+    "hash": "bf89a9c8fdb40fc6"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
