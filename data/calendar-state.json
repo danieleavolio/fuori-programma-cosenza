@@ -18432,18 +18432,5 @@
     "status": "CANCELLED",
     "sequence": 5,
     "modified": "20261119T122614Z"
-  },
-  "1aeafc12792b713c21f3c88388b9e6f6@fuori-programma-cosenza": {
-    "title": "SE DOMANI NON TORNO",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-11-19T09:30:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 106,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/108706/30144024-0bf9-4585-b4bf-008dccb1936c#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261118T165332Z"
   }
 }
