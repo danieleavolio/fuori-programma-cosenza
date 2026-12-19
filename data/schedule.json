@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:17:22.301655+00:00",
+  "updatedAt": "2026-12-19T03:29:47.984542+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -538,13 +538,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-        "rating": 2.91,
-        "ratingCount": 21,
-        "reviewCount": 6,
-        "criticsRating": 2.7,
-        "audienceRating": 3.53,
+        "rating": 2.89,
+        "ratingCount": 26,
+        "reviewCount": 7,
+        "criticsRating": 2.58,
+        "audienceRating": 3.58,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -654,7 +654,7 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -1033,12 +1033,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-        "rating": 3.34,
-        "ratingCount": 9,
-        "reviewCount": 7,
-        "criticsRating": 3.17,
+        "rating": 3.23,
+        "ratingCount": 13,
+        "reviewCount": 9,
+        "criticsRating": 2.94,
+        "audienceRating": 3.25,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -1125,13 +1126,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.57,
-        "ratingCount": 42,
-        "reviewCount": 17,
-        "criticsRating": 3.91,
+        "rating": 3.55,
+        "ratingCount": 43,
+        "reviewCount": 18,
+        "criticsRating": 3.86,
         "audienceRating": 2.8,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1404,11 +1405,12 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.22,
-        "reviewCount": 10,
-        "criticsRating": 2.44,
+        "rating": 2.11,
+        "ratingCount": 15,
+        "reviewCount": 13,
+        "criticsRating": 2.21,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -1461,13 +1463,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2025/exit-8/",
-        "rating": 3.37,
-        "ratingCount": 15,
-        "reviewCount": 12,
-        "criticsRating": 3.29,
+        "rating": 3.39,
+        "ratingCount": 16,
+        "reviewCount": 13,
+        "criticsRating": 3.35,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-12-10",
-        "checkedAt": "2026-12-18T02:38:29.261903+00:00"
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-10"
     },
