@@ -98,7 +98,11 @@
     "soon|garden|bent": "2026-12-16T20:42:39.490Z",
     "soon|garden|gioia": "2026-12-16T20:42:39.490Z",
     "soon|garden|salute": "2026-12-17T03:28:02.005Z",
-    "now|garden|bentornati al sud": "2026-12-18T23:17:51.516Z"
+    "now|garden|bentornati al sud": "2026-12-18T23:17:51.516Z",
+    "now|cinema-teatro-italia|i diavoli": "2026-12-19T22:44:38.207Z",
+    "soon|citrigno|i diavoli": "2026-12-19T22:44:38.207Z",
+    "soon|cinema-teatro-italia|i diavoli": "2026-12-19T22:44:38.207Z",
+    "soon|unical|i diavoli": "2026-12-19T22:44:38.207Z"
   },
   "pending": [],
   "events": [
@@ -375,6 +379,52 @@
       "key": "now|garden|bentornati al sud",
       "since": "2026-12-18T23:17:51.516Z",
       "at": "2026-12-18T23:17:51.522Z"
+    },
+    {
+      "type": "now",
+      "venue": "cinema-teatro-italia",
+      "title": "I Diavoli (The Devils)",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121081/standard_5776cac5-d4c9-49c5-8211-b154301d18c2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/i-diavoli-the-devils-1971",
+      "detail": {
+        "from": "2026-12-22",
+        "days": 1,
+        "genres": [
+          "Drammatico"
+        ],
+        "duration": "1h 51m"
+      },
+      "key": "now|cinema-teatro-italia|i diavoli",
+      "since": "2026-12-19T22:44:38.207Z",
+      "at": "2026-12-19T22:44:38.212Z"
+    },
+    {
+      "type": "soon",
+      "venue": "citrigno",
+      "title": "I Diavoli (The Devils)",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121081/standard_5776cac5-d4c9-49c5-8211-b154301d18c2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-22",
+        "releaseDateIT": ""
+      },
+      "key": "soon|citrigno|i diavoli",
+      "since": "2026-12-19T22:44:38.207Z",
+      "at": "2026-12-19T22:44:38.212Z"
+    },
+    {
+      "type": "soon",
+      "venue": "unical",
+      "title": "I Diavoli (The Devils)",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121081/standard_5776cac5-d4c9-49c5-8211-b154301d18c2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-22",
+        "releaseDateIT": ""
+      },
+      "key": "soon|unical|i diavoli",
+      "since": "2026-12-19T22:44:38.207Z",
+      "at": "2026-12-19T22:44:38.212Z"
     }
   ]
 }
