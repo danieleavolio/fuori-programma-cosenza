@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:49:21.177994+00:00",
+  "updatedAt": "2026-12-19T16:24:19.608789+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -70,16 +70,6 @@
         {
           "date": "19/12/2026",
           "shows": [
-            {
-              "time": "15:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/d1af2f3f-804a-47b5-a3ff-da147c1a4c65#theater-init"
-            },
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/5a03990c-9b96-40cb-ac18-83785d323948#theater-init"
-            },
             {
               "time": "18:15",
               "room": "Sala 3",
@@ -687,11 +677,6 @@
           "date": "19/12/2026",
           "shows": [
             {
-              "time": "15:45",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/9f43ca01-1eae-40f9-8044-0a1c82e365ce#theater-init"
-            },
-            {
               "time": "19:00",
               "room": "Sala 1",
               "url": "https://zumpano.andromeda.18tickets.it/film/99650/d5799050-99c8-4906-9980-de8317b1281b#theater-init"
@@ -1045,99 +1030,6 @@
     },
     {
       "id": "4",
-      "title": "SUCCEDERA' QUESTA NOTTE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95624",
-      "duration": "1h 45m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95624"
-      },
-      "genres": [
-        "Commedia",
-        "Dramma",
-        "Romance"
-      ],
-      "director": "Nanni Moretti",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Ma...",
-      "trailer": "https://www.youtube.com/watch?v=sUXfbwSm43s",
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "shows": [
-        {
-          "date": "19/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/f06aa31e-691c-4cde-9b56-98df2632c27f#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/7e33ebda-83c4-4e28-a1a5-b7e5a3cdfefc#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "21/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/e8740019-cb44-4f42-826c-86364d867d53#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "22/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/2ef41569-d13e-416c-9183-23ef1563eeeb#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "23/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.55,
-        "ratingCount": 43,
-        "reviewCount": 18,
-        "criticsRating": 3.86,
-        "audienceRating": 2.8,
-        "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
-      },
-      "releaseDateIT": "2026-12-03"
-    },
-    {
-      "id": "5",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/98759",
@@ -1160,11 +1052,6 @@
         {
           "date": "19/12/2026",
           "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98759/34640c43-bece-49c5-bc67-f3c19ce68fd8#theater-init"
-            },
             {
               "time": "19:00",
               "room": "Sala 5",
@@ -1413,6 +1300,88 @@
         "checkedAt": "2026-12-19T03:29:47.984851+00:00"
       },
       "releaseDateIT": "2026-12-17"
+    },
+    {
+      "id": "5",
+      "title": "SUCCEDERA' QUESTA NOTTE",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/95624",
+      "duration": "1h 45m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95624"
+      },
+      "genres": [
+        "Commedia",
+        "Dramma",
+        "Romance"
+      ],
+      "director": "Nanni Moretti",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Ma...",
+      "trailer": "https://www.youtube.com/watch?v=sUXfbwSm43s",
+      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+      "shows": [
+        {
+          "date": "20/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/7e33ebda-83c4-4e28-a1a5-b7e5a3cdfefc#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "21/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/e8740019-cb44-4f42-826c-86364d867d53#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "22/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/2ef41569-d13e-416c-9183-23ef1563eeeb#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "23/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
+        "rating": 3.55,
+        "ratingCount": 43,
+        "reviewCount": 18,
+        "criticsRating": 3.86,
+        "audienceRating": 2.8,
+        "releaseDateIT": "2026-12-03",
+        "checkedAt": "2026-12-19T03:29:47.984851+00:00"
+      },
+      "releaseDateIT": "2026-12-03"
     },
     {
       "id": "6",

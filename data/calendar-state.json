@@ -1,30 +1,4 @@
 {
-  "045401bc55c9eef5c252c5104ff01ba8@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-19T15:45:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/d1af2f3f-804a-47b5-a3ff-da147c1a4c65#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261212T045755Z"
-  },
-  "d842cdcfe004a2f1bae9621d3071197b@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-19T16:00:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/5a03990c-9b96-40cb-ac18-83785d323948#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 7,
-    "modified": "20261211T095905Z"
-  },
   "87185e94fab85f999419bf092c580f65@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "andromeda-river",
@@ -1130,19 +1104,6 @@
     "sequence": 0,
     "modified": "20261218T231723Z"
   },
-  "beda33e2c8ad93e0e9ea095b4fe38ca6@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-19T15:45:00",
-    "room": "Sala 5",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/9f43ca01-1eae-40f9-8044-0a1c82e365ce#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261218T231723Z"
-  },
   "c63ba64b0496139d2410b6f1e1533ac5@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
     "venueId": "andromeda-river",
@@ -1728,84 +1689,6 @@
     "sequence": 0,
     "modified": "20261218T231723Z"
   },
-  "78f4289a42d5136d966ad162d415a093@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-19T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/f06aa31e-691c-4cde-9b56-98df2632c27f#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "1d0e4768acdeb379680c5e50474adf6d@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-20T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/7e33ebda-83c4-4e28-a1a5-b7e5a3cdfefc#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "d7419440a686a5dc26b4298f2222a8f6@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-21T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/e8740019-cb44-4f42-826c-86364d867d53#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "518b8f7f442d4a1287c29e9409ec658b@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-22T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/2ef41569-d13e-416c-9183-23ef1563eeeb#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "10b92a9cf45b37a748dd1b4a7c1642a7@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "c3b03e1f6804763fd42c21b4ad48ff36@fuori-programma-cosenza": {
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-19T16:00:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 136,
-    "url": "https://zumpano.andromeda.18tickets.it/film/98759/34640c43-bece-49c5-bc67-f3c19ce68fd8#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261218T231723Z"
-  },
   "73697544b6f95dee7f448cc7d5270171@fuori-programma-cosenza": {
     "title": "NELLA GIOIA E NEL DOLORE",
     "venueId": "andromeda-river",
@@ -2235,6 +2118,58 @@
     "sequence": 0,
     "modified": "20261218T023843Z"
   },
+  "1d0e4768acdeb379680c5e50474adf6d@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-20T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/7e33ebda-83c4-4e28-a1a5-b7e5a3cdfefc#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
+  "d7419440a686a5dc26b4298f2222a8f6@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-21T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/e8740019-cb44-4f42-826c-86364d867d53#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
+  "518b8f7f442d4a1287c29e9409ec658b@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-22T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/2ef41569-d13e-416c-9183-23ef1563eeeb#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
+  "10b92a9cf45b37a748dd1b4a7c1642a7@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
   "066576b9afd7483058ad3d28a2f3c4c3@fuori-programma-cosenza": {
     "title": "EXIT 8",
     "venueId": "unical",
@@ -2324,6 +2259,71 @@
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
     "status": "CONFIRMED",
     "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "045401bc55c9eef5c252c5104ff01ba8@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-19T15:45:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/d1af2f3f-804a-47b5-a3ff-da147c1a4c65#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261212T045755Z"
+  },
+  "d842cdcfe004a2f1bae9621d3071197b@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-19T16:00:00",
+    "room": "Sala 1",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/5a03990c-9b96-40cb-ac18-83785d323948#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 7,
+    "modified": "20261211T095905Z"
+  },
+  "beda33e2c8ad93e0e9ea095b4fe38ca6@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-19T15:45:00",
+    "room": "Sala 5",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 140,
+    "url": "https://zumpano.andromeda.18tickets.it/film/99650/9f43ca01-1eae-40f9-8044-0a1c82e365ce#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 4,
+    "modified": "20261218T231723Z"
+  },
+  "78f4289a42d5136d966ad162d415a093@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-19T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/f06aa31e-691c-4cde-9b56-98df2632c27f#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
+  "c3b03e1f6804763fd42c21b4ad48ff36@fuori-programma-cosenza": {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-19T16:00:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 136,
+    "url": "https://zumpano.andromeda.18tickets.it/film/98759/34640c43-bece-49c5-bc67-f3c19ce68fd8#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 4,
     "modified": "20261218T231723Z"
   },
   "e735914aa8b8665f8d82fa0165a179d9@fuori-programma-cosenza": {
@@ -17952,19 +17952,6 @@
     "sequence": 0,
     "modified": "20261117T024516Z"
   },
-  "50a642a46e68b5b37184c12ad5db70a8@fuori-programma-cosenza": {
-    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-19T16:50:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 188,
-    "url": "https://zumpano.andromeda.18tickets.it/film/92557/29d5fb4e-b67e-4790-9363-2c6a7df25ab7#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261117T233448Z"
-  },
   "f06687dc8e985fa3b22cd046d1ea17d3@fuori-programma-cosenza": {
     "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
     "venueId": "andromeda-river",
@@ -18121,32 +18108,6 @@
     "sequence": 0,
     "modified": "20261117T233448Z"
   },
-  "2ad8d53b29d7913489bbc58b9ea8cbbd@fuori-programma-cosenza": {
-    "title": "IL GATTO COL CAPPELLO",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-11-19T16:30:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 105,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26966",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261117T233448Z"
-  },
-  "444493b576f726e83676e8bec0d47dca@fuori-programma-cosenza": {
-    "title": "UN WEEKEND ARTIFICIALE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 100,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27067",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261117T233448Z"
-  },
   "2ecb98ed6a5f095aef28dce696b375c6@fuori-programma-cosenza": {
     "title": "UN WEEKEND ARTIFICIALE",
     "venueId": "garden",
@@ -18186,32 +18147,6 @@
     "sequence": 0,
     "modified": "20261117T233448Z"
   },
-  "af5d51a222f5710fd8546078a5f9c538@fuori-programma-cosenza": {
-    "title": "DIO RIDE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-11-19T16:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 114,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26965",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261117T233448Z"
-  },
-  "65720d724af835e30ef7e4f8f008ac5c@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/158617e8-d7d3-4422-b06e-d13a0f51bd6e#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261117T233448Z"
-  },
   "790f967959d51fac74d02a6e2f1f60e4@fuori-programma-cosenza": {
     "title": "SCROOGE E GLI SPIRITI DEL NATALE",
     "venueId": "andromeda-river",
@@ -18237,32 +18172,6 @@
     "status": "CONFIRMED",
     "sequence": 2,
     "modified": "20261117T233448Z"
-  },
-  "0767fc27bbeaac44e0ca1f50c77d8fd9@fuori-programma-cosenza": {
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala 5",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 113,
-    "url": "https://zumpano.andromeda.18tickets.it/film/89849/59037a5e-3e8b-4d59-bcc3-f3ef6142f1c9#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261119T013754Z"
-  },
-  "730063913318b77e9c5b9210fcd9c986@fuori-programma-cosenza": {
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-11-19T17:15:00",
-    "room": "Sala 2",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 113,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/109960/ec2f86fc-95b7-4a5c-8701-f0db71a2c4d0#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261118T165332Z"
   },
   "6496600cd749066b08e5c3bcb4285d9f@fuori-programma-cosenza": {
     "title": "IL RUMORE DELLE COSE NUOVE",
@@ -18290,19 +18199,6 @@
     "sequence": 0,
     "modified": "20261118T165332Z"
   },
-  "5b27df4f6601743f13f742a6dc41ccfb@fuori-programma-cosenza": {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 103,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93974/86249cab-cb49-4ffe-b654-0fbb62444c7a#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261117T233448Z"
-  },
   "259ca89caeb0534f660d499f9099693f@fuori-programma-cosenza": {
     "title": "IL FUOCO CHE TI PORTI DENTRO",
     "venueId": "andromeda-river",
@@ -18329,19 +18225,6 @@
     "sequence": 2,
     "modified": "20261117T233448Z"
   },
-  "c82c88f8a9ec2a112a06d6ef885acbe1@fuori-programma-cosenza": {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 103,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/112204/b24f585f-5357-4b37-8639-327dc39b2629#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261118T165332Z"
-  },
   "41961252bf1faf57887e7c65620d1555@fuori-programma-cosenza": {
     "title": "IL FUOCO CHE TI PORTI DENTRO",
     "venueId": "citrigno",
@@ -18354,19 +18237,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261118T165332Z"
-  },
-  "f26d677de26bdd5426a75eda2bb0402a@fuori-programma-cosenza": {
-    "title": "IL GATTO COL CAPPELLO",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-19T17:00:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/86057/fcb6ca10-1021-4d91-977e-9ed4bf227f73#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261119T013754Z"
   },
   "17518f34d91b8622c0b7213c42c8ecb7@fuori-programma-cosenza": {
     "title": "UN WEEKEND ARTIFICIALE",
