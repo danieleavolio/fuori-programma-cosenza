@@ -403,8 +403,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-19T16:24:22.384Z",
-    "hash": "ef47f5e0f1c4f87c",
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "ec1a834792ed4ed3",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -507,7 +507,7 @@
     "hash": "0838c6b5824c01e5"
   },
   "exit-8-2025": {
-    "id": "6",
+    "id": "7",
     "title": "Exit 8",
     "year": "2025",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
@@ -524,8 +524,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-18T23:17:24.856Z",
-    "hash": "1161cfdd655fe1f7"
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "d07a3d9a194249b0"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -832,6 +832,26 @@
     "firstSeenAt": "2026-11-17T02:45:17.000Z",
     "changedAt": "2026-12-09T07:52:10.832Z",
     "hash": "356d62f69621c508"
+  },
+  "i-diavoli-the-devils-1971": {
+    "id": "6",
+    "title": "I Diavoli (The Devils)",
+    "year": "1971",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121081/standard_5776cac5-d4c9-49c5-8211-b154301d18c2.jpg",
+    "director": "K. RUSSELL",
+    "duration": "1h 51m",
+    "genres": [
+      "Drammatico"
+    ],
+    "synopsis": "NELLA FRANCIA DEL SEICENTO UN SACERDOTE VIENE TRAVOLTO DA ACCUSE DI STREGONERIA E INTRIGHI POLITICI.",
+    "firstDate": "2026-12-22",
+    "lastDate": "2026-12-22",
+    "venues": [
+      "cinema-teatro-italia"
+    ],
+    "firstSeenAt": "2026-12-19T22:43:20.222Z",
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "0d57c1eb073eda24"
   },
   "i-swear-e-piu-forte-di-me-2026": {
     "id": "6",
@@ -1446,7 +1466,7 @@
     "hash": "feaad0eb6528a040"
   },
   "nella-gioia-e-nel-dolore-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Nella Gioia e nel Dolore",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
@@ -1463,8 +1483,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-19T16:24:22.384Z",
-    "hash": "317969b670ec2378"
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "c066702e80c8aca4"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1731,13 +1751,13 @@
     "title": "Se Domani Non Torno",
     "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
     "firstDate": "2026-12-16",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-23",
     "venues": [
       "garden"
     ],
     "firstSeenAt": "2026-12-16T09:05:23.276Z",
-    "changedAt": "2026-12-17T03:27:40.261Z",
-    "hash": "a85f2261fd60f3ee"
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "8addb468d4e5247b"
   },
   "se-domani-non-torno-oggi-sospeso-16": {
     "id": "16",
@@ -1966,7 +1986,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -1985,8 +2005,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-19T16:24:22.384Z",
-    "hash": "d552d7dc01b1a79f"
+    "changedAt": "2026-12-19T22:43:20.222Z",
+    "hash": "52dd13c979baf637"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
