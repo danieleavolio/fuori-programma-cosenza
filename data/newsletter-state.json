@@ -102,7 +102,11 @@
     "now|cinema-teatro-italia|i diavoli": "2026-12-19T22:44:38.207Z",
     "soon|citrigno|i diavoli": "2026-12-19T22:44:38.207Z",
     "soon|cinema-teatro-italia|i diavoli": "2026-12-19T22:44:38.207Z",
-    "soon|unical|i diavoli": "2026-12-19T22:44:38.207Z"
+    "soon|unical|i diavoli": "2026-12-19T22:44:38.207Z",
+    "now|citrigno|bentornati al sud": "2026-12-20T23:00:48.720Z",
+    "soon|citrigno|bentornati al sud": "2026-12-20T23:00:48.720Z",
+    "soon|cinema-teatro-italia|bentornati al sud": "2026-12-20T23:00:48.720Z",
+    "soon|unical|bentornati al sud": "2026-12-20T23:00:48.720Z"
   },
   "pending": [],
   "events": [
@@ -425,6 +429,60 @@
       "key": "soon|unical|i diavoli",
       "since": "2026-12-19T22:44:38.207Z",
       "at": "2026-12-19T22:44:38.212Z"
+    },
+    {
+      "type": "now",
+      "venue": "citrigno",
+      "title": "Bentornati al Sud",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/bentornati-al-sud-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 30m"
+      },
+      "key": "now|citrigno|bentornati al sud",
+      "since": "2026-12-20T23:00:48.720Z",
+      "at": "2026-12-20T23:00:48.725Z"
+    },
+    {
+      "type": "soon",
+      "venue": "cinema-teatro-italia",
+      "title": "Bentornati al Sud",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121246/standard_d2a7b925-4d83-4662-b99d-db1fb51bacf7.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": "2026-12-25"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|cinema-teatro-italia|bentornati al sud",
+      "since": "2026-12-20T23:00:48.720Z",
+      "at": "2026-12-20T23:00:48.725Z"
+    },
+    {
+      "type": "soon",
+      "venue": "unical",
+      "title": "Bentornati al Sud",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121246/standard_d2a7b925-4d83-4662-b99d-db1fb51bacf7.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": "2026-12-25"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|unical|bentornati al sud",
+      "since": "2026-12-20T23:00:48.720Z",
+      "at": "2026-12-20T23:00:48.725Z"
     }
   ]
 }
