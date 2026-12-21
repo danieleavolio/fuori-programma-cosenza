@@ -85,7 +85,7 @@
     "last|citrigno|rocky 50 anniversario|2026-12-15": "2026-12-12T23:37:50.281Z",
     "last|citrigno|il re dei re la piu grande storia mai raccontata|2026-12-15": "2026-12-14T03:05:15.680Z",
     "last|citrigno|hexe il regno delle streghe|2026-12-15": "2026-12-14T03:05:15.680Z",
-    "soon|andromeda-river|jumanji open word": "2026-12-14T20:20:30.599Z",
+    "soon|andromeda-river|jumanji open word": "2026-12-21T20:52:56.972Z",
     "last|garden|la notte delle fragole|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|scrooge e gli spiriti del natale|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|hexe il regno delle streghe|2026-12-15": "2026-12-15T17:08:48.410Z",
@@ -106,9 +106,57 @@
     "now|citrigno|bentornati al sud": "2026-12-20T23:00:48.720Z",
     "soon|citrigno|bentornati al sud": "2026-12-20T23:00:48.720Z",
     "soon|cinema-teatro-italia|bentornati al sud": "2026-12-20T23:00:48.720Z",
-    "soon|unical|bentornati al sud": "2026-12-20T23:00:48.720Z"
+    "soon|unical|bentornati al sud": "2026-12-20T23:00:48.720Z",
+    "now|unical|bentornati al sud": "2026-12-21T20:52:56.972Z",
+    "now|unical|jumanji open world": "2026-12-21T20:52:56.972Z",
+    "now|unical|salute": "2026-12-21T20:52:56.972Z",
+    "soon|andromeda-river|jumanji open world": "2026-12-21T20:52:56.972Z",
+    "soon|citrigno|jumanji open world": "2026-12-21T20:52:56.972Z",
+    "soon|citrigno|salute": "2026-12-21T20:52:56.972Z",
+    "soon|cinema-teatro-italia|jumanji open world": "2026-12-21T20:52:56.972Z",
+    "soon|cinema-teatro-italia|salute": "2026-12-21T20:52:56.972Z",
+    "soon|unical|jumanji open world": "2026-12-21T20:52:56.972Z",
+    "soon|unical|salute": "2026-12-21T20:52:56.972Z",
+    "soon|garden|vietato": "2026-12-21T20:52:56.972Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-world-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Avventura",
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "1h 57m"
+      },
+      "key": "now|unical|jumanji open world",
+      "since": "2026-12-21T20:52:56.972Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 36m"
+      },
+      "key": "now|unical|salute",
+      "since": "2026-12-21T20:52:56.972Z"
+    }
+  ],
   "events": [
     {
       "type": "now",
@@ -483,6 +531,116 @@
       "key": "soon|unical|bentornati al sud",
       "since": "2026-12-20T23:00:48.720Z",
       "at": "2026-12-20T23:00:48.725Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Bentornati al Sud",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/bentornati-al-sud-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 30m"
+      },
+      "key": "now|unical|bentornati al sud",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/102455/standard_9b09260c-0e36-468f-aed1-4474f03a5b0b.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": "2026-12-25"
+      },
+      "key": "soon|andromeda-river|jumanji open world",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "citrigno",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-23",
+        "releaseDateIT": "2026-12-25"
+      },
+      "key": "soon|citrigno|jumanji open world",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "citrigno",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": "2026-12-25"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|citrigno|salute",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "cinema-teatro-italia",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-23",
+        "releaseDateIT": "2026-12-25"
+      },
+      "key": "soon|cinema-teatro-italia|jumanji open world",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "cinema-teatro-italia",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-25",
+        "releaseDateIT": "2026-12-25"
+      },
+      "earlier": [
+        "andromeda-river",
+        "garden"
+      ],
+      "key": "soon|cinema-teatro-italia|salute",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "soon",
+      "venue": "garden",
+      "title": "Vietato",
+      "poster": "https://cdn.cinemagarden.net/vietato.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "",
+        "releaseDateIT": ""
+      },
+      "key": "soon|garden|vietato",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-21T20:52:56.979Z"
     }
   ]
 }
