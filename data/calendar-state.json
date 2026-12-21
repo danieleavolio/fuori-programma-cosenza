@@ -1632,10 +1632,10 @@
     "room": "Sala A",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261220T163946Z"
+    "sequence": 2,
+    "modified": "20261221T112752Z"
   },
   "a66f681421ccea8939d37dd073527c42@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO",
@@ -1645,10 +1645,10 @@
     "room": "Sala A",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261220T163946Z"
+    "sequence": 2,
+    "modified": "20261221T112752Z"
   },
   "b925d13234f90b8f6a39ca1b38378986@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO",
@@ -1658,10 +1658,10 @@
     "room": "Sala A",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261220T163946Z"
+    "sequence": 2,
+    "modified": "20261221T112752Z"
   },
   "38690e03c22fc618fd1196e2fea64920@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",

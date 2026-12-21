@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:33:03.825414+00:00",
+  "updatedAt": "2026-12-21T11:27:35.104333+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -352,13 +352,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-        "rating": 2.83,
+        "rating": 2.85,
         "ratingCount": 29,
         "reviewCount": 7,
         "criticsRating": 2.58,
-        "audienceRating": 3.42,
+        "audienceRating": 3.48,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-20T09:52:55.513721+00:00"
+        "checkedAt": "2026-12-21T11:27:35.104676+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -831,7 +831,7 @@
         "criticsRating": 2.94,
         "audienceRating": 3.25,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-20T09:52:55.513721+00:00"
+        "checkedAt": "2026-12-21T11:27:35.104676+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -902,7 +902,7 @@
         "criticsRating": 3.86,
         "audienceRating": 2.8,
         "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-20T09:52:55.513721+00:00"
+        "checkedAt": "2026-12-21T11:27:35.104676+00:00"
       },
       "releaseDateIT": "2026-12-03"
     },
@@ -1091,13 +1091,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.24,
-        "ratingCount": 17,
+        "rating": 2.37,
+        "ratingCount": 29,
         "reviewCount": 13,
         "criticsRating": 2.21,
-        "audienceRating": 2.5,
+        "audienceRating": 2.9,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-20T09:52:55.513721+00:00"
+        "checkedAt": "2026-12-21T11:27:35.104676+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -1202,7 +1202,7 @@
         "criticsRating": 3.35,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-12-10",
-        "checkedAt": "2026-12-20T09:52:55.513721+00:00"
+        "checkedAt": "2026-12-21T11:27:35.104676+00:00"
       },
       "releaseDateIT": "2026-12-10"
     },
@@ -1210,11 +1210,11 @@
       "id": "8",
       "title": "SE DOMANI NON TORNO",
       "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
-      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
       "duration": "",
       "tags": [],
       "venueUrls": {
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
       },
       "genres": [],
       "director": "",
@@ -1230,7 +1230,7 @@
             {
               "time": "15:50",
               "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
             }
           ],
           "venue": "garden"
@@ -1241,7 +1241,7 @@
             {
               "time": "15:50",
               "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
             }
           ],
           "venue": "garden"
@@ -1252,7 +1252,7 @@
             {
               "time": "15:50",
               "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
             }
           ],
           "venue": "garden"
@@ -1401,12 +1401,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }
