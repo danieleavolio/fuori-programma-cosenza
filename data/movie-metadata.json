@@ -527,5 +527,25 @@
   "idiavolithedevils:1971": {
     "data": {},
     "retryAt": "2026-12-21T23:00:19.580875+00:00"
+  },
+  "jumanjiopenworld:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
+      "releaseDateIT": "2026-12-25",
+      "checkedAt": "2026-12-21T20:42:38.966182+00:00"
+    },
+    "retryAt": "2026-12-22T20:42:38.966182+00:00"
+  },
+  "salute:2026": {
+    "data": {
+      "source": "MYmovies",
+      "url": "https://www.mymovies.it/film/2026/salute/",
+      "rating": 3.0,
+      "reviewCount": 2,
+      "releaseDateIT": "2026-12-25",
+      "checkedAt": "2026-12-21T20:42:38.966182+00:00"
+    },
+    "retryAt": "2026-12-22T20:42:38.966182+00:00"
   }
 }

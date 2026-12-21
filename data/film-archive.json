@@ -73,15 +73,15 @@
     ],
     "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
     "firstDate": "2026-12-16",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-21T02:30:08.724Z",
-    "hash": "f99644814164efc1",
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "307a9746e8c01361",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -157,11 +157,12 @@
     "venues": [
       "andromeda-river",
       "citrigno",
-      "garden"
+      "garden",
+      "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-20T23:00:23.331Z",
-    "hash": "96ea790bdbb5e550"
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "72a0e1e52331e50e"
   },
   "buddy-2026": {
     "id": "10",
@@ -396,7 +397,7 @@
     ],
     "synopsis": "AMBIENTATO QUASI DUE DECENNI DOPO CHE PAUL ATREIDES HA PRESO IL CONTROLLO DELL’IMPERO. ORA UN IMPERATORE SPIETATO, PAUL DEVE AFFRONTARE LE CONSEGUENZE DEL SUO REGNO MENTRE VECCHI ALLEATI FANNO RITORNO",
     "firstDate": "2026-12-10",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-30",
     "venues": [
       "andromeda-river",
       "citrigno",
@@ -404,8 +405,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-21T02:30:08.724Z",
-    "hash": "820e12d5dd44419c",
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "a6d0372520ea436d",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -1170,6 +1171,28 @@
     "changedAt": "2026-11-04T16:03:26.000Z",
     "hash": "2bcd30e3304c536b"
   },
+  "jumanji-open-world-2026": {
+    "id": "8",
+    "title": "Jumanji: Open World",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
+    "director": "Jake Kasdan",
+    "duration": "1h 57m",
+    "genres": [
+      "Avventura",
+      "Commedia",
+      "Fantasy"
+    ],
+    "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+    "firstDate": "2026-12-25",
+    "lastDate": "2026-12-30",
+    "venues": [
+      "unical"
+    ],
+    "firstSeenAt": "2026-12-21T20:42:48.599Z",
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "8818599bb94e69c1"
+  },
   "ken-il-guerriero-il-film-40-anniversario-1986": {
     "id": "7",
     "title": "Ken il Guerriero - Il Film (40°Anniversario)",
@@ -1467,7 +1490,7 @@
     "hash": "feaad0eb6528a040"
   },
   "nella-gioia-e-nel-dolore-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Nella Gioia e nel Dolore",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
@@ -1484,8 +1507,8 @@
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-21T02:30:08.724Z",
-    "hash": "ad576f1542416f3a"
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "2c4b5b41ab8d93bb"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1572,6 +1595,26 @@
     "changedAt": "2026-12-15T17:55:55.991Z",
     "hash": "e24bfb962050cb0e"
   },
+  "salute-2026": {
+    "id": "9",
+    "title": "Salute!",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+    "director": "Riccardo Milani",
+    "duration": "1h 36m",
+    "genres": [
+      "Commedia"
+    ],
+    "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "firstDate": "2026-12-25",
+    "lastDate": "2026-12-30",
+    "venues": [
+      "unical"
+    ],
+    "firstSeenAt": "2026-12-21T20:42:48.599Z",
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "85b631ba8ea64cf3"
+  },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
     "title": "Scrooge e gli Spiriti del Natale",
@@ -1609,6 +1652,19 @@
     "firstSeenAt": "2026-11-10T11:11:32.000Z",
     "changedAt": "2026-12-15T17:55:55.991Z",
     "hash": "eb4e78140d42100b"
+  },
+  "se-domani-non-torno-10": {
+    "id": "10",
+    "title": "Se Domani Non Torno",
+    "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
+    "firstDate": "2026-12-21",
+    "lastDate": "2026-12-23",
+    "venues": [
+      "garden"
+    ],
+    "firstSeenAt": "2026-12-21T20:42:48.599Z",
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "1282e9406b34a3df"
   },
   "se-domani-non-torno-12": {
     "id": "12",
@@ -1987,7 +2043,7 @@
     "hash": "55b4cf0718b18328"
   },
   "succedera-questa-notte-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Succedera' Questa Notte",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
@@ -2000,14 +2056,14 @@
     ],
     "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
     "firstDate": "2026-12-03",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-11-30T20:45:35.591Z",
-    "changedAt": "2026-12-20T23:00:23.331Z",
-    "hash": "3f04980f2a5f0129"
+    "changedAt": "2026-12-21T20:42:48.599Z",
+    "hash": "aedf0bcc64e3d284"
   },
   "ti-presento-i-fotter-2026": {
     "id": "5",
