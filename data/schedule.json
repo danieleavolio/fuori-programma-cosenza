@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:00:19.580590+00:00",
+  "updatedAt": "2026-12-21T02:30:06.066457+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -206,42 +206,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "18:15",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/12224233-40e4-49e0-8753-f1a480397477#theater-init"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/047c2b28-6c90-4ee7-947c-6b3bccb15330#theater-init"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/01517ad1-1f42-407b-b5cc-474f90614531#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/0f47f75e-9c7b-4578-b328-bc7b77e10fa9#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/559aa14f-4282-4e2d-a11a-e8dc09ca11e8#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/b6bd9ed1-bc02-4ca1-9758-f2165e852b90#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "21/12/2026",
           "shows": [
             {
@@ -288,53 +252,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "18:00",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/812e9546-3d2f-49c8-ba9b-d90253d5dbca#theater-init"
-            },
-            {
-              "time": "21:00",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/d6260bc4-3850-43ef-bc10-3955a826eb5d#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            },
-            {
-              "time": "17:45",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            },
-            {
-              "time": "20:45",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "21/12/2026",
@@ -792,17 +709,6 @@
           "venue": "unical"
         },
         {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/120388/99484a79-0329-42ba-b1e0-e9058a2436ba#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "21/12/2026",
           "shows": [
             {
@@ -849,27 +755,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "15:50",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447"
-            },
-            {
-              "time": "18:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "21/12/2026",
@@ -1199,22 +1084,6 @@
             }
           ],
           "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/246d1446-b9f3-4f03-88dc-98da1ce2db35#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/34594c71-bbaf-4cd2-86fd-1044612e15eb#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -1355,17 +1224,6 @@
       "trailer": "",
       "synopsis": "",
       "shows": [
-        {
-          "date": "20/12/2026",
-          "shows": [
-            {
-              "time": "15:50",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            }
-          ],
-          "venue": "garden"
-        },
         {
           "date": "21/12/2026",
           "shows": [
@@ -1540,30 +1398,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "20/12/2026",
-      "title": "AVENGERS: DOOMSDAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "citrigno",
-      "date": "20/12/2026",
-      "title": "AVENGERS: DOOMSDAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "20/12/2026",
-      "title": "NELLA GIOIA E NEL DOLORE"
-    },
-    {
-      "type": "carried-over",
-      "venue": "unical",
-      "date": "20/12/2026",
-      "title": "DUNE - PARTE TRE - V. O."
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
