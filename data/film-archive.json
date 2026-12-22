@@ -73,15 +73,15 @@
     ],
     "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
     "firstDate": "2026-12-16",
-    "lastDate": "2026-12-24",
+    "lastDate": "2026-12-30",
     "venues": [
       "andromeda-river",
       "citrigno",
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-22T15:30:23.852Z",
-    "hash": "ed35c055583d7be7",
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "c46adf806fbf5fb9",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -161,8 +161,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-21T20:42:48.599Z",
-    "hash": "72a0e1e52331e50e"
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "2fdc6e5e73e2a7e7"
   },
   "buddy-2026": {
     "id": "10",
@@ -405,8 +405,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-22T15:30:23.852Z",
-    "hash": "01c9a01992657a0c",
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "1e2ea9d59bdb80a3",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -509,7 +509,7 @@
     "hash": "0838c6b5824c01e5"
   },
   "exit-8-2025": {
-    "id": "7",
+    "id": "8",
     "title": "Exit 8",
     "year": "2025",
     "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
@@ -526,8 +526,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-22T04:05:57.874Z",
-    "hash": "f1f06d6947a5348a"
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "d27229ab04e731b5"
   },
   "fast-furious-25th-anniversary-10": {
     "id": "10",
@@ -1171,6 +1171,29 @@
     "changedAt": "2026-11-04T16:03:26.000Z",
     "hash": "2bcd30e3304c536b"
   },
+  "jumanji-open-word-2026": {
+    "id": "6",
+    "title": "Jumanji: Open Word",
+    "year": "2026",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+    "director": "Jake Kasdan",
+    "duration": "2h 06m",
+    "genres": [
+      "Avventura",
+      "Commedia",
+      "Fantasy"
+    ],
+    "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+    "firstDate": "2026-12-25",
+    "lastDate": "2026-12-30",
+    "venues": [
+      "andromeda-river",
+      "unical"
+    ],
+    "firstSeenAt": "2026-12-22T21:14:26.404Z",
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "85b609335006f73e"
+  },
   "jumanji-open-world-2026": {
     "id": "8",
     "title": "Jumanji: Open World",
@@ -1501,14 +1524,14 @@
     ],
     "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
     "firstDate": "2026-12-17",
-    "lastDate": "2026-12-27",
+    "lastDate": "2026-12-30",
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-22T15:30:23.852Z",
-    "hash": "5eb2cfd9e47eb7bd"
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "5350bf049100a9d8"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1596,10 +1619,10 @@
     "hash": "e24bfb962050cb0e"
   },
   "salute-2026": {
-    "id": "9",
+    "id": "7",
     "title": "Salute!",
     "year": "2026",
-    "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+    "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
     "director": "Riccardo Milani",
     "duration": "1h 36m",
     "genres": [
@@ -1609,11 +1632,14 @@
     "firstDate": "2026-12-25",
     "lastDate": "2026-12-30",
     "venues": [
+      "andromeda-river",
+      "citrigno",
+      "garden",
       "unical"
     ],
     "firstSeenAt": "2026-12-21T20:42:48.599Z",
-    "changedAt": "2026-12-21T20:42:48.599Z",
-    "hash": "85b631ba8ea64cf3"
+    "changedAt": "2026-12-22T21:14:26.404Z",
+    "hash": "4d3e8091543a64c5"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
