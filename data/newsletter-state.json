@@ -119,44 +119,7 @@
     "soon|unical|salute": "2026-12-21T20:52:56.972Z",
     "soon|garden|vietato": "2026-12-21T20:52:56.972Z"
   },
-  "pending": [
-    {
-      "type": "now",
-      "venue": "unical",
-      "title": "Jumanji: Open World",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-world-2026",
-      "detail": {
-        "from": "2026-12-25",
-        "days": 6,
-        "genres": [
-          "Avventura",
-          "Commedia",
-          "Fantasy"
-        ],
-        "duration": "1h 57m"
-      },
-      "key": "now|unical|jumanji open world",
-      "since": "2026-12-21T20:52:56.972Z"
-    },
-    {
-      "type": "now",
-      "venue": "unical",
-      "title": "Salute!",
-      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
-      "detail": {
-        "from": "2026-12-25",
-        "days": 6,
-        "genres": [
-          "Commedia"
-        ],
-        "duration": "1h 36m"
-      },
-      "key": "now|unical|salute",
-      "since": "2026-12-21T20:52:56.972Z"
-    }
-  ],
+  "pending": [],
   "events": [
     {
       "type": "now",
@@ -641,6 +604,44 @@
       "key": "soon|garden|vietato",
       "since": "2026-12-21T20:52:56.972Z",
       "at": "2026-12-21T20:52:56.979Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-world-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Avventura",
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "1h 57m"
+      },
+      "key": "now|unical|jumanji open world",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-22T04:06:34.473Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121478/standard_c4b709a5-5e4a-478a-b9b8-142c78072bf0.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 36m"
+      },
+      "key": "now|unical|salute",
+      "since": "2026-12-21T20:52:56.972Z",
+      "at": "2026-12-22T04:06:34.473Z"
     }
   ]
 }
