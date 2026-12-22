@@ -3,15 +3,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-      "rating": 2.85,
-      "ratingCount": 29,
-      "reviewCount": 7,
-      "criticsRating": 2.58,
-      "audienceRating": 3.48,
+      "rating": 2.77,
+      "ratingCount": 33,
+      "reviewCount": 10,
+      "criticsRating": 2.39,
+      "audienceRating": 3.43,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-21T11:27:35.104676+00:00"
+      "checkedAt": "2026-12-22T15:30:07.850289+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -153,15 +153,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-      "rating": 3.23,
-      "ratingCount": 13,
-      "reviewCount": 9,
-      "criticsRating": 2.94,
+      "rating": 3.27,
+      "ratingCount": 16,
+      "reviewCount": 12,
+      "criticsRating": 3.05,
       "audienceRating": 3.25,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-21T11:27:35.104676+00:00"
+      "checkedAt": "2026-12-22T15:30:07.850289+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -384,15 +384,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-      "rating": 3.55,
-      "ratingCount": 43,
+      "rating": 3.56,
+      "ratingCount": 44,
       "reviewCount": 18,
       "criticsRating": 3.86,
-      "audienceRating": 2.8,
+      "audienceRating": 2.82,
       "releaseDateIT": "2026-12-03",
-      "checkedAt": "2026-12-21T11:27:35.104676+00:00"
+      "checkedAt": "2026-12-22T15:30:07.850289+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "behemothunavitadaricomporre:2026": {
     "data": {},
@@ -457,7 +457,7 @@
       "releaseDateIT": "2026-12-25",
       "checkedAt": "2026-12-19T03:29:47.984851+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
@@ -489,9 +489,9 @@
       "criticsRating": 3.35,
       "audienceRating": 3.33,
       "releaseDateIT": "2026-12-10",
-      "checkedAt": "2026-12-21T11:27:35.104676+00:00"
+      "checkedAt": "2026-12-22T15:30:07.850289+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "youcanseeeverything:2026": {
     "data": {
@@ -508,21 +508,21 @@
   },
   "sedomaninontorno:": {
     "data": {},
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "nellagioiaeneldolore:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-      "rating": 2.37,
-      "ratingCount": 29,
-      "reviewCount": 13,
-      "criticsRating": 2.21,
-      "audienceRating": 2.9,
+      "rating": 2.34,
+      "ratingCount": 35,
+      "reviewCount": 17,
+      "criticsRating": 2.09,
+      "audienceRating": 2.92,
       "releaseDateIT": "2026-12-17",
-      "checkedAt": "2026-12-21T11:27:35.104676+00:00"
+      "checkedAt": "2026-12-22T15:30:07.850289+00:00"
     },
-    "retryAt": "2026-12-22T11:27:35.104676+00:00"
+    "retryAt": "2026-12-23T15:30:07.850289+00:00"
   },
   "idiavolithedevils:1971": {
     "data": {},
