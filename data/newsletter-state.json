@@ -90,7 +90,7 @@
     "last|garden|scrooge e gli spiriti del natale|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|hexe il regno delle streghe|2026-12-15": "2026-12-15T17:08:48.410Z",
     "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z",
-    "soon|andromeda-river|werwulf": "2026-12-15T17:56:23.221Z",
+    "soon|andromeda-river|werwulf": "2026-12-22T21:24:31.787Z",
     "soon|andromeda-river|salute": "2026-12-16T09:06:23.486Z",
     "soon|andromeda-river|rocky sono io": "2026-12-16T09:06:23.486Z",
     "soon|andromeda-river|cambiare l acqua ai fiori": "2026-12-16T09:06:23.486Z",
@@ -117,9 +117,53 @@
     "soon|cinema-teatro-italia|salute": "2026-12-21T20:52:56.972Z",
     "soon|unical|jumanji open world": "2026-12-21T20:52:56.972Z",
     "soon|unical|salute": "2026-12-21T20:52:56.972Z",
-    "soon|garden|vietato": "2026-12-21T20:52:56.972Z"
+    "soon|garden|vietato": "2026-12-21T20:52:56.972Z",
+    "now|andromeda-river|jumanji open word": "2026-12-22T21:24:31.787Z",
+    "now|unical|jumanji open word": "2026-12-22T21:24:31.787Z",
+    "now|andromeda-river|salute": "2026-12-22T21:24:31.787Z",
+    "now|citrigno|salute": "2026-12-22T21:24:31.787Z",
+    "now|garden|salute": "2026-12-22T21:24:31.787Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Jumanji: Open Word",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-word-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Avventura",
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "2h 06m"
+      },
+      "key": "now|andromeda-river|jumanji open word",
+      "since": "2026-12-22T21:24:31.787Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Jumanji: Open Word",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-word-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Avventura",
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "2h 06m"
+      },
+      "key": "now|unical|jumanji open word",
+      "since": "2026-12-22T21:24:31.787Z"
+    }
+  ],
   "events": [
     {
       "type": "now",
@@ -642,6 +686,60 @@
       "key": "now|unical|salute",
       "since": "2026-12-21T20:52:56.972Z",
       "at": "2026-12-22T04:06:34.473Z"
+    },
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 2,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 36m"
+      },
+      "key": "now|andromeda-river|salute",
+      "since": "2026-12-22T21:24:31.787Z",
+      "at": "2026-12-22T21:24:31.794Z"
+    },
+    {
+      "type": "now",
+      "venue": "citrigno",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 36m"
+      },
+      "key": "now|citrigno|salute",
+      "since": "2026-12-22T21:24:31.787Z",
+      "at": "2026-12-22T21:24:31.794Z"
+    },
+    {
+      "type": "now",
+      "venue": "garden",
+      "title": "Salute!",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/salute-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 2,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 36m"
+      },
+      "key": "now|garden|salute",
+      "since": "2026-12-22T21:24:31.787Z",
+      "at": "2026-12-22T21:24:31.794Z"
     }
   ]
 }
