@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:23:29.105781+00:00",
+  "updatedAt": "2026-12-23T15:26:37.661954+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -70,16 +70,6 @@
         {
           "date": "23/12/2026",
           "shows": [
-            {
-              "time": "15:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/39068e98-aff1-4068-b50a-03d6a33687f4#theater-init"
-            },
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/2d107e0f-5709-4511-959c-81f66ace1f18#theater-init"
-            },
             {
               "time": "18:15",
               "room": "Sala 3",
@@ -457,7 +447,7 @@
       "title": "BENTORNATI AL SUD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/99023",
-      "duration": "1h 30m",
+      "duration": "1h 45m",
       "tags": [],
       "venueUrls": {
         "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/99023",
@@ -924,13 +914,13 @@
       "id": "3",
       "title": "DUNE - PARTE TRE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99650/standard_1bd21176-518f-4cfb-ab50-f4fe23d36d34.png",
-      "url": "https://zumpano.andromeda.18tickets.it/film/99650",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/99650",
       "duration": "2h 20m",
       "tags": [
         "V.O.S."
       ],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/99650",
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/99650",
         "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/118441",
         "unical": "https://unical.cosenzacinema.18tickets.it/film/118441",
         "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447"
@@ -949,19 +939,14 @@
           "date": "23/12/2026",
           "shows": [
             {
-              "time": "15:45",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/60c60fbb-88a7-4057-8b86-6ffe8d68bd72#theater-init"
-            },
-            {
               "time": "19:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/7d932386-e680-426c-b2d1-842073261d4c#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/7d932386-e680-426c-b2d1-842073261d4c#theater-init"
             },
             {
               "time": "22:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/1309f5fe-51cb-4750-8028-28580c1ce15b#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/1309f5fe-51cb-4750-8028-28580c1ce15b#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -972,7 +957,7 @@
             {
               "time": "16:00",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/047587f1-2e9d-4c48-a6cb-596acb73b5f9#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/047587f1-2e9d-4c48-a6cb-596acb73b5f9#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -983,7 +968,7 @@
             {
               "time": "21:45",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/30282ec4-f834-4b62-b6a7-fb1a0f057500#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/30282ec4-f834-4b62-b6a7-fb1a0f057500#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -994,7 +979,7 @@
             {
               "time": "21:45",
               "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/f0b5fcac-84b8-47cd-8839-99cab9a53602#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/f0b5fcac-84b8-47cd-8839-99cab9a53602#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1269,11 +1254,6 @@
           "date": "23/12/2026",
           "shows": [
             {
-              "time": "16:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98759/37fb9bcc-68f4-47b2-bdf1-1942fe9663b0#theater-init"
-            },
-            {
               "time": "19:00",
               "room": "Sala 5",
               "url": "https://zumpano.andromeda.18tickets.it/film/98759/09be6fc0-df55-47fc-9588-c682a6ec0c6a#theater-init"
@@ -1473,66 +1453,6 @@
     },
     {
       "id": "5",
-      "title": "SUCCEDERA' QUESTA NOTTE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/95624/standard_0f5beaeb-b650-4f68-9a14-bb74f34281a1.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/95624",
-      "duration": "1h 45m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/95624"
-      },
-      "genres": [
-        "Commedia",
-        "Dramma",
-        "Romance"
-      ],
-      "director": "Nanni Moretti",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Ma...",
-      "trailer": "https://www.youtube.com/watch?v=sUXfbwSm43s",
-      "synopsis": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-      "shows": [
-        {
-          "date": "23/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "24/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/95624/8e52a906-45f8-4fbd-bcfe-2deffb36a8f9#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-11-30T20:45:15.020055+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-        "rating": 3.56,
-        "ratingCount": 44,
-        "reviewCount": 18,
-        "criticsRating": 3.86,
-        "audienceRating": 2.82,
-        "releaseDateIT": "2026-12-03",
-        "checkedAt": "2026-12-22T15:30:07.850289+00:00"
-      },
-      "releaseDateIT": "2026-12-03"
-    },
-    {
-      "id": "6",
       "title": "JUMANJI: OPEN WORD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/100772",
@@ -1624,7 +1544,7 @@
       "firstSeenAt": "2026-12-22T21:14:18.079024+00:00"
     },
     {
-      "id": "7",
+      "id": "6",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101102",
@@ -1977,7 +1897,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "8",
+      "id": "7",
       "title": "EXIT 8",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/118144/standard_a26ff78c-b590-49f0-9d66-6b278808fce5.jpg",
       "url": "https://unical.cosenzacinema.18tickets.it/film/118144",
@@ -2025,7 +1945,7 @@
       "releaseDateIT": "2026-12-10"
     },
     {
-      "id": "9",
+      "id": "8",
       "title": "JUMANJI: OPEN WORLD",
       "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/121477/standard_626caccd-e6e3-4748-a7de-0a03f518c7ec.jpg",
       "url": "https://unical.cosenzacinema.18tickets.it/film/121477",
@@ -2124,14 +2044,14 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "10",
+      "id": "9",
       "title": "SE DOMANI NON TORNO",
       "poster": "https://cdn.cinemagarden.net/se%20do.jpg",
-      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
+      "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
       "duration": "",
       "tags": [],
       "venueUrls": {
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
       },
       "genres": [],
       "director": "",
@@ -2147,7 +2067,7 @@
             {
               "time": "15:50",
               "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963"
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
             }
           ],
           "venue": "garden"
@@ -2297,12 +2217,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }

@@ -1,30 +1,4 @@
 {
-  "d5787cbf87fc5df10428932ab1d41ec2@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T15:45:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/39068e98-aff1-4068-b50a-03d6a33687f4#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "b059c1d93dc7cfe5ffa927b227e02a66@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T16:00:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/2d107e0f-5709-4511-959c-81f66ace1f18#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
   "1ab8783ec8d43c299d6d64f2151a59a6@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "andromeda-river",
@@ -669,11 +643,11 @@
     "start": "2026-12-25T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 8,
-    "modified": "20261217T032737Z"
+    "sequence": 9,
+    "modified": "20261223T152638Z"
   },
   "13b63cdaa1fb9fb9206d2268b1a70b4e@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -682,11 +656,11 @@
     "start": "2026-12-25T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/4c245a4f-a041-41ad-9c84-59aafbb7dd23#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "7421a10964672a9737cf465721fa9a68@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -695,11 +669,11 @@
     "start": "2026-12-25T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/1ad104fc-6547-47f4-8a6e-8d11d59f04de#theater-init",
     "status": "CONFIRMED",
-    "sequence": 8,
-    "modified": "20261217T032737Z"
+    "sequence": 9,
+    "modified": "20261223T152638Z"
   },
   "3ca7b059546f9a93afc678cbd3b224c2@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -708,11 +682,11 @@
     "start": "2026-12-25T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/9890263d-8259-4ea5-9a72-b930947f16fc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c6a7dae80e850074fbf21a0c8da1309c@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -721,11 +695,11 @@
     "start": "2026-12-25T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/e38fcab8-06f8-4436-929c-5d8c195cc695#theater-init",
     "status": "CONFIRMED",
-    "sequence": 8,
-    "modified": "20261217T032737Z"
+    "sequence": 9,
+    "modified": "20261223T152638Z"
   },
   "6473421c15b3ca2049c82e8b1f5a4950@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -734,11 +708,11 @@
     "start": "2026-12-25T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/952011e5-ea68-4f85-b671-6163a75c2e84#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "91c0490b481da68691159ae4b0e5a9f5@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -747,11 +721,11 @@
     "start": "2026-12-25T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init",
     "status": "CONFIRMED",
-    "sequence": 8,
-    "modified": "20261217T032737Z"
+    "sequence": 9,
+    "modified": "20261223T152638Z"
   },
   "b8ca2d326b47c7dce055f552b43fb458@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -760,11 +734,11 @@
     "start": "2026-12-26T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/5ed51186-3d1f-4601-8397-a122e44c692d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 3,
-    "modified": "20261217T032737Z"
+    "sequence": 4,
+    "modified": "20261223T152638Z"
   },
   "c5407f479c51086021e31bf6999eddcf@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -773,11 +747,11 @@
     "start": "2026-12-26T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/4b385166-17be-4f20-9960-d0dea029f4df#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "a66e5afa9962da4899741b1b1edb7ee9@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -786,11 +760,11 @@
     "start": "2026-12-26T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/1d733b99-4c32-4e96-8652-d429962e5ebc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 3,
-    "modified": "20261217T032737Z"
+    "sequence": 4,
+    "modified": "20261223T152638Z"
   },
   "8ac3ca34b140e123f18044ad396545f9@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -799,11 +773,11 @@
     "start": "2026-12-26T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/984b1a49-fbdc-4a31-bfbf-239f33bdc3aa#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "9fcf0e8df428bf33473d8f1f472db59a@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -812,11 +786,11 @@
     "start": "2026-12-26T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/a8f7060d-d67d-4b32-8da6-1d0d37a83309#theater-init",
     "status": "CONFIRMED",
-    "sequence": 3,
-    "modified": "20261217T032737Z"
+    "sequence": 4,
+    "modified": "20261223T152638Z"
   },
   "b1e8615d87c06f20684156944509dc06@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -825,11 +799,11 @@
     "start": "2026-12-26T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/9a608d16-8894-4f2a-b66b-c66b9dbda976#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "88fb07a264b15e108a79c4dc8ef476c5@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -838,11 +812,11 @@
     "start": "2026-12-26T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/1cd6d493-af93-4fc9-bd5e-408691ea17c0#theater-init",
     "status": "CONFIRMED",
-    "sequence": 3,
-    "modified": "20261217T032737Z"
+    "sequence": 4,
+    "modified": "20261223T152638Z"
   },
   "5e17f09e476e37189332c8462dd0bac0@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -851,11 +825,11 @@
     "start": "2026-12-27T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/6812065e-9fda-442c-9b1a-88fb49cd9198#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "9a74f9572b0274878183c4df1b1b349a@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -864,11 +838,11 @@
     "start": "2026-12-27T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/38065708-54d8-4b51-a165-fd02648927e1#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "b556f8964c127eb0e9ff876c2ce81a9f@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -877,11 +851,11 @@
     "start": "2026-12-27T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/3bff9436-a9ec-427f-a622-904c399a1695#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "f5e6d942c24c97875e41668994dc93c4@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -890,11 +864,11 @@
     "start": "2026-12-27T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/35fc73df-b0e0-45e0-a8e5-0d9509faf7e3#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "be5b199ea9bcd915e9a9a7bfd9e3eaa1@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -903,11 +877,11 @@
     "start": "2026-12-27T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/5f9593ba-bf76-4887-96a2-f45321e4fb1e#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "485dc9b468c7c853291b4bdd3f9973c4@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -916,11 +890,11 @@
     "start": "2026-12-27T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/5a0edfce-ec13-402d-ad21-02ac6f9c952a#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c978a00f107e094f2df9f0cb92e032e0@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -929,11 +903,11 @@
     "start": "2026-12-27T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/fd87c37d-a725-4891-b809-80e7927be50b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c9bb6dc5b772a906d766c2869b42a94b@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -942,11 +916,11 @@
     "start": "2026-12-28T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/caaea035-c3f9-4237-8567-a1d7e3c9b429#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "5eb890f73da2fa53588a7c0ad1fdf0e7@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -955,11 +929,11 @@
     "start": "2026-12-28T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/3291149e-d55a-4606-a371-ebf2c98b7799#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c79a05fb52297351da3f3b4d459b7142@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -968,11 +942,11 @@
     "start": "2026-12-28T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/7d354c44-4f05-47f8-b010-f283360f7929#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "8203f8c6611195e1b3e11e4062ba8d33@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -981,11 +955,11 @@
     "start": "2026-12-28T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/11644c05-b987-43f8-bd49-d0f27d458e1a#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "04edd55735465d123e3e6ad4770cb44b@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -994,11 +968,11 @@
     "start": "2026-12-28T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/295d7c27-b08d-4b25-bff4-635967686ca0#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "4d64c4c52b8abe47e93abf51064e2dea@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1007,11 +981,11 @@
     "start": "2026-12-28T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/3e6df32d-6260-41c3-8a04-e9b4d483d04d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "2024e337aa95e76a012d58df2ce54a11@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1020,11 +994,11 @@
     "start": "2026-12-28T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/f24797e3-5f23-45ed-b05b-fbfd3e10fe89#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "05d795e556c97bde8bf98acae97358c5@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1033,11 +1007,11 @@
     "start": "2026-12-29T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/e32fdba9-8a6b-4cd1-99b4-782388418ac6#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "4e7cb519d8e5f7f6fb59603c724bda12@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1046,11 +1020,11 @@
     "start": "2026-12-29T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/57c579cb-7bcb-4c2b-a325-1a54437fd84b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "74f7c7b7991e1b7b2f5b796203d194e3@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1059,11 +1033,11 @@
     "start": "2026-12-29T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/63e55782-a631-4099-95af-f88bea3be1de#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "2e21db2b8c22e6637c83f3717da4ef78@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1072,11 +1046,11 @@
     "start": "2026-12-29T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/87b8e630-5333-42e0-9df2-f07268579794#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "f1d4831dddae106491e01930d769ceed@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1085,11 +1059,11 @@
     "start": "2026-12-29T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/5dee9054-eb27-4e6c-8bbc-25c950d9802a#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "5acbde81bda7c2fa76c8619bbd8ca8ab@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1098,11 +1072,11 @@
     "start": "2026-12-29T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/77061698-9244-4bf5-8d6d-261c81843275#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "d570c6ec93ee97d9a33b8094a929609a@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1111,11 +1085,11 @@
     "start": "2026-12-29T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/c95c5f32-612d-4f9b-ba59-bb637d10bdfa#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "d1d731880738c22c52ed31ad54ec0c0b@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1124,11 +1098,11 @@
     "start": "2026-12-30T16:00:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/2d15905c-adfe-43ef-8568-49a1cad07594#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "e95a0979a123cddbab45a40bbf81e863@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1137,11 +1111,11 @@
     "start": "2026-12-30T17:00:00",
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/8ea336b5-7ad3-43ea-be59-529fab0fabfc#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "65ecb556b15475a4255a12dbda730467@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1150,11 +1124,11 @@
     "start": "2026-12-30T18:10:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/ee0753af-c01b-46f3-8531-e447df3b1a5f#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "a6d97683b0b7fdaafaf896b8b00077f6@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1163,11 +1137,11 @@
     "start": "2026-12-30T20:00:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/e260a1c0-0a58-443d-9270-4046fd1668f9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "29130493b736591383a0f6445e4f72bd@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1176,11 +1150,11 @@
     "start": "2026-12-30T20:20:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/bd74719a-3f77-444b-bd63-45c1b4d36b2d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "9811ccb544fc9821c3e0031f5cc21934@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1189,11 +1163,11 @@
     "start": "2026-12-30T22:15:00",
     "room": "Sala 3",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/77514f38-53ed-438b-ade8-0cdafef6ad6c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "b4173720908a5769ceff22b8d79b6ceb@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1202,11 +1176,11 @@
     "start": "2026-12-30T22:30:00",
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://zumpano.andromeda.18tickets.it/film/99023/7cd201d8-18e5-4b79-b113-acbb2a9ac6aa#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "ecdb79e5ba1e2568c855cba1f58fb9bd@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1215,11 +1189,11 @@
     "start": "2026-12-25T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/da19b92d-ac0e-4134-b30e-6c1675c177f9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "cddcdb0138212ecd8036f0cfcd675efa@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1228,11 +1202,11 @@
     "start": "2026-12-26T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/b4c2f772-63fe-4f44-9910-bfb4bd254187#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "60813da9eb8362c4b6fb713f82ed1c03@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1241,11 +1215,11 @@
     "start": "2026-12-27T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/6f42a7c3-486e-4afa-85d6-394535999be8#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "df8c47b32e832238a95bfa0d3e3cb9eb@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1254,11 +1228,11 @@
     "start": "2026-12-28T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/a39ae3ba-58d3-4223-a161-424ff408a82c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "896c5304d2d952e4b926a8f8feba1d92@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1267,11 +1241,11 @@
     "start": "2026-12-29T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/4d182b57-eb2a-4024-9ca7-a8b3f801e38d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "a611e8c388ac6cb5f51e1e6d2c71e70d@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1280,11 +1254,11 @@
     "start": "2026-12-30T19:30:00",
     "room": "Sala 1",
     "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/58ec04b6-9638-4c7d-945c-f080facd733b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "23455a07f80175e637c2ebaf9cc1d0eb@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1293,11 +1267,11 @@
     "start": "2026-12-25T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/9f7b641e-76f2-4102-ac8a-9b730450fd6d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c34261ecd43a19035d10d3ccd7ab63b2@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1306,11 +1280,11 @@
     "start": "2026-12-25T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/e4f70285-d902-41a5-8155-7ab03649e58f#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "2801d63b6269ef39a9de25d179c7a4c1@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1319,11 +1293,11 @@
     "start": "2026-12-26T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/c038ea13-a1ce-4684-9131-02b8b9c04559#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "7c235cd6f3977736c733f76eadef804a@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1332,11 +1306,11 @@
     "start": "2026-12-26T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/481f61e9-aa75-4933-80f7-62eab3930ebf#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "3137b8179ff3aed00dade27a19620701@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1345,11 +1319,11 @@
     "start": "2026-12-27T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/b7eab044-b115-4e47-b449-26545d5359bd#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "931dcc869f39dd0c16f51a68f27479f9@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1358,11 +1332,11 @@
     "start": "2026-12-27T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/1d1b4dc7-7123-4093-a2bf-7e3ce9eb9bcf#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "4cbde2f539da830285b5523821e1a765@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1371,11 +1345,11 @@
     "start": "2026-12-28T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/7eea7602-8e1b-462b-914c-e5ad5ba8a418#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "73b6c94de98271e566234ca5aad432c0@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1384,11 +1358,11 @@
     "start": "2026-12-28T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/77785b2b-9181-4bb0-b29b-cabe1dd3eabb#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "ab0f02c9150a8a272075ced99cfd5e03@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1397,11 +1371,11 @@
     "start": "2026-12-29T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/a8383ec5-74d5-44fc-b0a6-b42587463026#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "e74df194fe4c6951cf1e8ab7d2b6e0c3@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1410,11 +1384,11 @@
     "start": "2026-12-29T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/d79e393a-5353-4afd-a26b-87a284b82958#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "85b19f2fdb46dd082bd73c93f7ab83e4@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1423,11 +1397,11 @@
     "start": "2026-12-30T20:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/f46215b8-0ebe-4ad7-96e1-33244c16e0a9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "e0ba4f7f0a88c13d687ab8224a8cc8e4@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1436,11 +1410,11 @@
     "start": "2026-12-30T22:00:00",
     "room": "Sala 1",
     "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://unical.cosenzacinema.18tickets.it/film/121246/08998000-58c4-417c-a1b0-604f3bc2e2ea#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c49ec35709029f0be130a7104694ea63@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1449,11 +1423,11 @@
     "start": "2026-12-25T16:00:00",
     "room": "Sala Garden",
     "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "cb2be268d715eb33df89cad524996a4e@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1462,11 +1436,11 @@
     "start": "2026-12-25T18:10:00",
     "room": "Sala Garden",
     "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "c431d3336d35a5e28cdaec6405d0a76c@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1475,11 +1449,11 @@
     "start": "2026-12-25T20:20:00",
     "room": "Sala Garden",
     "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "776006bc4525c8688afc5c8a605568a1@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -1488,24 +1462,11 @@
     "start": "2026-12-25T22:30:00",
     "room": "Sala Garden",
     "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 90,
+    "minutes": 105,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "4688b290c78dd717ea665d995e2ad392@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T15:45:00",
-    "room": "Sala 5",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/60c60fbb-88a7-4057-8b86-6ffe8d68bd72#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 6,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "683f8245151e7b39172188bdc7f6c42f@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1515,10 +1476,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/7d932386-e680-426c-b2d1-842073261d4c#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/7d932386-e680-426c-b2d1-842073261d4c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261222T211424Z"
+    "sequence": 5,
+    "modified": "20261223T152638Z"
   },
   "7112997d907d6229c33ee882efa069db@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1528,10 +1489,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/1309f5fe-51cb-4750-8028-28580c1ce15b#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/1309f5fe-51cb-4750-8028-28580c1ce15b#theater-init",
     "status": "CONFIRMED",
-    "sequence": 6,
-    "modified": "20261222T211424Z"
+    "sequence": 7,
+    "modified": "20261223T152638Z"
   },
   "13d6cfe8441235b8948af534640a7b86@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1541,10 +1502,10 @@
     "room": "Sala 1",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/047587f1-2e9d-4c48-a6cb-596acb73b5f9#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/047587f1-2e9d-4c48-a6cb-596acb73b5f9#theater-init",
     "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261222T211424Z"
+    "sequence": 3,
+    "modified": "20261223T152638Z"
   },
   "7c14c0bfb1957027a30b8190487bd4d9@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1554,10 +1515,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/30282ec4-f834-4b62-b6a7-fb1a0f057500#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/30282ec4-f834-4b62-b6a7-fb1a0f057500#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "18a10fa8dd86d7559e3f5264d1a7ae1d@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1567,10 +1528,10 @@
     "room": "Sala 2",
     "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
     "minutes": 140,
-    "url": "https://zumpano.andromeda.18tickets.it/film/99650/f0b5fcac-84b8-47cd-8839-99cab9a53602#theater-init",
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/f0b5fcac-84b8-47cd-8839-99cab9a53602#theater-init",
     "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "8a922921f64ba51e32eb75b220eb7da8@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -1870,19 +1831,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261223T033231Z"
-  },
-  "925ef7bfb03eb1758036af2600de8722@fuori-programma-cosenza": {
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T16:00:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 136,
-    "url": "https://zumpano.andromeda.18tickets.it/film/98759/37fb9bcc-68f4-47b2-bdf1-1942fe9663b0#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 6,
-    "modified": "20261220T163946Z"
   },
   "a7d496a6f06a6d3a5959fce8d7e43dac@fuori-programma-cosenza": {
     "title": "NELLA GIOIA E NEL DOLORE",
@@ -2208,32 +2156,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261222T211424Z"
-  },
-  "10b92a9cf45b37a748dd1b4a7c1642a7@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T16:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261218T023843Z"
-  },
-  "98f350797df9b5c48559381e2b469ef3@fuori-programma-cosenza": {
-    "title": "SUCCEDERA' QUESTA NOTTE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-24T16:15:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 105,
-    "url": "https://zumpano.andromeda.18tickets.it/film/95624/8e52a906-45f8-4fbd-bcfe-2deffb36a8f9#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
   },
   "bdd4ece9254f965e2477e67d102b15c0@fuori-programma-cosenza": {
     "title": "JUMANJI: OPEN WORD",
@@ -2971,10 +2893,88 @@
     "room": "Sala A",
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 0,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26963",
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 3,
+    "modified": "20261223T152638Z"
+  },
+  "d5787cbf87fc5df10428932ab1d41ec2@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T15:45:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/39068e98-aff1-4068-b50a-03d6a33687f4#theater-init",
     "status": "CONFIRMED",
     "sequence": 2,
-    "modified": "20261221T112752Z"
+    "modified": "20261220T163946Z"
+  },
+  "b059c1d93dc7cfe5ffa927b227e02a66@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T16:00:00",
+    "room": "Sala 1",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/2d107e0f-5709-4511-959c-81f66ace1f18#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "4688b290c78dd717ea665d995e2ad392@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T15:45:00",
+    "room": "Sala 5",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 140,
+    "url": "https://zumpano.andromeda.18tickets.it/film/99650/60c60fbb-88a7-4057-8b86-6ffe8d68bd72#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 6,
+    "modified": "20261222T211424Z"
+  },
+  "925ef7bfb03eb1758036af2600de8722@fuori-programma-cosenza": {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T16:00:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 136,
+    "url": "https://zumpano.andromeda.18tickets.it/film/98759/37fb9bcc-68f4-47b2-bdf1-1942fe9663b0#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 6,
+    "modified": "20261220T163946Z"
+  },
+  "10b92a9cf45b37a748dd1b4a7c1642a7@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T16:00:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/368cf76d-0292-4c09-82d7-9cf6f29857fd#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261218T023843Z"
+  },
+  "98f350797df9b5c48559381e2b469ef3@fuori-programma-cosenza": {
+    "title": "SUCCEDERA' QUESTA NOTTE",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-24T16:15:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 105,
+    "url": "https://zumpano.andromeda.18tickets.it/film/95624/8e52a906-45f8-4fbd-bcfe-2deffb36a8f9#theater-init",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261223T152638Z"
   },
   "7c1abf47d2e984a23ca16cd812e337bb@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
