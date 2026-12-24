@@ -122,7 +122,8 @@
     "now|unical|jumanji open word": "2026-12-22T21:24:31.787Z",
     "now|andromeda-river|salute": "2026-12-22T21:24:31.787Z",
     "now|citrigno|salute": "2026-12-22T21:24:31.787Z",
-    "now|garden|salute": "2026-12-22T21:24:31.787Z"
+    "now|garden|salute": "2026-12-22T21:24:31.787Z",
+    "now|andromeda-river|jumanji open world": "2026-12-24T03:37:59.949Z"
   },
   "pending": [],
   "events": [
@@ -741,6 +742,26 @@
       "key": "now|unical|jumanji open word",
       "since": "2026-12-22T21:24:31.787Z",
       "at": "2026-12-23T03:33:16.771Z"
+    },
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Jumanji: Open World",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/jumanji-open-world-2026",
+      "detail": {
+        "from": "2026-12-25",
+        "days": 6,
+        "genres": [
+          "Avventura",
+          "Commedia",
+          "Fantasy"
+        ],
+        "duration": "2h 06m"
+      },
+      "key": "now|andromeda-river|jumanji open world",
+      "since": "2026-12-24T03:37:59.949Z",
+      "at": "2026-12-24T03:37:59.956Z"
     }
   ]
 }
