@@ -2,12 +2,12 @@
   "version": 1,
   "seeded": true,
   "seen": {
-    "now|andromeda-river|avengers doomsday": "2026-12-17T14:49:24.620Z",
-    "now|citrigno|avengers doomsday": "2026-12-17T14:49:24.620Z",
-    "now|garden|avengers doomsday": "2026-12-17T14:49:24.620Z",
+    "now|andromeda-river|avengers doomsday": "2026-12-24T21:00:05.242Z",
+    "now|citrigno|avengers doomsday": "2026-12-24T21:00:05.242Z",
+    "now|garden|avengers doomsday": "2026-12-24T21:00:05.242Z",
     "now|andromeda-river|spider man brand new day": "2026-12-10T09:38:04.691Z",
     "now|garden|spider man brand new day": "2026-12-10T09:38:04.691Z",
-    "now|andromeda-river|bentornati al sud": "2026-12-17T14:49:24.620Z",
+    "now|andromeda-river|bentornati al sud": "2026-12-24T21:00:05.242Z",
     "now|andromeda-river|ti presento i fotter": "2026-12-10T09:38:04.691Z",
     "now|andromeda-river|shrek 25 anniversario": "2026-12-10T09:38:04.691Z",
     "now|andromeda-river|il re dei re la piu grande storia mai raccontata": "2026-12-10T09:38:04.691Z",
@@ -26,8 +26,8 @@
     "now|andromeda-river|dune": "2026-12-10T09:38:04.691Z",
     "now|andromeda-river|buddy": "2026-12-10T09:38:04.691Z",
     "now|andromeda-river|dune parte due": "2026-12-10T09:38:04.691Z",
-    "now|andromeda-river|dune parte tre": "2026-12-17T14:49:24.620Z",
-    "now|unical|dune parte tre": "2026-12-17T14:49:24.620Z",
+    "now|andromeda-river|dune parte tre": "2026-12-24T21:00:05.242Z",
+    "now|unical|dune parte tre": "2026-12-24T21:00:05.242Z",
     "now|cinema-teatro-italia|minotaur nel labirinto del potere": "2026-12-10T09:38:04.691Z",
     "now|unical|i swear e piu forte di me": "2026-12-17T14:49:24.620Z",
     "now|unical|il mio nemico immaginario": "2026-12-10T09:38:04.691Z",
@@ -44,7 +44,7 @@
     "soon|andromeda-river|l ultimo tiziano": "2026-12-10T09:38:04.691Z",
     "soon|andromeda-river|avengers doomsday": "2026-12-10T09:38:04.691Z",
     "soon|andromeda-river|nella gioia e nel dolore": "2026-12-10T09:38:04.691Z",
-    "soon|andromeda-river|bentornati al sud": "2026-12-17T14:49:24.620Z",
+    "soon|andromeda-river|bentornati al sud": "2026-12-24T21:00:05.242Z",
     "soon|citrigno|avengers doomsday": "2026-12-10T09:38:04.691Z",
     "soon|citrigno|dune parte tre": "2026-12-10T09:38:04.691Z",
     "soon|cinema-teatro-italia|avengers doomsday": "2026-12-10T09:38:04.691Z",
@@ -123,7 +123,8 @@
     "now|andromeda-river|salute": "2026-12-22T21:24:31.787Z",
     "now|citrigno|salute": "2026-12-22T21:24:31.787Z",
     "now|garden|salute": "2026-12-22T21:24:31.787Z",
-    "now|andromeda-river|jumanji open world": "2026-12-24T03:37:59.949Z"
+    "now|andromeda-river|jumanji open world": "2026-12-24T03:37:59.949Z",
+    "soon|andromeda-river|scherzetto": "2026-12-24T21:00:05.242Z"
   },
   "pending": [],
   "events": [
@@ -762,6 +763,20 @@
       "key": "now|andromeda-river|jumanji open world",
       "since": "2026-12-24T03:37:59.949Z",
       "at": "2026-12-24T03:37:59.956Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Scherzetto",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/102818/standard_3b2245f2-5245-419e-be5d-abd367504046.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-06",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|scherzetto",
+      "since": "2026-12-24T21:00:05.242Z",
+      "at": "2026-12-24T21:00:05.246Z"
     }
   ]
 }
