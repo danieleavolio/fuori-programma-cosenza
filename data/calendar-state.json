@@ -246,84 +246,6 @@
     "sequence": 0,
     "modified": "20261222T211424Z"
   },
-  "1ab8783ec8d43c299d6d64f2151a59a6@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T18:15:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/80bd9b46-bd2f-49ee-9395-28526aeaa43d#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "724d4a3de341523b8f5320fe8b7c77f5@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T18:30:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/db7e3eba-c0bf-4c9c-95c8-03effeac9fec#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "2bafa9d22d42fd067db5974cfa349209@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T18:45:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/96053ee4-6fdb-4de5-9e22-908a5a0958bf#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "277896c93d982c241cae6ae65c74b2c6@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T21:30:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/57172d1b-db45-4201-89f3-43afc3458541#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "c355c4627d87fd36f99f75459e2069eb@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T21:30:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/499757b3-2ff6-4e6a-aebc-ec052b6d6667#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
-  "b996222e1626f52b723275036126b964@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-23T21:45:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/63a93a4f-690f-4c9a-bf1b-ea3f7503b410#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261220T163946Z"
-  },
   "e4173fcc60873cbcf28a1cfba9e2748c@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "citrigno",
@@ -479,97 +401,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261222T211424Z"
-  },
-  "8ccbfdecfdc6a402aa4e78bb38b86afc@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-23T18:00:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 160,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/f562ed1a-66a5-4ea8-a7cf-ed8a1549a753#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261212T233725Z"
-  },
-  "59561a8b15202bc6b5a3110c44b979a5@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-23T21:00:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 160,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/c6815f5e-ec7a-4781-ac44-bc6185b41db3#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261212T233725Z"
-  },
-  "930c32d0f01929124483293fd984b45e@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T16:00:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 160,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "e298686cd684366365de5f246fb593ad@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T17:45:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 160,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "d96b3834a8ac94f8a420b96a50c57903@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T18:45:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 160,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "825e00f72a84301e2f85291fdfbe3b50@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T20:45:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 160,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "a18e40c43aaec8e9704fa8e625dfc071@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T21:30:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 160,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
   },
   "f90767b76d2d9b4a9eda4510d1fcb613@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
@@ -1767,58 +1598,6 @@
     "sequence": 0,
     "modified": "20261221T204246Z"
   },
-  "51de6341cbe41cf6cfd36b322c53b1bf@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-23T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 140,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/120388/50d3dd70-fb00-4115-9081-9404156f9390#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261220T230021Z"
-  },
-  "57083f124bffe51f2d174e1c9cbf1ef9@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T15:50:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "a3c4074a3606e5142327b8d557f11562@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T18:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
-  "ccfb01cc1d12621c037c52622da4a7c2@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-23T21:30:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261218T231723Z"
-  },
   "703d79a87f0a8757a7da195c96ee8f98@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
     "venueId": "garden",
@@ -1831,32 +1610,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261222T211424Z"
-  },
-  "92ecb0df568050fe2e146b2769ea9e17@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-26T15:50:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27414",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
-  },
-  "35741c9640f767f9ddd649373b5a1e72@fuori-programma-cosenza": {
-    "title": "DUNE - PARTE TRE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-27T15:50:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 140,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27414",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261223T033231Z"
   },
   "4ba36914b0ce1b21c3a80e20888d9abe@fuori-programma-cosenza": {
     "title": "NELLA GIOIA E NEL DOLORE",
@@ -1974,19 +1727,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261223T210109Z"
-  },
-  "2fd3a4fbd4792b69b3dc01ebde893919@fuori-programma-cosenza": {
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "venueId": "cinema-teatro-italia",
-    "venue": "Cinema Teatro Italia A. Tieri",
-    "start": "2026-12-23T21:45:00",
-    "room": "",
-    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
-    "minutes": 136,
-    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/d380178e-35eb-450b-864e-90fc0774754f#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261219T224319Z"
   },
   "c46963868b872324bf73581a531e5195@fuori-programma-cosenza": {
     "title": "NELLA GIOIA E NEL DOLORE",
@@ -2183,8 +1923,8 @@
     "sequence": 0,
     "modified": "20261222T211424Z"
   },
-  "bdd4ece9254f965e2477e67d102b15c0@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "4e36cbcb3cea5096f8927b52dc4e25df@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-25T16:15:00",
@@ -2193,11 +1933,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/2a385986-5976-446a-ad27-becbac2ebc9c#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "35295df7b108ea812a58b9d7f2cfbc97@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "e02b6eb71c8790e26382536ee9d31f8c@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-26T16:15:00",
@@ -2206,11 +1946,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/be1629d4-7f23-4e35-80cc-ead64221de80#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "a027e77dc6561b20bc41df184efc8fa5@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "1fdb7d7714eed03a1ee40d54d7879471@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-27T16:15:00",
@@ -2219,11 +1959,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/17ec3a91-fb08-4529-ae31-1ebde6627f74#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "ef6fecb81898b2d42c65a241cafd9b1c@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "42a7c0da3b6b9957970441ce3fe01102@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-27T21:45:00",
@@ -2233,10 +1973,10 @@
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/8c6d4339-0908-470e-ab50-448e41280c0b#theater-init",
     "status": "CONFIRMED",
     "sequence": 0,
-    "modified": "20261223T210109Z"
+    "modified": "20261224T033728Z"
   },
-  "bef3211d7759f370602a7e425288e6da@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "3108af76cd990aaa68cfa69b45f7fa74@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-28T16:15:00",
@@ -2245,11 +1985,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/b6d12773-ee6e-4c94-abce-710a7324121a#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "f3d8d1a71bfc194e3a19fb8a46f9598d@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "12973d41721c69d963b46e6757521a85@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-28T21:45:00",
@@ -2259,10 +1999,10 @@
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init",
     "status": "CONFIRMED",
     "sequence": 0,
-    "modified": "20261223T210109Z"
+    "modified": "20261224T033728Z"
   },
-  "3b1b98e36306e8b32f2d9e260a9281fe@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "0161d5c7215f4c375c32a37a26513d2c@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-29T16:15:00",
@@ -2271,11 +2011,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/43f09635-9d1e-4f02-96a5-11994f77b79d#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "e4d0370a3b3cb13a0a44a4bbcd674dd6@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "ab284486f74905066116aea483182f79@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-29T21:45:00",
@@ -2285,10 +2025,10 @@
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init",
     "status": "CONFIRMED",
     "sequence": 0,
-    "modified": "20261223T210109Z"
+    "modified": "20261224T033728Z"
   },
-  "74ec4997f39e67dda959748a3da62c3a@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "e65190d1d6d6861cf310cb016501f59d@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-30T16:15:00",
@@ -2297,11 +2037,11 @@
     "minutes": 126,
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init",
     "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261223T033231Z"
+    "sequence": 0,
+    "modified": "20261224T033728Z"
   },
-  "a0b8d640521f7ad7b0b1e8ea802d3948@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORD",
+  "72ffd2c2490b88842217d330272935a3@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
     "venueId": "andromeda-river",
     "venue": "Andromeda River",
     "start": "2026-12-30T21:45:00",
@@ -2311,7 +2051,85 @@
     "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init",
     "status": "CONFIRMED",
     "sequence": 0,
-    "modified": "20261223T210109Z"
+    "modified": "20261224T033728Z"
+  },
+  "38552ba36f9321df3da8ddcf9caa45c5@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-25T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/484c0ad2-091d-4fce-8371-386c730c1b16#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "e4cd7856da08a6782d337b78dafe2b7a@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-26T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/351a4ae2-3fea-48f3-bf72-cc0aa0f40dad#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "a464ef881d69fb3add97e4173a7d2ce3@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-27T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/9ed55601-7b16-498f-ba01-7b4cd2482a83#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "033861457d79f1ea537d534ce9ae483f@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-28T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7647380b-491e-431f-9e86-4e9e8ecbe345#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "fbed1645f0499843782fe7d9e3655dc6@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-29T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fb54a7d7-3e72-4e22-829d-65e191b0a28e#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "96d9ab8d0001287695cfcb336dff7dcd@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORLD",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-30T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 126,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "376b4fa3bbe42db1cff079442fe2ec84@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2898,6 +2716,396 @@
     "sequence": 0,
     "modified": "20261222T211424Z"
   },
+  "1ab8783ec8d43c299d6d64f2151a59a6@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T18:15:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/80bd9b46-bd2f-49ee-9395-28526aeaa43d#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "724d4a3de341523b8f5320fe8b7c77f5@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T18:30:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/db7e3eba-c0bf-4c9c-95c8-03effeac9fec#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "2bafa9d22d42fd067db5974cfa349209@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T18:45:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/96053ee4-6fdb-4de5-9e22-908a5a0958bf#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "277896c93d982c241cae6ae65c74b2c6@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T21:30:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/57172d1b-db45-4201-89f3-43afc3458541#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "c355c4627d87fd36f99f75459e2069eb@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T21:30:00",
+    "room": "Sala 3",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/499757b3-2ff6-4e6a-aebc-ec052b6d6667#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "b996222e1626f52b723275036126b964@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-23T21:45:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/63a93a4f-690f-4c9a-bf1b-ea3f7503b410#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 2,
+    "modified": "20261220T163946Z"
+  },
+  "8ccbfdecfdc6a402aa4e78bb38b86afc@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "citrigno",
+    "venue": "Citrigno",
+    "start": "2026-12-23T18:00:00",
+    "room": "Sala 1",
+    "location": "Via Adige 13, Cosenza (CS)",
+    "minutes": 160,
+    "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/f562ed1a-66a5-4ea8-a7cf-ed8a1549a753#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261212T233725Z"
+  },
+  "59561a8b15202bc6b5a3110c44b979a5@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "citrigno",
+    "venue": "Citrigno",
+    "start": "2026-12-23T21:00:00",
+    "room": "Sala 1",
+    "location": "Via Adige 13, Cosenza (CS)",
+    "minutes": 160,
+    "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/c6815f5e-ec7a-4781-ac44-bc6185b41db3#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261212T233725Z"
+  },
+  "930c32d0f01929124483293fd984b45e@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T16:00:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "e298686cd684366365de5f246fb593ad@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T17:45:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "d96b3834a8ac94f8a420b96a50c57903@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T18:45:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "825e00f72a84301e2f85291fdfbe3b50@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T20:45:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "a18e40c43aaec8e9704fa8e625dfc071@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T21:30:00",
+    "room": "Sala Garden",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "51de6341cbe41cf6cfd36b322c53b1bf@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "unical",
+    "venue": "Unical Cinema",
+    "start": "2026-12-23T17:30:00",
+    "room": "Sala 1",
+    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
+    "minutes": 140,
+    "url": "https://unical.cosenzacinema.18tickets.it/film/120388/50d3dd70-fb00-4115-9081-9404156f9390#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261220T230021Z"
+  },
+  "57083f124bffe51f2d174e1c9cbf1ef9@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T15:50:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "a3c4074a3606e5142327b8d557f11562@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T18:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "ccfb01cc1d12621c037c52622da4a7c2@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-23T21:30:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27447",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261218T231723Z"
+  },
+  "92ecb0df568050fe2e146b2769ea9e17@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-26T15:50:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27414",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "35741c9640f767f9ddd649373b5a1e72@fuori-programma-cosenza": {
+    "title": "DUNE - PARTE TRE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2026-12-27T15:50:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 140,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27414",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "2fd3a4fbd4792b69b3dc01ebde893919@fuori-programma-cosenza": {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "venueId": "cinema-teatro-italia",
+    "venue": "Cinema Teatro Italia A. Tieri",
+    "start": "2026-12-23T21:45:00",
+    "room": "",
+    "location": "Piazza Giovanni Amendola, Cosenza (CS)",
+    "minutes": 136,
+    "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/d380178e-35eb-450b-864e-90fc0774754f#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261219T224319Z"
+  },
+  "bdd4ece9254f965e2477e67d102b15c0@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-25T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/2a385986-5976-446a-ad27-becbac2ebc9c#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "35295df7b108ea812a58b9d7f2cfbc97@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-26T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/be1629d4-7f23-4e35-80cc-ead64221de80#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "a027e77dc6561b20bc41df184efc8fa5@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-27T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/17ec3a91-fb08-4529-ae31-1ebde6627f74#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "ef6fecb81898b2d42c65a241cafd9b1c@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-27T21:45:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/8c6d4339-0908-470e-ab50-448e41280c0b#theater-init",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "bef3211d7759f370602a7e425288e6da@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-28T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/b6d12773-ee6e-4c94-abce-710a7324121a#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "f3d8d1a71bfc194e3a19fb8a46f9598d@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-28T21:45:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "3b1b98e36306e8b32f2d9e260a9281fe@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-29T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/43f09635-9d1e-4f02-96a5-11994f77b79d#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "e4d0370a3b3cb13a0a44a4bbcd674dd6@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-29T21:45:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
+  "74ec4997f39e67dda959748a3da62c3a@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-30T16:15:00",
+    "room": "Sala 4",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init",
+    "status": "CANCELLED",
+    "sequence": 2,
+    "modified": "20261224T033728Z"
+  },
+  "a0b8d640521f7ad7b0b1e8ea802d3948@fuori-programma-cosenza": {
+    "title": "JUMANJI: OPEN WORD",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-30T21:45:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 126,
+    "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init",
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
+  },
   "5eb53dd83a89d2090ffd3801ab61b3aa@fuori-programma-cosenza": {
     "title": "SALUTE!",
     "venueId": "garden",
@@ -2907,9 +3115,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "ffecde70b418914051cbb7ba800bd6cb@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2920,9 +3128,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "1cfb96f6d2f3865b52941eb35e25b683@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2933,9 +3141,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261222T211424Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "298e43f21aaa11b0a9c6a173b5393fd2@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2946,9 +3154,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261223T033231Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "19ae3d212de45e60e7a7370f7be7ed07@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2959,9 +3167,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261223T033231Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "7533508bfa8a8e8511f1203317e1f684@fuori-programma-cosenza": {
     "title": "SALUTE!",
@@ -2972,87 +3180,9 @@
     "location": "Via Torino 8/20, Rende (CS)",
     "minutes": 96,
     "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261223T033231Z"
-  },
-  "38552ba36f9321df3da8ddcf9caa45c5@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-25T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/484c0ad2-091d-4fce-8371-386c730c1b16#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
-  "e4cd7856da08a6782d337b78dafe2b7a@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-26T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/351a4ae2-3fea-48f3-bf72-cc0aa0f40dad#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
-  "a464ef881d69fb3add97e4173a7d2ce3@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-27T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/9ed55601-7b16-498f-ba01-7b4cd2482a83#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
-  "033861457d79f1ea537d534ce9ae483f@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-28T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7647380b-491e-431f-9e86-4e9e8ecbe345#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
-  "fbed1645f0499843782fe7d9e3655dc6@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-29T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fb54a7d7-3e72-4e22-829d-65e191b0a28e#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
-  "96d9ab8d0001287695cfcb336dff7dcd@fuori-programma-cosenza": {
-    "title": "JUMANJI: OPEN WORLD",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-30T17:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 117,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
+    "status": "CANCELLED",
+    "sequence": 1,
+    "modified": "20261224T033728Z"
   },
   "b925d13234f90b8f6a39ca1b38378986@fuori-programma-cosenza": {
     "title": "SE DOMANI NON TORNO",
@@ -18679,19 +18809,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261120T041214Z"
-  },
-  "a51b18867d3d47c0da65a1d482a930b9@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-11-23T22:15:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 118,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/109894/a2031336-130e-4784-97f4-e286f15b544f#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261122T000148Z"
   },
   "a525e02dffb7c4d953bc5d5be2023d39@fuori-programma-cosenza": {
     "title": "IL RUMORE DELLE COSE NUOVE",
