@@ -3,15 +3,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-      "rating": 2.74,
-      "ratingCount": 35,
-      "reviewCount": 11,
-      "criticsRating": 2.35,
+      "rating": 2.76,
+      "ratingCount": 37,
+      "reviewCount": 13,
+      "criticsRating": 2.42,
       "audienceRating": 3.37,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-23T21:00:58.085752+00:00"
+      "checkedAt": "2026-12-25T03:19:42.455363+00:00"
     },
-    "retryAt": "2026-12-24T21:00:58.085752+00:00"
+    "retryAt": "2026-12-26T03:19:42.455363+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -153,15 +153,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-      "rating": 3.27,
-      "ratingCount": 16,
-      "reviewCount": 12,
-      "criticsRating": 3.05,
+      "rating": 3.25,
+      "ratingCount": 19,
+      "reviewCount": 15,
+      "criticsRating": 3.0,
       "audienceRating": 3.25,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-23T21:00:58.085752+00:00"
+      "checkedAt": "2026-12-25T03:19:42.455363+00:00"
     },
-    "retryAt": "2026-12-24T21:00:58.085752+00:00"
+    "retryAt": "2026-12-26T03:19:42.455363+00:00"
   },
   "kontinental25:2025": {
     "data": {
@@ -457,7 +457,7 @@
       "releaseDateIT": "2026-12-25",
       "checkedAt": "2026-12-19T03:29:47.984851+00:00"
     },
-    "retryAt": "2026-12-24T21:00:58.085752+00:00"
+    "retryAt": "2026-12-26T03:19:42.455363+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
@@ -514,15 +514,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-      "rating": 2.41,
-      "ratingCount": 37,
+      "rating": 2.42,
+      "ratingCount": 38,
       "reviewCount": 17,
       "criticsRating": 2.09,
-      "audienceRating": 3.15,
+      "audienceRating": 3.17,
       "releaseDateIT": "2026-12-17",
-      "checkedAt": "2026-12-23T21:00:58.085752+00:00"
+      "checkedAt": "2026-12-25T03:19:42.455363+00:00"
     },
-    "retryAt": "2026-12-24T21:00:58.085752+00:00"
+    "retryAt": "2026-12-26T03:19:42.455363+00:00"
   },
   "idiavolithedevils:1971": {
     "data": {},

@@ -233,19 +233,6 @@
     "sequence": 0,
     "modified": "20261222T211424Z"
   },
-  "7ba7fb2499a3ef740c0f3eca8fe7ffcf@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-24T16:00:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.18tickets.it/film/81401/6a579b7d-f924-4635-b4ee-6e5d91ca5825#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261221T204246Z"
-  },
   "e4173fcc60873cbcf28a1cfba9e2748c@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "citrigno",
@@ -2689,6 +2676,19 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261222T211424Z"
+  },
+  "7ba7fb2499a3ef740c0f3eca8fe7ffcf@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-24T16:00:00",
+    "room": "Sala 2",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.18tickets.it/film/81401/6a579b7d-f924-4635-b4ee-6e5d91ca5825#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20261221T204246Z"
   },
   "13d6cfe8441235b8948af534640a7b86@fuori-programma-cosenza": {
     "title": "DUNE - PARTE TRE",
@@ -18302,71 +18302,6 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261121T010152Z"
-  },
-  "8f1eef4db7c0d9735572762a42de5fc9@fuori-programma-cosenza": {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-24T22:00:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 103,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93974/8133e378-052d-4a09-8221-be1f00e16a8a#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261117T233448Z"
-  },
-  "f4370fba49b418759f05c6efc93294c9@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-24T22:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 118,
-    "url": "https://zumpano.andromeda.18tickets.it/film/88595/16bd801c-42c8-4ef1-a8c2-ea4facd3fd46#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261117T233448Z"
-  },
-  "fde0db8c60e5e59e08f7724551983c9f@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-11-24T22:15:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 118,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/109894/020ee232-5cf6-4a82-84f4-4bd78ccff4dd#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261122T000148Z"
-  },
-  "5993f484a60288a36f791d23e1912f1f@fuori-programma-cosenza": {
-    "title": "UN WEEKEND ARTIFICIALE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-11-24T22:00:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 100,
-    "url": "https://zumpano.andromeda.18tickets.it/film/90344/9f11c27b-3d41-40c0-93d7-44e368fbb23d#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261119T013754Z"
-  },
-  "21cd0f1d4a2e5b6bfe63cbba2bf6e2fe@fuori-programma-cosenza": {
-    "title": "SE DOMANI NON TORNO",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-11-24T22:00:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 106,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26961",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261120T041214Z"
   },
   "7a63a87b7a1555241ad4abcb7d2b5856@fuori-programma-cosenza": {
     "title": "IL RUMORE DELLE COSE NUOVE",
