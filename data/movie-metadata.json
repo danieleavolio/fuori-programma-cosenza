@@ -532,23 +532,25 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
-      "rating": 2.5,
-      "reviewCount": 1,
+      "rating": 2.57,
+      "reviewCount": 4,
+      "criticsRating": 2.63,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-24T03:37:23.912205+00:00"
+      "checkedAt": "2026-12-25T04:09:35.175396+00:00"
     },
-    "retryAt": "2026-12-25T03:37:23.912205+00:00"
+    "retryAt": "2026-12-26T04:09:35.175396+00:00"
   },
   "salute:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/salute/",
-      "rating": 3.0,
-      "reviewCount": 2,
+      "rating": 2.92,
+      "reviewCount": 7,
+      "criticsRating": 2.83,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-24T03:37:23.912205+00:00"
+      "checkedAt": "2026-12-25T04:09:35.175396+00:00"
     },
-    "retryAt": "2026-12-25T03:37:23.912205+00:00"
+    "retryAt": "2026-12-26T04:09:35.175396+00:00"
   },
   "jumanjiopenword:2026": {
     "data": {},
