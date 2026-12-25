@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:09:35.175020+00:00",
+  "updatedAt": "2026-12-25T15:25:12.708669+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -351,6 +351,48 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "15:50",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "15:50",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -642,11 +684,6 @@
         {
           "date": "25/12/2026",
           "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/f58bf1ed-81c3-4965-9437-ee6a3499aa6c#theater-init"
-            },
             {
               "time": "17:00",
               "room": "Sala 2",
@@ -1072,6 +1109,110 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "26/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "27/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -1086,202 +1227,13 @@
     },
     {
       "id": "4",
-      "title": "JUMANJI: OPEN WORLD",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/100772",
-      "duration": "2h 06m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100772",
-        "unical": "https://unical.cosenzacinema.18tickets.it/film/121477"
-      },
-      "genres": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
-      ],
-      "director": "Jake Kasdan",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turn...",
-      "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
-      "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
-      "shows": [
-        {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/2a385986-5976-446a-ad27-becbac2ebc9c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/be1629d4-7f23-4e35-80cc-ead64221de80#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "27/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/17ec3a91-fb08-4529-ae31-1ebde6627f74#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/8c6d4339-0908-470e-ab50-448e41280c0b#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/b6d12773-ee6e-4c94-abce-710a7324121a#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/43f09635-9d1e-4f02-96a5-11994f77b79d#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/484c0ad2-091d-4fce-8371-386c730c1b16#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/351a4ae2-3fea-48f3-bf72-cc0aa0f40dad#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "27/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/9ed55601-7b16-498f-ba01-7b4cd2482a83#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7647380b-491e-431f-9e86-4e9e8ecbe345#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fb54a7d7-3e72-4e22-829d-65e191b0a28e#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init"
-            }
-          ],
-          "venue": "unical"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-12-21T20:42:38.965765+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
-        "rating": 2.57,
-        "reviewCount": 4,
-        "criticsRating": 2.63,
-        "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-25T04:09:35.175396+00:00"
-      },
-      "releaseDateIT": "2026-12-25"
-    },
-    {
-      "id": "5",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/101102",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/101102",
       "duration": "1h 36m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/101102",
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/101102",
         "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/121478",
         "unical": "https://unical.cosenzacinema.18tickets.it/film/121478",
         "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
@@ -1634,6 +1586,90 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "26/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "27/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -1650,7 +1686,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "6",
+      "id": "5",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/98759",
@@ -1866,6 +1902,184 @@
         "checkedAt": "2026-12-25T03:19:42.455363+00:00"
       },
       "releaseDateIT": "2026-12-17"
+    },
+    {
+      "id": "6",
+      "title": "JUMANJI: OPEN WORLD",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/100772",
+      "duration": "2h 06m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100772",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/121477"
+      },
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Fantasy"
+      ],
+      "director": "Jake Kasdan",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turn...",
+      "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
+      "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+      "shows": [
+        {
+          "date": "26/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/be1629d4-7f23-4e35-80cc-ead64221de80#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "27/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/17ec3a91-fb08-4529-ae31-1ebde6627f74#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/8c6d4339-0908-470e-ab50-448e41280c0b#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/b6d12773-ee6e-4c94-abce-710a7324121a#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/43f09635-9d1e-4f02-96a5-11994f77b79d#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "25/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/484c0ad2-091d-4fce-8371-386c730c1b16#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "26/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/351a4ae2-3fea-48f3-bf72-cc0aa0f40dad#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "27/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/9ed55601-7b16-498f-ba01-7b4cd2482a83#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7647380b-491e-431f-9e86-4e9e8ecbe345#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fb54a7d7-3e72-4e22-829d-65e191b0a28e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init"
+            }
+          ],
+          "venue": "unical"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-21T20:42:38.965765+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
+        "rating": 2.57,
+        "reviewCount": 4,
+        "criticsRating": 2.63,
+        "releaseDateIT": "2026-12-25",
+        "checkedAt": "2026-12-25T04:09:35.175396+00:00"
+      },
+      "releaseDateIT": "2026-12-25"
     }
   ],
   "comingSoon": [
@@ -1933,18 +2147,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "garden",
-      "date": "26/12/2026",
-      "title": "AVENGERS: DOOMSDAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "garden",
-      "date": "27/12/2026",
-      "title": "AVENGERS: DOOMSDAY"
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
