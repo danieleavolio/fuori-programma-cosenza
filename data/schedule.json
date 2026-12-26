@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:03:02.763215+00:00",
+  "updatedAt": "2026-12-26T03:16:44.889980+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -248,27 +248,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "15:50",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "26/12/2026",
           "shows": [
             {
@@ -333,6 +312,27 @@
         },
         {
           "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "15:50",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "30/12/2026",
           "shows": [
             {
               "time": "15:50",
@@ -447,17 +447,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "22:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/118441/4a260d8d-7816-47f5-bb28-20426567db8a#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "26/12/2026",
           "shows": [
             {
@@ -511,17 +500,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "22:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/118441/11d0a87c-d6f4-485e-813a-b6b754dba422#theater-init"
-            }
-          ],
-          "venue": "unical"
         },
         {
           "date": "26/12/2026",
@@ -579,7 +557,7 @@
           "venue": "unical"
         },
         {
-          "date": "25/12/2026",
+          "date": "25/12/2027",
           "shows": [
             {
               "time": "15:50",
@@ -628,22 +606,6 @@
       "trailer": "https://www.youtube.com/watch?v=1-Wb7cnJSN8",
       "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
       "shows": [
-        {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "22:15",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/952011e5-ea68-4f85-b671-6163a75c2e84#theater-init"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/fb43778f-747b-4fd4-82d2-521c2a74df16#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "26/12/2026",
           "shows": [
@@ -910,17 +872,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "22:00",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121246/e4f70285-d902-41a5-8155-7ab03649e58f#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "26/12/2026",
           "shows": [
             {
@@ -1001,32 +952,6 @@
           "venue": "unical"
         },
         {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "26/12/2026",
           "shows": [
             {
@@ -1106,6 +1031,32 @@
         },
         {
           "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala Garden",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "30/12/2026",
           "shows": [
             {
               "time": "16:00",
@@ -1587,27 +1538,6 @@
           "venue": "unical"
         },
         {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "20:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "26/12/2026",
           "shows": [
             {
@@ -1672,6 +1602,27 @@
         },
         {
           "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "18:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "30/12/2026",
           "shows": [
             {
               "time": "18:30",
@@ -1836,27 +1787,6 @@
             }
           ],
           "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "25/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/09f9375a-cd2f-4aaf-b66e-cf22e05ba996#theater-init"
-            },
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/245f9d94-aa6f-4fef-bae1-dd696aa99a6b#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/ad602d2d-c1c7-46ac-8e4b-baf867c21a95#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -1940,12 +1870,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "25/12/2026",
-      "title": "NELLA GIOIA E NEL DOLORE"
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
