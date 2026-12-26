@@ -536,21 +536,23 @@
       "reviewCount": 4,
       "criticsRating": 2.63,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-25T04:09:35.175396+00:00"
+      "checkedAt": "2026-12-26T14:38:11.475076+00:00"
     },
-    "retryAt": "2026-12-26T04:09:35.175396+00:00"
+    "retryAt": "2026-12-27T14:38:11.475076+00:00"
   },
   "salute:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/salute/",
-      "rating": 2.92,
+      "rating": 3.34,
+      "ratingCount": 12,
       "reviewCount": 7,
       "criticsRating": 2.83,
+      "audienceRating": 4.2,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-25T04:09:35.175396+00:00"
+      "checkedAt": "2026-12-26T14:38:11.475076+00:00"
     },
-    "retryAt": "2026-12-26T04:09:35.175396+00:00"
+    "retryAt": "2026-12-27T14:38:11.475076+00:00"
   },
   "jumanjiopenword:2026": {
     "data": {},
