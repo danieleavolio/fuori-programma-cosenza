@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:52:54.436308+00:00",
+  "updatedAt": "2026-12-26T23:18:53.896415+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -67,17 +67,6 @@
       "trailer": "https://www.youtube.com/watch?v=v5jz9Nmp7U0",
       "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
       "shows": [
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/c9683c71-5b6e-4cef-b30d-c27ab6c81728#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "27/12/2026",
           "shows": [
@@ -169,6 +158,11 @@
               "time": "17:00",
               "room": "Sala 1",
               "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/0d3a92f5-3a3b-4269-8852-7f78b00784f9#theater-init"
+            },
+            {
+              "time": "22:16",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/f40263ad-adb6-4cce-9ba5-e30a077d7376#theater-init"
             }
           ],
           "venue": "citrigno"
@@ -220,27 +214,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "15:50",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "27/12/2026",
@@ -366,17 +339,6 @@
       "synopsis": "AMBIENTATO QUASI DUE DECENNI DOPO CHE PAUL ATREIDES HA PRESO IL CONTROLLO DELL’IMPERO. ORA UN IMPERATORE SPIETATO, PAUL DEVE AFFRONTARE LE CONSEGUENZE DEL SUO REGNO MENTRE VECCHI ALLEATI FANNO RITORNO",
       "shows": [
         {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/f0b5fcac-84b8-47cd-8839-99cab9a53602#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "27/12/2026",
           "shows": [
             {
@@ -419,17 +381,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "22:15",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/118441/252f9d14-7497-49ad-9132-84b36d337195#theater-init"
-            }
-          ],
-          "venue": "citrigno"
         },
         {
           "date": "28/12/2026",
@@ -558,27 +509,6 @@
       "trailer": "https://www.youtube.com/watch?v=1-Wb7cnJSN8",
       "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
       "shows": [
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/cc8c8785-5abc-4734-8f3a-905fea3b95d9#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/9a608d16-8894-4f2a-b66b-c66b9dbda976#theater-init"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/1cd6d493-af93-4fc9-bd5e-408691ea17c0#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "27/12/2026",
           "shows": [
@@ -744,23 +674,17 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:30",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/54555859-ff6f-4ad7-83da-f02d6bf8f591#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "27/12/2026",
           "shows": [
             {
               "time": "19:30",
               "room": "Sala 1",
               "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/6f42a7c3-486e-4afa-85d6-394535999be8#theater-init"
+            },
+            {
+              "time": "21:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/bdc5476d-0c34-4dee-9036-a37d140b9d4f#theater-init"
             }
           ],
           "venue": "citrigno"
@@ -797,17 +721,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "22:00",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121246/481f61e9-aa75-4933-80f7-62eab3930ebf#theater-init"
-            }
-          ],
-          "venue": "unical"
         },
         {
           "date": "27/12/2026",
@@ -872,32 +785,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "27/12/2026",
@@ -1321,17 +1208,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:30",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/310e7197-bb8d-427e-b5b8-6e8a04af3bda#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "27/12/2026",
           "shows": [
             {
@@ -1394,27 +1270,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "20:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "27/12/2026",
@@ -1547,17 +1402,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "26/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/01f7802e-1d8e-4ea6-8b03-6283479dcd45#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
         },
         {
           "date": "27/12/2026",
