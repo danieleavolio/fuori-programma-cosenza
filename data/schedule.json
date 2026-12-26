@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:16:44.889980+00:00",
+  "updatedAt": "2026-12-26T04:07:43.328780+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -364,7 +364,7 @@
         "criticsRating": 2.42,
         "audienceRating": 3.37,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-25T03:19:42.455363+00:00"
+        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -573,13 +573,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-        "rating": 3.25,
-        "ratingCount": 19,
+        "rating": 3.37,
+        "ratingCount": 20,
         "reviewCount": 15,
         "criticsRating": 3.0,
-        "audienceRating": 3.25,
+        "audienceRating": 3.6,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-25T03:19:42.455363+00:00"
+        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -1794,13 +1794,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.42,
-        "ratingCount": 38,
+        "rating": 2.41,
+        "ratingCount": 39,
         "reviewCount": 17,
         "criticsRating": 2.09,
-        "audienceRating": 3.17,
+        "audienceRating": 3.13,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-25T03:19:42.455363+00:00"
+        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
       },
       "releaseDateIT": "2026-12-17"
     }
