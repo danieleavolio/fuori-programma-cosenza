@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:50:03.495414+00:00",
+  "updatedAt": "2026-12-27T10:55:10.692002+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -306,12 +306,12 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
         "rating": 2.76,
-        "ratingCount": 37,
+        "ratingCount": 39,
         "reviewCount": 13,
         "criticsRating": 2.42,
-        "audienceRating": 3.37,
+        "audienceRating": 3.35,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
+        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -482,7 +482,7 @@
         "criticsRating": 3.0,
         "audienceRating": 3.6,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
+        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -1472,13 +1472,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.41,
-        "ratingCount": 39,
+        "rating": 2.45,
+        "ratingCount": 44,
         "reviewCount": 17,
         "criticsRating": 2.09,
-        "audienceRating": 3.13,
+        "audienceRating": 3.26,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-26T04:07:43.329161+00:00"
+        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
       },
       "releaseDateIT": "2026-12-17"
     }
@@ -1551,12 +1551,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }
