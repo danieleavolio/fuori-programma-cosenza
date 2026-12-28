@@ -124,7 +124,8 @@
     "now|citrigno|salute": "2026-12-22T21:24:31.787Z",
     "now|garden|salute": "2026-12-22T21:24:31.787Z",
     "now|andromeda-river|jumanji open world": "2026-12-24T03:37:59.949Z",
-    "soon|andromeda-river|scherzetto": "2026-12-24T21:00:05.242Z"
+    "soon|andromeda-river|scherzetto": "2026-12-24T21:00:05.242Z",
+    "soon|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-28T18:26:22.346Z"
   },
   "pending": [],
   "events": [
@@ -777,6 +778,20 @@
       "key": "soon|andromeda-river|scherzetto",
       "since": "2026-12-24T21:00:05.242Z",
       "at": "2026-12-24T21:00:05.246Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "Angry Birds 3 - Terremoto in Famiglia.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2026-12-31",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|angry birds 3 terremoto in famiglia",
+      "since": "2026-12-28T18:26:22.346Z",
+      "at": "2026-12-28T18:26:22.351Z"
     }
   ]
 }
