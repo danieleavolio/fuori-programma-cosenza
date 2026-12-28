@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:14:30.783315+00:00",
+  "updatedAt": "2026-12-28T18:25:25.484952+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -70,16 +70,6 @@
         {
           "date": "28/12/2026",
           "shows": [
-            {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/0b714d56-245e-4426-a1d5-de64f201a195#theater-init"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/68c3b02a-0037-4cc5-a2fd-4c72221bd444#theater-init"
-            },
             {
               "time": "21:45",
               "room": "Sala 4",
@@ -242,13 +232,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-        "rating": 2.76,
+        "rating": 2.73,
         "ratingCount": 39,
         "reviewCount": 13,
         "criticsRating": 2.42,
-        "audienceRating": 3.35,
+        "audienceRating": 3.26,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
+        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -308,17 +298,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/118441/e7ccf28f-b0f3-4c7d-942d-36dbbbf7bdd8#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -357,13 +336,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-        "rating": 3.37,
-        "ratingCount": 20,
-        "reviewCount": 15,
+        "rating": 3.39,
+        "ratingCount": 22,
+        "reviewCount": 16,
         "criticsRating": 3.0,
-        "audienceRating": 3.6,
+        "audienceRating": 3.67,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
+        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -393,21 +372,6 @@
         {
           "date": "28/12/2026",
           "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/caaea035-c3f9-4237-8567-a1d7e3c9b429#theater-init"
-            },
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/3291149e-d55a-4606-a371-ebf2c98b7799#theater-init"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/7d354c44-4f05-47f8-b010-f283360f7929#theater-init"
-            },
             {
               "time": "20:00",
               "room": "Sala 3",
@@ -725,11 +689,6 @@
           "date": "28/12/2026",
           "shows": [
             {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/b6d12773-ee6e-4c94-abce-710a7324121a#theater-init"
-            },
-            {
               "time": "21:45",
               "room": "Sala 2",
               "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init"
@@ -780,17 +739,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7647380b-491e-431f-9e86-4e9e8ecbe345#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -822,12 +770,129 @@
         "reviewCount": 4,
         "criticsRating": 2.63,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-27T17:42:01.651767+00:00"
+        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
     {
       "id": "5",
+      "title": "NELLA GIOIA E NEL DOLORE",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/98759",
+      "duration": "2h 16m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98759",
+        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464"
+      },
+      "genres": [
+        "Dramma"
+      ],
+      "director": "Ferzan özpetek",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mar...",
+      "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
+      "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+      "shows": [
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/59459b47-1807-4f1b-b064-ad358fc6af97#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/478e3a45-1f96-4970-8c35-ea6c88a5af0c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "28/12/2026",
+          "shows": [
+            {
+              "time": "19:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/a86dce07-dab3-4b56-a4fd-b77064dce03f#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/6026ccb9-018a-4c30-b7be-a2013318bea8#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/dae74d7f-246e-499d-b99a-d347e7e87b4f#theater-init"
+            },
+            {
+              "time": "19:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/38e102e2-9a00-4595-8edc-28bfc1e30753#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/1d1eb4ee-3a66-4841-89a8-22a4e2eb51b9#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/a1cdefba-2c9c-4a22-9fdf-53ce9680fb96#theater-init"
+            },
+            {
+              "time": "19:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/174c4f0a-e79a-4447-9671-63cc016ac7db#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/0c2c3bb6-0154-4166-bbe3-c45ba358e012#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-12T04:57:50.283737+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
+        "rating": 2.51,
+        "ratingCount": 48,
+        "reviewCount": 18,
+        "criticsRating": 2.15,
+        "audienceRating": 3.38,
+        "releaseDateIT": "2026-12-17",
+        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
+      },
+      "releaseDateIT": "2026-12-17"
+    },
+    {
+      "id": "6",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101102",
@@ -849,22 +914,6 @@
       "trailer": "https://www.youtube.com/watch?v=bRp3Zu8dhA4",
       "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
       "shows": [
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/101102/75056963-dd8d-404c-a040-5685fa95706c#theater-init"
-            },
-            {
-              "time": "19:15",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/101102/e712e0bb-3664-42d3-875b-17a1051b7cf9#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "29/12/2026",
           "shows": [
@@ -890,16 +939,6 @@
         {
           "date": "28/12/2026",
           "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/86ed2f5b-309e-40ee-aec8-833fbf009377#theater-init"
-            },
-            {
-              "time": "18:20",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/d7ea350b-5c37-42a1-8242-37293dfd4b4f#theater-init"
-            },
             {
               "time": "20:10",
               "room": "Sala 2",
@@ -1067,127 +1106,15 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/salute/",
-        "rating": 3.32,
-        "ratingCount": 14,
-        "reviewCount": 7,
-        "criticsRating": 2.83,
-        "audienceRating": 4.14,
+        "rating": 3.14,
+        "ratingCount": 18,
+        "reviewCount": 9,
+        "criticsRating": 2.75,
+        "audienceRating": 3.67,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-27T17:42:01.651767+00:00"
+        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
       },
       "releaseDateIT": "2026-12-25"
-    },
-    {
-      "id": "6",
-      "title": "NELLA GIOIA E NEL DOLORE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/98759",
-      "duration": "2h 16m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98759",
-        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464"
-      },
-      "genres": [
-        "Dramma"
-      ],
-      "director": "Ferzan özpetek",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Vanessa Scalera, Sabrina Ferilli, Luca Argentero, Miguel ángel Silvestre, Mar...",
-      "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg",
-      "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-      "shows": [
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "19:15",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98759/720b967c-6396-4881-b6f7-441dafb838a5#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98759/59459b47-1807-4f1b-b064-ad358fc6af97#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/98759/478e3a45-1f96-4970-8c35-ea6c88a5af0c#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/dae74d7f-246e-499d-b99a-d347e7e87b4f#theater-init"
-            },
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/38e102e2-9a00-4595-8edc-28bfc1e30753#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/1d1eb4ee-3a66-4841-89a8-22a4e2eb51b9#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/a1cdefba-2c9c-4a22-9fdf-53ce9680fb96#theater-init"
-            },
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/174c4f0a-e79a-4447-9671-63cc016ac7db#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/0c2c3bb6-0154-4166-bbe3-c45ba358e012#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-12-12T04:57:50.283737+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.45,
-        "ratingCount": 44,
-        "reviewCount": 17,
-        "criticsRating": 2.09,
-        "audienceRating": 3.26,
-        "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-27T10:55:10.692339+00:00"
-      },
-      "releaseDateIT": "2026-12-17"
     }
   ],
   "comingSoon": [
@@ -1201,13 +1128,22 @@
       "localDate": "2026-12-31"
     },
     {
+      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/103214",
+      "venue": "andromeda-river",
+      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
+      "sourceName": "Andromeda River",
+      "localDate": "2026-12-31"
+    },
+    {
       "title": "WERWULF",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101069",
       "venue": "andromeda-river",
       "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
       "sourceName": "Andromeda River",
-      "localDate": "2027-01-01"
+      "localDate": "2026-12-31"
     },
     {
       "title": "CAMBIARE L'ACQUA AI FIORI",
@@ -1249,12 +1185,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Remote end closed connection without response"
+      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Remote end closed connection without response"
+      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
     }
   ]
 }
