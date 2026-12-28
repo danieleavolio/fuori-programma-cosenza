@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:26:37.254265+00:00",
+  "updatedAt": "2026-12-28T03:07:46.127465+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -1191,15 +1191,6 @@
     }
   ],
   "comingSoon": [
-    {
-      "title": "BENTORNATI AL SUD",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/102719/standard_47bcf45a-0e8b-4d6d-87cc-fa0c09a0468a.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/102719",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2026-12-28"
-    },
     {
       "title": "ROCKY SONO IO",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
