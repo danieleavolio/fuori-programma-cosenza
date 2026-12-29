@@ -127,7 +127,17 @@
     "soon|andromeda-river|scherzetto": "2026-12-24T21:00:05.242Z",
     "soon|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-28T18:26:22.346Z",
     "now|andromeda-river|rocky sono io": "2026-12-29T02:46:29.807Z",
-    "now|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-29T02:46:29.807Z"
+    "now|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-29T02:46:29.807Z",
+    "now|cinema-teatro-italia|rocky sono io": "2026-12-29T19:33:05.935Z",
+    "now|cinema-teatro-italia|angry birds 3 terremoto in famiglia": "2026-12-29T19:33:05.935Z",
+    "now|unical|angry birds 3 terremoto in famiglia": "2026-12-29T19:33:05.935Z",
+    "now|andromeda-river|werwulf": "2026-12-29T19:33:05.935Z",
+    "now|citrigno|werwulf": "2026-12-29T19:33:05.935Z",
+    "now|unical|werwulf": "2026-12-29T19:33:05.935Z",
+    "now|citrigno|vietato ai minorati": "2026-12-29T19:33:05.935Z",
+    "soon|citrigno|vietato ai minorati": "2026-12-29T19:33:05.935Z",
+    "soon|cinema-teatro-italia|vietato ai minorati": "2026-12-29T19:33:05.935Z",
+    "soon|unical|vietato ai minorati": "2026-12-29T19:33:05.935Z"
   },
   "pending": [],
   "events": [
@@ -835,6 +845,169 @@
       "key": "now|andromeda-river|angry birds 3 terremoto in famiglia",
       "since": "2026-12-29T02:46:29.807Z",
       "at": "2026-12-29T02:46:29.812Z"
+    },
+    {
+      "type": "now",
+      "venue": "cinema-teatro-italia",
+      "title": "Rocky Sono Io",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/rocky-sono-io-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 6,
+        "genres": [
+          "Dramma",
+          "Storia"
+        ],
+        "duration": "2h 08m"
+      },
+      "key": "now|cinema-teatro-italia|rocky sono io",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "cinema-teatro-italia",
+      "title": "Angry Birds 3 - Terremoto in Famiglia.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/angry-birds-3-terremoto-in-famiglia-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 6,
+        "genres": [
+          "Animazione",
+          "Avventura",
+          "Commedia",
+          "Fantascienza",
+          "Famiglia"
+        ],
+        "duration": "1h 38m"
+      },
+      "key": "now|cinema-teatro-italia|angry birds 3 terremoto in famiglia",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Angry Birds 3 - Terremoto in Famiglia.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/angry-birds-3-terremoto-in-famiglia-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 6,
+        "genres": [
+          "Animazione",
+          "Avventura",
+          "Commedia",
+          "Fantascienza",
+          "Famiglia"
+        ],
+        "duration": "1h 38m"
+      },
+      "key": "now|unical|angry birds 3 terremoto in famiglia",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Werwulf",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/werwulf-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 3,
+        "genres": [
+          "Horror"
+        ],
+        "duration": "2h 00m"
+      },
+      "key": "now|andromeda-river|werwulf",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "citrigno",
+      "title": "Werwulf",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/werwulf-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 5,
+        "genres": [
+          "Horror"
+        ],
+        "duration": "2h 00m"
+      },
+      "key": "now|citrigno|werwulf",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "unical",
+      "title": "Werwulf",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/werwulf-2026",
+      "detail": {
+        "from": "2027-01-01",
+        "days": 6,
+        "genres": [
+          "Horror"
+        ],
+        "duration": "2h 00m"
+      },
+      "key": "now|unical|werwulf",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "now",
+      "venue": "citrigno",
+      "title": "Vietato ai Minorati",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/vietato-ai-minorati-2026",
+      "detail": {
+        "from": "2027-01-06",
+        "days": 5,
+        "genres": [
+          "Commedia"
+        ],
+        "duration": "1h 24m"
+      },
+      "key": "now|citrigno|vietato ai minorati",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "soon",
+      "venue": "cinema-teatro-italia",
+      "title": "Vietato ai Minorati",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-06",
+        "releaseDateIT": ""
+      },
+      "key": "soon|cinema-teatro-italia|vietato ai minorati",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
+    },
+    {
+      "type": "soon",
+      "venue": "unical",
+      "title": "Vietato ai Minorati",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-06",
+        "releaseDateIT": ""
+      },
+      "key": "soon|unical|vietato ai minorati",
+      "since": "2026-12-29T19:33:05.935Z",
+      "at": "2026-12-29T19:33:05.939Z"
     }
   ]
 }
