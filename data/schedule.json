@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:56:14.552256+00:00",
+  "updatedAt": "2026-12-29T19:31:40.964452+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -71,16 +71,6 @@
           "date": "29/12/2026",
           "shows": [
             {
-              "time": "16:45",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/92b96196-5ebe-436c-83b3-be5efcc58880#theater-init"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/3de5eb18-4d12-4a1d-b3d2-4361ba24948f#theater-init"
-            },
-            {
               "time": "21:45",
               "room": "Sala 4",
               "url": "https://zumpano.andromeda.18tickets.it/film/81401/44376505-a2c5-4aad-8cdc-5e499ac41c56#theater-init"
@@ -121,13 +111,41 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "29/12/2026",
+          "date": "01/01/2027",
           "shows": [
             {
               "time": "17:00",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/eb5d0e5e-d3af-46d5-8800-f6c9fabc148a#theater-init"
-            },
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/81401/62d6575f-d922-4a46-bc8c-80ac5cee860a#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/81401/11b31caf-7f58-4ebc-9ff4-71b1f13ff7d9#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/81401/c757a9a5-874f-4960-819b-1df9be14e4b2#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
             {
               "time": "22:16",
               "room": "Sala 1",
@@ -148,6 +166,61 @@
               "time": "22:16",
               "room": "Sala 1",
               "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/9d0a601c-6934-46c5-bc70-9535cee3b2bd#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/ecc2a35b-037e-46da-b23c-0ff3bb48ee18#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/f3545383-0f55-49f9-a933-c6a2016f16ef#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/3f65701a-c1a6-40ca-9b6a-30f6942a589b#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/599944c3-025f-428d-8adc-a6481e7b1f77#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/f7b68232-08cf-44d8-9826-777dacd5ab51#theater-init"
             }
           ],
           "venue": "citrigno"
@@ -200,13 +273,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-        "rating": 2.73,
-        "ratingCount": 39,
+        "rating": 2.75,
+        "ratingCount": 41,
         "reviewCount": 13,
         "criticsRating": 2.42,
-        "audienceRating": 3.26,
+        "audienceRating": 3.34,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -214,11 +287,11 @@
       "id": "2",
       "title": "DUNE - PARTE TRE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99650/standard_1bd21176-518f-4cfb-ab50-f4fe23d36d34.png",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/99650",
+      "url": "https://zumpano.andromeda.18tickets.it/film/99650",
       "duration": "2h 20m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/99650",
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/99650",
         "unical": "https://unical.cosenzacinema.18tickets.it/film/118441",
         "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27414"
       },
@@ -238,7 +311,7 @@
             {
               "time": "21:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/2ea55d6f-2f8f-4120-8447-dc1844178a9c#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99650/2ea55d6f-2f8f-4120-8447-dc1844178a9c#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -249,21 +322,10 @@
             {
               "time": "21:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/99650/b69f8b80-22b0-474b-b869-52756a416fde#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/99650/b69f8b80-22b0-474b-b869-52756a416fde#theater-init"
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/118441/83b7077c-8f82-4cc9-924e-a24d61c2cdee#theater-init"
-            }
-          ],
-          "venue": "unical"
         },
         {
           "date": "30/12/2026",
@@ -293,13 +355,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/dune-parte-tre/",
-        "rating": 3.39,
-        "ratingCount": 22,
+        "rating": 3.29,
+        "ratingCount": 24,
         "reviewCount": 16,
         "criticsRating": 3.0,
-        "audienceRating": 3.67,
+        "audienceRating": 3.38,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -311,7 +373,8 @@
       "duration": "2h 08m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100442"
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100442",
+        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665"
       },
       "genres": [
         "Dramma",
@@ -334,6 +397,150 @@
             }
           ],
           "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "19:20",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/244c25ec-cc04-48a3-80e1-c6e100ea51af#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/fce16081-ee15-48ed-a627-2d880cd534c3#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "19:20",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/792d2ee7-cf7a-4f9f-8246-8a5b7a47e0aa#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/3c3931cc-c946-434d-a59b-c02d1790d24d#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "19:20",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/5abdfb54-7def-4eae-8165-ad1cad31ca27#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/0a1b9834-309e-436e-b84d-5b22fc1cc885#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/9b2b11f7-daf8-4351-838b-06bcfc9f05eb#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/9ff5a647-bb62-418f-8253-a04aedb2caf9#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/1156a652-774f-4d4d-906d-5303e32f0259#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/4d7243d2-e764-456c-872c-1c1d19af375b#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/251b3614-c9f9-477c-a2ae-8029bfb9e045#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/c7f9672e-01fc-42da-b515-40662c25c591#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/7f8de94b-634f-4466-b5aa-861f07b5b7e6#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/3055c9df-e1c4-45c4-9595-002a75914805#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/e082be9e-245d-459e-a197-07626fa2d262#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/af4f12e5-9626-4d4e-ad3a-feb58222d936#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/fb573bab-20b7-428d-86f7-a787886a75c9#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/f2e79a7d-55ad-424a-b449-7a8606930d98#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -351,6 +558,241 @@
     },
     {
       "id": "4",
+      "title": "JUMANJI: OPEN WORLD",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/100772",
+      "duration": "2h 06m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100772",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/121477"
+      },
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Fantasy"
+      ],
+      "director": "Jake Kasdan",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turn...",
+      "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
+      "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
+      "shows": [
+        {
+          "date": "29/12/2026",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init"
+            },
+            {
+              "time": "19:15",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/e8b6deee-9693-4b3f-8b54-12f91d027bf7#theater-init"
+            },
+            {
+              "time": "21:45",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "31/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/553bab50-b602-46d1-b55c-946626f0f61f#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/892c9c7e-69c1-4303-ac91-f634806ac0f9#theater-init"
+            },
+            {
+              "time": "19:15",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/4a81c4da-32ac-4fb2-9503-6498e872fe7d#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/3c7a27d6-9640-4273-b6a5-6c2666967f6b#theater-init"
+            },
+            {
+              "time": "19:15",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/7d1a0173-a874-4087-a449-8a63c6649bf3#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/3243cd1c-9dc0-4956-a628-0ca7f552c214#theater-init"
+            },
+            {
+              "time": "19:15",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/3fd6b9cf-5129-4b0e-a633-cb840d4adac3#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "30/12/2026",
+          "shows": [
+            {
+              "time": "17:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/5c8157c3-44f6-471b-84b1-0faf7eaa0ad6#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/379fdc29-143e-48a5-bad4-e2c7eb420d5b#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/7748f044-211f-4bd9-8a60-e86d0a1b0795#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/aae3e5e6-d4ab-4a5a-a305-c055ced0ef1d#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/381344bc-0b85-45b0-a4fb-aac05d8b7b86#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/06ffc191-9477-4636-8fcb-a556caa80e52#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/ae30dc8e-d601-4ec6-9b11-6171438c6010#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/8868e095-b876-4371-b34e-bb21c1d14d02#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fcce5af6-6e94-485b-b07f-f0d118d387bd#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/872508bd-54d3-4876-bbeb-8e77ca90e3a2#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/c3a578f9-ba68-487e-955a-4f6ce9104a5b#theater-init"
+            },
+            {
+              "time": "18:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/dee5e91f-527a-4b74-9148-76c202433369#theater-init"
+            }
+          ],
+          "venue": "unical"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-21T20:42:38.965765+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
+        "rating": 2.57,
+        "reviewCount": 4,
+        "criticsRating": 2.63,
+        "releaseDateIT": "2026-12-25",
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      },
+      "releaseDateIT": "2026-12-25"
+    },
+    {
+      "id": "5",
       "title": "BENTORNATI AL SUD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/99023",
@@ -375,31 +817,6 @@
         {
           "date": "29/12/2026",
           "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/e32fdba9-8a6b-4cd1-99b4-782388418ac6#theater-init"
-            },
-            {
-              "time": "17:00",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/57c579cb-7bcb-4c2b-a325-1a54437fd84b#theater-init"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/63e55782-a631-4099-95af-f88bea3be1de#theater-init"
-            },
-            {
-              "time": "20:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/87b8e630-5333-42e0-9df2-f07268579794#theater-init"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/5dee9054-eb27-4e6c-8bbc-25c950d9802a#theater-init"
-            },
             {
               "time": "22:15",
               "room": "Sala 3",
@@ -466,13 +883,116 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "29/12/2026",
+          "date": "01/01/2027",
           "shows": [
             {
-              "time": "19:30",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/4d182b57-eb2a-4024-9ca7-a8b3f801e38d#theater-init"
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/ece73303-0fcc-4bd2-b0ce-aabf7cd6495f#theater-init"
             },
+            {
+              "time": "18:10",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/b51750fb-168a-45a9-a17e-cf4ab27ef63d#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/55ea6d1c-1dad-4821-9a7a-33228f678729#theater-init"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/3c28be93-018f-4e90-98c7-7490ec8f9509#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/29f0170f-af7c-49ce-9a02-4d00ec893899#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/85f7d64e-9438-43e9-8dbe-7b640d6ba162#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/1e279072-8da8-43c4-b2af-08b847f2e5a7#theater-init"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/712af8e2-9212-4c15-b87b-9be897a067e0#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/d520af98-dc1b-4009-8889-9b9ee08c5f1e#theater-init"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/2651a8ff-b4a0-4eed-9b60-d7e7ea6c1cf8#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/fb680708-0e83-490a-888c-c452e801b24c#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/921ac753-e969-447a-a756-f7f9706aad0b#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/4578e6f2-7a03-4dc9-8db7-eedeaea55434#theater-init"
+            },
+            {
+              "time": "18:10",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/916d42bf-eb08-4da6-a576-3e481d4e29cc#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/cceede63-3536-4e3f-a5d0-dd9ff3ddf2ba#theater-init"
+            },
+            {
+              "time": "20:20",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/71d758c6-0ce6-4884-a2bd-57297059fe1b#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/54228e54-7f51-40ed-8cc8-f172971b2038#theater-init"
+            },
+            {
+              "time": "22:30",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/8baa4910-3e46-4b49-b2ef-ac0032d62bd7#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
             {
               "time": "21:30",
               "room": "Sala 1",
@@ -498,13 +1018,113 @@
           "venue": "citrigno"
         },
         {
-          "date": "29/12/2026",
+          "date": "01/01/2027",
           "shows": [
             {
-              "time": "20:00",
+              "time": "16:30",
               "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121246/a8383ec5-74d5-44fc-b0a6-b42587463026#theater-init"
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/040e030b-6808-4cdc-9d91-b8e3e44d38da#theater-init"
             },
+            {
+              "time": "18:20",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/673afcb6-bd0e-47b0-8947-65c49c5ab23f#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/e5e905e2-7db4-4950-b051-8597be9b1406#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/78476878-506d-4663-857f-859c524c07a0#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/cdb211e8-b9eb-4835-bb9b-ccfb6463acc2#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/ec1d553a-5056-4b47-8f6c-3ca34fa9c0e9#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/034e55b8-8467-4220-b687-85e0f3c65f4f#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/bb956234-fd49-4b76-aee4-f61e407685fb#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/55b77eb7-0261-48d1-8e5e-603f397d1ad3#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/eba5df0a-62bb-4647-9349-442b023b864f#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/c1c1d8ed-e273-4b39-9fe5-56fcc89235db#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/77764773-4d1f-42b8-bc0f-ece2aed55979#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/0e8a1648-5953-42f8-b557-0fad796d5cce#theater-init"
+            },
+            {
+              "time": "18:20",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/cce7ab79-61a7-4fcf-90fa-310c9137046f#theater-init"
+            },
+            {
+              "time": "20:10",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/3d635111-4453-4a74-91db-55b86c84375e#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
             {
               "time": "22:00",
               "room": "Sala 1",
@@ -593,126 +1213,14 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "5",
-      "title": "JUMANJI: OPEN WORLD",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/100772",
-      "duration": "2h 06m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100772",
-        "unical": "https://unical.cosenzacinema.18tickets.it/film/121477"
-      },
-      "genres": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
-      ],
-      "director": "Jake Kasdan",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff, Morgan Turn...",
-      "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
-      "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
-      "shows": [
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/43f09635-9d1e-4f02-96a5-11994f77b79d#theater-init"
-            },
-            {
-              "time": "19:15",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/af9c5068-c36a-47bf-92aa-f2500b6cd44d#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/6418bcfc-b4f3-4a13-97b9-0d49b136ee5b#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/551df9e9-0a65-472a-ba1e-4c98dcc04bde#theater-init"
-            },
-            {
-              "time": "19:15",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/e8b6deee-9693-4b3f-8b54-12f91d027bf7#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/d59c3ae0-053f-4bc7-9197-c185152505fc#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "31/12/2026",
-          "shows": [
-            {
-              "time": "16:15",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/553bab50-b602-46d1-b55c-946626f0f61f#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/fb54a7d7-3e72-4e22-829d-65e191b0a28e#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "30/12/2026",
-          "shows": [
-            {
-              "time": "17:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121477/e4ed7b41-b182-4d86-9804-5256c829fbee#theater-init"
-            }
-          ],
-          "venue": "unical"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-12-21T20:42:38.965765+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
-        "rating": 2.57,
-        "reviewCount": 4,
-        "criticsRating": 2.63,
-        "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
-      },
-      "releaseDateIT": "2026-12-25"
-    },
-    {
       "id": "6",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
-      "url": "https://zumpano.andromeda.andromedacinema.it/film/98759",
+      "url": "https://zumpano.andromeda.18tickets.it/film/98759",
       "duration": "2h 16m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/98759",
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/98759",
         "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464"
       },
       "genres": [
@@ -726,23 +1234,45 @@
       "synopsis": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
       "shows": [
         {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/59459b47-1807-4f1b-b064-ad358fc6af97#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "30/12/2026",
           "shows": [
             {
               "time": "16:30",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/98759/478e3a45-1f96-4970-8c35-ea6c88a5af0c#theater-init"
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/478e3a45-1f96-4970-8c35-ea6c88a5af0c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/ed007973-bb24-4b46-90b0-febdae357898#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/477c2fc6-09dc-498d-8e35-eb1f4bab548c#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/98759/d0df5763-0d4e-41ff-9f92-8387dc2e4e9d#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -750,16 +1280,6 @@
         {
           "date": "29/12/2026",
           "shows": [
-            {
-              "time": "17:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/dae74d7f-246e-499d-b99a-d347e7e87b4f#theater-init"
-            },
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/38e102e2-9a00-4595-8edc-28bfc1e30753#theater-init"
-            },
             {
               "time": "21:45",
               "room": "",
@@ -788,6 +1308,72 @@
             }
           ],
           "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/84984866-398a-4500-ad3f-9c8485a22ddf#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/07d08ae3-5f1e-4efb-86b6-4ef63f4030b5#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/4f70795e-adf9-46e9-9b6e-ea7d7fc45248#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/c6be593b-e568-46b0-97e1-008e9ee6e6c9#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/c9346afb-f06b-4db8-82bb-2693e983734f#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "17:50",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/d2f0edce-be4c-44a5-9a4e-41a234d5fbf2#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
         }
       ],
       "announcedDates": [],
@@ -795,13 +1381,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-        "rating": 2.51,
-        "ratingCount": 48,
+        "rating": 2.5,
+        "ratingCount": 50,
         "reviewCount": 18,
         "criticsRating": 2.15,
-        "audienceRating": 3.38,
+        "audienceRating": 3.36,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -829,17 +1415,6 @@
       "synopsis": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
       "shows": [
         {
-          "date": "29/12/2026",
-          "shows": [
-            {
-              "time": "19:15",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/101102/d93d7a39-3266-4e6b-868e-e86659620201#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "30/12/2026",
           "shows": [
             {
@@ -851,25 +1426,37 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "29/12/2026",
+          "date": "01/01/2027",
           "shows": [
             {
-              "time": "16:30",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/4ff97194-5c6d-4cc7-a1be-42b3560eb51b#theater-init"
-            },
-            {
-              "time": "18:20",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/b28ec56f-fbfe-40ce-bee4-44bcd84877f5#theater-init"
-            },
-            {
-              "time": "20:10",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/f9912c42-8b19-42aa-852e-6c66e181c88b#theater-init"
+              "time": "21:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101102/1b2c1472-b7ee-46f2-bbf9-262a58582a08#theater-init"
             }
           ],
-          "venue": "citrigno"
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101102/72790c17-4d75-45f9-86ab-3221a587370f#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101102/07bedb78-0480-4ffa-8e10-2789c8b6c354#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
         },
         {
           "date": "30/12/2026",
@@ -893,13 +1480,88 @@
           "venue": "citrigno"
         },
         {
-          "date": "29/12/2026",
+          "date": "01/01/2027",
           "shows": [
             {
-              "time": "19:45",
+              "time": "18:00",
               "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/2edc86b5-3b8d-438b-82e2-5041e6f3763a#theater-init"
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/61e002ee-8f85-4a04-9492-5526ccb8d4b8#theater-init"
             },
+            {
+              "time": "20:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/8784f6e0-027e-47e3-b54b-77871975fb9e#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "18:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/38d9650f-ada1-480f-98eb-7ba87d7c4884#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/025eac16-6fff-40f4-976b-91542ecf0cac#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "18:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/35a0764c-590b-4ef2-b559-0cff87c79b52#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/e23395ac-6c38-41a4-94ed-165a4fb68554#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "18:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/1e2e5847-04da-43e3-ac34-f107e6053b53#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/48b5ae51-911e-423f-a520-fa6ffbf3e944#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "18:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/71338536-05cd-4448-af41-b398845e2470#theater-init"
+            },
+            {
+              "time": "20:00",
+              "room": "Sala 2",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/e96c3ba9-fdab-4b8f-9f61-d8dff778a9ff#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "29/12/2026",
+          "shows": [
             {
               "time": "21:30",
               "room": "Sala 2",
@@ -920,6 +1582,102 @@
               "time": "21:30",
               "room": "Sala 2",
               "url": "https://unical.cosenzacinema.18tickets.it/film/121478/227bb161-5d49-48ef-9a5f-0514642cbe9e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/1b03d101-aa3b-44d9-902b-30498f59f76a#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/635bbe49-5245-4631-a0d8-1cbcf9b269a4#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/89e1cfcc-31af-4528-a3c2-ced15921529d#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/2ee2951a-ed9c-4d5e-8d88-58ce1160633c#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/7adc9daf-e4f4-4ccb-8cb6-191b732b9e54#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/53cb9271-bb83-48ab-9a46-eb685646abe4#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/d09656a9-923b-4f65-90ae-7b7226cec9d6#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/12ecedb0-16b1-407c-b9dc-20a17f839a59#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/489c5630-d402-4d9d-a17b-4cf20ee23d59#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/43b613b8-155b-448f-a314-120eeeefb97a#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "20:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/466ac26b-7813-4eb8-91d2-3135f766fc17#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 2",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/97c6c562-0a2a-4e6f-a916-b9673f5b4d32#theater-init"
             }
           ],
           "venue": "unical"
@@ -972,13 +1730,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/salute/",
-        "rating": 3.14,
-        "ratingCount": 18,
+        "rating": 3.18,
+        "ratingCount": 19,
         "reviewCount": 9,
         "criticsRating": 2.75,
-        "audienceRating": 3.67,
+        "audienceRating": 3.8,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-28T18:25:25.485219+00:00"
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -986,11 +1744,13 @@
       "id": "8",
       "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/103214",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/103214",
       "duration": "1h 38m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/103214"
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/103214",
+        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/122632"
       },
       "genres": [
         "Animazione",
@@ -1012,10 +1772,175 @@
             {
               "time": "16:15",
               "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/103214/5d508fa9-5f11-49e4-abc2-983b614f405d#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/103214/5d508fa9-5f11-49e4-abc2-983b614f405d#theater-init"
             }
           ],
           "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/103214/4f6070af-912d-470f-87b2-9904d591fc53#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/103214/d35295de-d0a9-4875-9f1f-9351acd59225#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/103214/a96f9679-b682-4d20-b4c4-0965369ea308#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/cef32404-a438-476b-a695-219d6962cd36#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/a1528b2b-81e4-45a2-ba43-fbaef489a310#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/42b6dfa9-80d0-482c-a3a9-f69a0f2d40e7#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/c40bfc59-2cbe-4b73-914f-0ae5b0f0a6ca#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/696b51f5-142e-489f-a802-e37539174f56#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/59025671-0da1-4c0f-97cd-7972bee7c84f#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/30ccf5b4-d72c-4587-9aa8-f33ee663359a#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/7f137b2c-7b74-4130-9f63-6298073dff8e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/fa79df67-2c01-4b6e-8742-facd95964f01#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/64adde72-229d-45fa-96f0-cac71c1773db#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/44025351-a3ae-40cf-bf3e-c42232f2c408#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/60c84b9f-9d46-4159-81cc-5a82aa41cb03#theater-init"
+            }
+          ],
+          "venue": "unical"
         }
       ],
       "announcedDates": [],
@@ -1029,6 +1954,426 @@
         "checkedAt": "2026-12-29T02:45:04.065865+00:00"
       },
       "releaseDateIT": "2027-01-01"
+    },
+    {
+      "id": "9",
+      "title": "WERWULF",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/101069",
+      "duration": "2h 00m",
+      "tags": [
+        "14+"
+      ],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/101069",
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/122599",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/122599"
+      },
+      "genres": [
+        "Horror"
+      ],
+      "director": "Robert Eggers",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Aaron Taylor Johnson, Lily Rose Depp, Willem Dafoe, Vidal Arzoni, Bodhi Rae B...",
+      "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk",
+      "synopsis": "Un racconto straziante di devozione, dannazione e del diavolo che si cela dentro di noi.",
+      "shows": [
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "19:15",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/089608eb-4c6e-4337-a484-229a2696bec5#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/5ee0f6f6-ba94-4614-b886-afa4a6ac0da0#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "19:15",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/a1cfdeab-ce03-4138-8c2f-601680e3cc7d#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/745f7f75-f51b-40ea-99be-f44c2b84e72e#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "19:15",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/a9f33e18-7a98-4694-9dfb-9ec487e2e56c#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/101069/35258639-b728-429b-bf5f-b824f0368e73#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122599/aa8a90e4-45ed-44d9-b868-b39f0e1b8309#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122599/37b57630-c915-4fc7-b1f8-02c470943797#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122599/3519756e-a0aa-44c1-a447-dabdaefac3b8#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122599/d616c62e-a17f-424d-8dff-126ff9d9ded9#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "21:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122599/55277a79-8e6d-45db-8540-8f53ef722357#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "01/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/ea1bf6f4-de15-4738-9ee0-2f91268a8074#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/43a41994-efd0-4d94-a426-38642704dd3c#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/a531df3c-8f3a-4c6c-95de-b7c55554678e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/6f1793e8-b720-44ca-b397-4db4bf70aa37#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/161e1763-7f41-438a-ae6c-c135b15b9daf#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/d869e4e7-fc04-4f8d-8ac4-0d758ac6a6fb#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/be9e7c00-fc0f-4e6b-88bf-acede2853285#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/0e6d3fb3-ab96-4af2-9387-762ed9c0f947#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/1ff7e91b-6ed1-4de5-9d4b-8414aad72f6a#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/54035798-bf9d-446b-a0dd-0cc891a893f9#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/05e839f0-120b-42bb-8cb7-f9a769e20de6#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/3dad7a94-4b1c-4579-8190-e02dc9f23cd8#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/8d5eb169-e2d2-4847-83e1-4bcbff20ba9d#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/43e86963-6a87-4c59-adc3-08ea66789cc1#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/5456e753-a43d-4dc9-befe-215cffd51841#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "18:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/cc7f0b22-e590-4761-bdc1-536c0544518c#theater-init"
+            },
+            {
+              "time": "20:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/afd26ae0-9045-4120-ad26-362906a8b305#theater-init"
+            },
+            {
+              "time": "22:15",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122599/e2366d25-3b2c-4348-b5a7-077bda80006f#theater-init"
+            }
+          ],
+          "venue": "unical"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-29T19:31:40.964452+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/werwulf/",
+        "rating": 5.0,
+        "reviewCount": 3,
+        "releaseDateIT": "2027-01-01",
+        "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      },
+      "releaseDateIT": "2027-01-01"
+    },
+    {
+      "id": "10",
+      "title": "VIETATO AI MINORATI",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797",
+      "duration": "1h 24m",
+      "tags": [],
+      "venueUrls": {
+        "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/122797"
+      },
+      "genres": [
+        "Commedia"
+      ],
+      "director": "Gennaro Nunziante",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Angelo Duro, Luca Sala, Michele Maccagno, Giovanna Scotti",
+      "trailer": "https://www.youtube.com/watch?v=VrLgoVX_6yM",
+      "synopsis": "Il film segna il ritorno al cinema di Duro con uno stile provocatorio e fuori dagli schemi, affrontando con ironia dissacrante i temi legati alla paternità e al mondo della sindrome di Down.",
+      "shows": [
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/a5c7d3a5-adb0-44da-9083-5ba7dc497e90#theater-init"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/0aad7371-3ff8-413c-8033-0e50a117b30e#theater-init"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/d8345c1c-10c4-47af-a1f9-03378998704c#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/658db5e4-4940-4ec6-9292-c23ecc0f8bdd#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "07/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/b8575f7c-17c0-4a3f-b588-5e123da50c94#theater-init"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/b725e341-42db-4e00-a153-6ea4c8e9af91#theater-init"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/3aa9df21-0f69-48e6-a09d-a8b35e0acb3d#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/0d6bf4fa-2e99-4894-b931-2850a608e21e#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "08/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/d176fb54-8283-4476-8d30-ff0f91fdf5e1#theater-init"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/5ca723dd-497f-4ff1-976c-223e93c100c0#theater-init"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/7b293523-26fe-459e-ac94-a1e8c711d930#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/6e3d7198-97a9-42bc-9998-74f41d3e8edb#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "09/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/ef9fc855-0aaa-4dad-9e49-6cbaaae8acfc#theater-init"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/b3cf23a1-a25b-4605-a737-81538e6beb82#theater-init"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/7c749142-6f9f-40a8-8922-362b9d1fd024#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/ec314e59-6f97-4a8b-9b30-3448dbf7eef1#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        },
+        {
+          "date": "10/01/2027",
+          "shows": [
+            {
+              "time": "17:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/b06e3b07-d2e7-4603-a436-f5ec9585a564#theater-init"
+            },
+            {
+              "time": "18:45",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/f6a792e7-cedf-4fcb-8efe-931e93763bdc#theater-init"
+            },
+            {
+              "time": "20:30",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/056203ea-613d-4fab-9923-73dfcd355b6f#theater-init"
+            },
+            {
+              "time": "22:00",
+              "room": "Sala 1",
+              "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797/91fe170e-9742-4b1c-a7e0-6d8ffb2f30c7#theater-init"
+            }
+          ],
+          "venue": "citrigno"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-29T19:31:40.964452+00:00"
     }
   ],
   "comingSoon": [
@@ -1087,6 +2432,33 @@
       "localDate": "2027-01-25"
     },
     {
+      "title": "VIETATO AI MINORATI",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://citrigno.cosenzacinema.18tickets.it/film/122797",
+      "venue": "citrigno",
+      "source": "https://citrigno.cosenzacinema.18tickets.it/coming_soon",
+      "sourceName": "Citrigno",
+      "localDate": "2027-01-06"
+    },
+    {
+      "title": "VIETATO AI MINORATI",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122797",
+      "venue": "cinema-teatro-italia",
+      "source": "https://cinemateatroitalia.cosenzacinema.18tickets.it/coming_soon",
+      "sourceName": "Cinema Teatro Italia A. Tieri",
+      "localDate": "2027-01-06"
+    },
+    {
+      "title": "VIETATO AI MINORATI",
+      "poster": "https://cdn.18tickets.net/greenwich/uploads/film/playbill/122797/standard_811565ae-6fe9-495d-9ad8-ae70f4298b57.jpg",
+      "url": "https://unical.cosenzacinema.18tickets.it/film/122797",
+      "venue": "unical",
+      "source": "https://unical.cosenzacinema.18tickets.it/coming_soon",
+      "sourceName": "Unical Cinema",
+      "localDate": "2027-01-06"
+    },
+    {
       "title": "Gioia",
       "poster": "https://cdn.cinemagarden.net/Gioia.jpg",
       "url": "https://www.cinemagarden.net/default.aspx#prossimamente",
@@ -1099,12 +2471,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }
