@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:25:25.484952+00:00",
+  "updatedAt": "2026-12-29T02:45:04.065479+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -68,17 +68,6 @@
       "synopsis": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
       "shows": [
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 4",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/132ecb64-127a-4758-8607-5e4daa3dcf08#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -121,15 +110,15 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "28/12/2026",
+          "date": "31/12/2026",
           "shows": [
             {
-              "time": "22:16",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/bc804578-c330-483c-8197-292b6a3cd590#theater-init"
+              "time": "16:00",
+              "room": "Sala 5",
+              "url": "https://zumpano.andromeda.18tickets.it/film/81401/1b936803-f022-4d84-bbaf-66259b3ea6e0#theater-init"
             }
           ],
-          "venue": "citrigno"
+          "venue": "andromeda-river"
         },
         {
           "date": "29/12/2026",
@@ -162,27 +151,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "15:50",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "18:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            },
-            {
-              "time": "21:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27577"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "29/12/2026",
@@ -265,17 +233,6 @@
       "synopsis": "AMBIENTATO QUASI DUE DECENNI DOPO CHE PAUL ATREIDES HA PRESO IL CONTROLLO DELL’IMPERO. ORA UN IMPERATORE SPIETATO, PAUL DEVE AFFRONTARE LE CONSEGUENZE DEL SUO REGNO MENTRE VECCHI ALLEATI FANNO RITORNO",
       "shows": [
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "21:30",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99650/11ba3ec0-c0aa-4a71-9a5f-11e266432850#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -348,6 +305,52 @@
     },
     {
       "id": "3",
+      "title": "ROCKY SONO IO",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/100442",
+      "duration": "2h 08m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/100442"
+      },
+      "genres": [
+        "Dramma",
+        "Storia"
+      ],
+      "director": "Peter Farrelly",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Anthony Ippolito, Anna Sophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tr...",
+      "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
+      "synopsis": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+      "shows": [
+        {
+          "date": "31/12/2026",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 3",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100442/328ca588-ea42-4a0a-aeb1-ce0936279ae0#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-29T02:45:04.065479+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/rocky-sono-io/",
+        "rating": 3.5,
+        "reviewCount": 4,
+        "criticsRating": 3.0,
+        "releaseDateIT": "2026-12-31",
+        "checkedAt": "2026-12-29T02:45:04.065865+00:00"
+      },
+      "releaseDateIT": "2026-12-31"
+    },
+    {
+      "id": "4",
       "title": "BENTORNATI AL SUD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/99023",
@@ -369,32 +372,6 @@
       "trailer": "https://www.youtube.com/watch?v=1-Wb7cnJSN8",
       "synopsis": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
       "shows": [
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "20:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/11644c05-b987-43f8-bd49-d0f27d458e1a#theater-init"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/295d7c27-b08d-4b25-bff4-635967686ca0#theater-init"
-            },
-            {
-              "time": "22:15",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/3e6df32d-6260-41c3-8a04-e9b4d483d04d#theater-init"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/99023/f24797e3-5f23-45ed-b05b-fbfd3e10fe89#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "29/12/2026",
           "shows": [
@@ -478,20 +455,15 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "28/12/2026",
+          "date": "31/12/2026",
           "shows": [
             {
-              "time": "19:30",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/a39ae3ba-58d3-4223-a161-424ff408a82c#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 1",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121246/646de46c-6e85-417d-b3e7-da58bff37b2e#theater-init"
+              "time": "16:15",
+              "room": "Sala 2",
+              "url": "https://zumpano.andromeda.18tickets.it/film/99023/d3e57373-af0a-4536-bac6-d0e67787d8cb#theater-init"
             }
           ],
-          "venue": "citrigno"
+          "venue": "andromeda-river"
         },
         {
           "date": "29/12/2026",
@@ -526,22 +498,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "20:00",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121246/7eea7602-8e1b-462b-914c-e5ad5ba8a418#theater-init"
-            },
-            {
-              "time": "22:00",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121246/77785b2b-9181-4bb0-b29b-cabe1dd3eabb#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -572,32 +528,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "29/12/2026",
@@ -663,7 +593,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "4",
+      "id": "5",
       "title": "JUMANJI: OPEN WORLD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/100772",
@@ -685,17 +615,6 @@
       "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c",
       "synopsis": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE.",
       "shows": [
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://zumpano.andromeda.18tickets.it/film/100772/7a9dc221-af6a-47f9-b6bf-4238dbfaa69d#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
         {
           "date": "29/12/2026",
           "shows": [
@@ -739,6 +658,17 @@
           "venue": "andromeda-river"
         },
         {
+          "date": "31/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 4",
+              "url": "https://zumpano.andromeda.18tickets.it/film/100772/553bab50-b602-46d1-b55c-946626f0f61f#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -775,7 +705,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "5",
+      "id": "6",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/98759",
@@ -816,22 +746,6 @@
             }
           ],
           "venue": "andromeda-river"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "19:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/a86dce07-dab3-4b56-a4fd-b77064dce03f#theater-init"
-            },
-            {
-              "time": "21:45",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/119464/6026ccb9-018a-4c30-b7be-a2013318bea8#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
         },
         {
           "date": "29/12/2026",
@@ -892,7 +806,7 @@
       "releaseDateIT": "2026-12-17"
     },
     {
-      "id": "6",
+      "id": "7",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101102",
@@ -937,17 +851,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "20:10",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/121478/8e58f054-6ac7-4719-862f-0003394a47a8#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -990,22 +893,6 @@
           "venue": "citrigno"
         },
         {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "19:45",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/e1c35d3d-41a4-4fe2-b999-4fd9a73bdc02#theater-init"
-            },
-            {
-              "time": "21:30",
-              "room": "Sala 2",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/121478/dc45e8e9-73b1-4b53-82d6-f630beb4b1ef#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
           "date": "29/12/2026",
           "shows": [
             {
@@ -1036,27 +923,6 @@
             }
           ],
           "venue": "unical"
-        },
-        {
-          "date": "28/12/2026",
-          "shows": [
-            {
-              "time": "18:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "20:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27578"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "29/12/2026",
@@ -1115,13 +981,61 @@
         "checkedAt": "2026-12-28T18:25:25.485219+00:00"
       },
       "releaseDateIT": "2026-12-25"
+    },
+    {
+      "id": "8",
+      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/103214",
+      "duration": "1h 38m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/103214"
+      },
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Fantascienza",
+        "Famiglia"
+      ],
+      "director": "John Rice",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell, Danny Mc ...",
+      "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8",
+      "synopsis": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+      "shows": [
+        {
+          "date": "31/12/2026",
+          "shows": [
+            {
+              "time": "16:15",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/103214/5d508fa9-5f11-49e4-abc2-983b614f405d#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-29T02:45:04.065479+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
+        "rating": 3.0,
+        "reviewCount": 1,
+        "releaseDateIT": "2027-01-01",
+        "checkedAt": "2026-12-29T02:45:04.065865+00:00"
+      },
+      "releaseDateIT": "2027-01-01"
     }
   ],
   "comingSoon": [
     {
       "title": "ROCKY SONO IO",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/100442",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103181/standard_c093ce21-2c78-49c6-a054-16901458bcf5.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/103181",
       "venue": "andromeda-river",
       "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
       "sourceName": "Andromeda River",
@@ -1185,12 +1099,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     }
   ]
 }
