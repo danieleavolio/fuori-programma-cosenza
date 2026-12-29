@@ -107,9 +107,9 @@
     "soon|citrigno|bentornati al sud": "2026-12-20T23:00:48.720Z",
     "soon|cinema-teatro-italia|bentornati al sud": "2026-12-20T23:00:48.720Z",
     "soon|unical|bentornati al sud": "2026-12-20T23:00:48.720Z",
-    "now|unical|bentornati al sud": "2026-12-21T20:52:56.972Z",
-    "now|unical|jumanji open world": "2026-12-21T20:52:56.972Z",
-    "now|unical|salute": "2026-12-21T20:52:56.972Z",
+    "now|unical|bentornati al sud": "2026-12-29T02:46:29.807Z",
+    "now|unical|jumanji open world": "2026-12-29T02:46:29.807Z",
+    "now|unical|salute": "2026-12-29T02:46:29.807Z",
     "soon|andromeda-river|jumanji open world": "2026-12-21T20:52:56.972Z",
     "soon|citrigno|jumanji open world": "2026-12-21T20:52:56.972Z",
     "soon|citrigno|salute": "2026-12-21T20:52:56.972Z",
@@ -125,7 +125,9 @@
     "now|garden|salute": "2026-12-22T21:24:31.787Z",
     "now|andromeda-river|jumanji open world": "2026-12-24T03:37:59.949Z",
     "soon|andromeda-river|scherzetto": "2026-12-24T21:00:05.242Z",
-    "soon|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-28T18:26:22.346Z"
+    "soon|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-28T18:26:22.346Z",
+    "now|andromeda-river|rocky sono io": "2026-12-29T02:46:29.807Z",
+    "now|andromeda-river|angry birds 3 terremoto in famiglia": "2026-12-29T02:46:29.807Z"
   },
   "pending": [],
   "events": [
@@ -792,6 +794,47 @@
       "key": "soon|andromeda-river|angry birds 3 terremoto in famiglia",
       "since": "2026-12-28T18:26:22.346Z",
       "at": "2026-12-28T18:26:22.351Z"
+    },
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Rocky Sono Io",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100442/standard_6f4047f7-7c50-465d-aaf2-2630cec37f92.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/rocky-sono-io-2026",
+      "detail": {
+        "from": "2026-12-31",
+        "days": 1,
+        "genres": [
+          "Dramma",
+          "Storia"
+        ],
+        "duration": "2h 08m"
+      },
+      "key": "now|andromeda-river|rocky sono io",
+      "since": "2026-12-29T02:46:29.807Z",
+      "at": "2026-12-29T02:46:29.812Z"
+    },
+    {
+      "type": "now",
+      "venue": "andromeda-river",
+      "title": "Angry Birds 3 - Terremoto in Famiglia.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/film/angry-birds-3-terremoto-in-famiglia-2026",
+      "detail": {
+        "from": "2026-12-31",
+        "days": 1,
+        "genres": [
+          "Animazione",
+          "Avventura",
+          "Commedia",
+          "Fantascienza",
+          "Famiglia"
+        ],
+        "duration": "1h 38m"
+      },
+      "key": "now|andromeda-river|angry birds 3 terremoto in famiglia",
+      "since": "2026-12-29T02:46:29.807Z",
+      "at": "2026-12-29T02:46:29.812Z"
     }
   ]
 }
