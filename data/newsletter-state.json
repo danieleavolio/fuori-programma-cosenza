@@ -92,9 +92,9 @@
     "last|garden|se domani non torno|2026-12-15": "2026-12-15T17:08:48.410Z",
     "soon|andromeda-river|werwulf": "2026-12-30T01:06:50.266Z",
     "soon|andromeda-river|salute": "2026-12-23T15:36:47.077Z",
-    "soon|andromeda-river|rocky sono io": "2026-12-23T15:36:47.077Z",
-    "soon|andromeda-river|cambiare l acqua ai fiori": "2026-12-23T15:36:47.077Z",
-    "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-23T15:36:47.077Z",
+    "soon|andromeda-river|rocky sono io": "2026-12-30T18:57:44.869Z",
+    "soon|andromeda-river|cambiare l acqua ai fiori": "2026-12-30T18:57:44.869Z",
+    "soon|andromeda-river|o sang il miracolo di san gennaro": "2026-12-30T18:57:44.869Z",
     "soon|garden|bent": "2026-12-16T20:42:39.490Z",
     "soon|garden|gioia": "2026-12-23T21:01:39.535Z",
     "soon|garden|salute": "2026-12-17T03:28:02.005Z",
@@ -142,7 +142,8 @@
     "now|garden|nella gioia e nel dolore": "2026-12-30T01:06:50.266Z",
     "now|garden|angry birds 3 terremoto in famiglia": "2026-12-30T01:06:50.266Z",
     "soon|andromeda-river|vietato ai minorati": "2026-12-30T01:06:50.266Z",
-    "soon|andromeda-river|asterix e il regno di nubia": "2026-12-30T01:06:50.266Z"
+    "soon|andromeda-river|asterix e il regno di nubia": "2026-12-30T01:06:50.266Z",
+    "soon|andromeda-river|the debut la grande occasione": "2026-12-30T18:57:44.869Z"
   },
   "pending": [],
   "events": [
@@ -1105,6 +1106,20 @@
       "key": "soon|andromeda-river|asterix e il regno di nubia",
       "since": "2026-12-30T01:06:50.266Z",
       "at": "2026-12-30T01:06:50.271Z"
+    },
+    {
+      "type": "soon",
+      "venue": "andromeda-river",
+      "title": "The Debut - La Grande Occasione",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/104699/standard_fd6930cc-a207-4602-bb06-098b7b05b8e9.jpg",
+      "url": "https://fuoriprogramma.dpdns.org/prossimamente",
+      "detail": {
+        "localDate": "2027-01-01",
+        "releaseDateIT": ""
+      },
+      "key": "soon|andromeda-river|the debut la grande occasione",
+      "since": "2026-12-30T18:57:44.869Z",
+      "at": "2026-12-30T18:57:44.874Z"
     }
   ]
 }
