@@ -63,11 +63,12 @@
     "venues": [
       "andromeda-river",
       "cinema-teatro-italia",
+      "garden",
       "unical"
     ],
     "firstSeenAt": "2026-12-29T02:45:13.956Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "a497b5d00eac431c"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "d4d54902f3986a36"
   },
   "avengers-doomsday-1": {
     "id": "1",
@@ -106,8 +107,8 @@
       "garden"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "3aa8d28ba334cbd0",
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "ec368148bb1cc1f5",
     "duration": "2h 40m"
   },
   "balcanica-15": {
@@ -168,7 +169,7 @@
     "hash": "ff4478654aa1b5f8"
   },
   "bentornati-al-sud-2026": {
-    "id": "5",
+    "id": "4",
     "title": "Bentornati al Sud",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
@@ -187,8 +188,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-08T22:58:43.154Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "b6c499f843d21cb0"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "a83ef6f9a2dd3e77"
   },
   "buddy-2026": {
     "id": "10",
@@ -431,8 +432,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-11-05T10:37:14.000Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "afda1d5a6ecc7b92",
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "a07dafdaf018b323",
     "duration": "2h 20m"
   },
   "dune-parte-tre-anteprima-17": {
@@ -1221,7 +1222,7 @@
     "hash": "ad5dbd9aa27ef95e"
   },
   "jumanji-open-world-2026": {
-    "id": "4",
+    "id": "5",
     "title": "Jumanji: Open World",
     "year": "2026",
     "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
@@ -1240,8 +1241,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-21T20:42:48.599Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "b7ad56cdbab97203"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "fdc384755a2c3113"
   },
   "ken-il-guerriero-il-film-40-anniversario-1986": {
     "id": "7",
@@ -1554,11 +1555,12 @@
     "lastDate": "2027-01-06",
     "venues": [
       "andromeda-river",
-      "cinema-teatro-italia"
+      "cinema-teatro-italia",
+      "garden"
     ],
     "firstSeenAt": "2026-12-12T04:57:57.255Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "7f966ed2ef32b0f0"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "6b72a38e5290ce72"
   },
   "novembre-1963-l-assassinio-di-j-f-kennedy-2026": {
     "id": "19",
@@ -1661,11 +1663,12 @@
     "lastDate": "2027-01-06",
     "venues": [
       "andromeda-river",
-      "cinema-teatro-italia"
+      "cinema-teatro-italia",
+      "garden"
     ],
     "firstSeenAt": "2026-12-29T02:45:13.956Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "9bcb8caa77314f51"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "5eaa496ced87f972"
   },
   "salute-2026": {
     "id": "7",
@@ -1687,8 +1690,8 @@
       "unical"
     ],
     "firstSeenAt": "2026-12-21T20:42:48.599Z",
-    "changedAt": "2026-12-29T19:32:08.704Z",
-    "hash": "4406961d9ef15256"
+    "changedAt": "2026-12-30T01:06:22.756Z",
+    "hash": "5205f6c6d48a05bd"
   },
   "scrooge-e-gli-spiriti-del-natale-13": {
     "id": "13",
