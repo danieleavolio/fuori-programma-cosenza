@@ -3,15 +3,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-      "rating": 2.75,
-      "ratingCount": 41,
+      "rating": 2.7,
+      "ratingCount": 44,
       "reviewCount": 13,
       "criticsRating": 2.42,
-      "audienceRating": 3.34,
+      "audienceRating": 3.18,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -457,7 +457,7 @@
       "releaseDateIT": "2026-12-25",
       "checkedAt": "2026-12-19T03:29:47.984851+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
@@ -514,15 +514,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
-      "rating": 2.5,
-      "ratingCount": 50,
+      "rating": 2.49,
+      "ratingCount": 51,
       "reviewCount": 18,
       "criticsRating": 2.15,
-      "audienceRating": 3.36,
+      "audienceRating": 3.33,
       "releaseDateIT": "2026-12-17",
-      "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "idiavolithedevils:1971": {
     "data": {},
@@ -532,27 +532,28 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/jumanji-open-world/",
-      "rating": 2.57,
-      "reviewCount": 4,
-      "criticsRating": 2.63,
+      "rating": 2.5,
+      "ratingCount": 6,
+      "reviewCount": 5,
+      "criticsRating": 2.5,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "salute:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/salute/",
-      "rating": 3.18,
-      "ratingCount": 19,
-      "reviewCount": 9,
-      "criticsRating": 2.75,
-      "audienceRating": 3.8,
+      "rating": 3.28,
+      "ratingCount": 24,
+      "reviewCount": 10,
+      "criticsRating": 2.78,
+      "audienceRating": 4.07,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "jumanjiopenword:2026": {
     "data": {},
@@ -585,15 +586,16 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/werwulf/",
-      "rating": 5.0,
-      "reviewCount": 3,
+      "rating": 4.25,
+      "reviewCount": 4,
+      "criticsRating": 3.5,
       "releaseDateIT": "2027-01-01",
-      "checkedAt": "2026-12-29T19:31:40.965879+00:00"
+      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
     },
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   },
   "vietatoaiminorati:2026": {
     "data": {},
-    "retryAt": "2026-12-30T19:31:40.965879+00:00"
+    "retryAt": "2027-01-01T00:49:28.410714+00:00"
   }
 }
