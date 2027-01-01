@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:23:10.025586+00:00",
+  "updatedAt": "2027-01-01T01:06:50.542294+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -96,17 +96,6 @@
               "time": "17:00",
               "room": "Sala 3",
               "url": "https://zumpano.andromeda.18tickets.it/film/81401/c757a9a5-874f-4960-819b-1df9be14e4b2#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "31/12/2026",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 5",
-              "url": "https://zumpano.andromeda.andromedacinema.it/film/81401/1b936803-f022-4d84-bbaf-66259b3ea6e0#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -209,6 +198,17 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -216,13 +216,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-        "rating": 2.7,
-        "ratingCount": 44,
+        "rating": 2.69,
+        "ratingCount": 45,
         "reviewCount": 13,
         "criticsRating": 2.42,
-        "audienceRating": 3.18,
+        "audienceRating": 3.14,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -443,6 +443,22 @@
         },
         {
           "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "19:45",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635"
+            },
+            {
+              "time": "22:10",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
           "shows": [
             {
               "time": "19:45",
@@ -706,6 +722,17 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -898,7 +925,7 @@
         "reviewCount": 5,
         "criticsRating": 2.5,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -1086,6 +1113,22 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "18:45",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634"
+            },
+            {
+              "time": "21:15",
+              "room": "Sala A",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -1099,7 +1142,7 @@
         "criticsRating": 2.15,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -1638,7 +1681,7 @@
         "reviewCount": 4,
         "criticsRating": 3.5,
         "releaseDateIT": "2027-01-01",
-        "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
       },
       "releaseDateIT": "2027-01-01"
     },
@@ -1917,6 +1960,17 @@
             }
           ],
           "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "18:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27633"
+            }
+          ],
+          "venue": "garden"
         }
       ],
       "announcedDates": [],
@@ -1930,7 +1984,7 @@
         "criticsRating": 2.78,
         "audienceRating": 4.07,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -2091,15 +2145,6 @@
   ],
   "comingSoon": [
     {
-      "title": "THE DEBUT - LA GRANDE OCCASIONE",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/104699/standard_fd6930cc-a207-4602-bb06-098b7b05b8e9.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/104699",
-      "venue": "andromeda-river",
-      "source": "https://zumpano.andromeda.18tickets.it/coming_soon",
-      "sourceName": "Andromeda River",
-      "localDate": "2027-01-01"
-    },
-    {
       "title": "CAMBIARE L'ACQUA AI FIORI",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101135/standard_330b334b-7da5-46ba-9e4c-e7c63c7575eb.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101135",
@@ -2181,12 +2226,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "31/12/2026",
-      "title": "AVENGERS: DOOMSDAY"
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",

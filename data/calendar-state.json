@@ -38,19 +38,6 @@
     "sequence": 4,
     "modified": "20261231T192310Z"
   },
-  "2a2c699a920a2f69cb356062d0f0e232@fuori-programma-cosenza": {
-    "title": "AVENGERS: DOOMSDAY",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-31T16:00:00",
-    "room": "Sala 5",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 160,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/81401/1b936803-f022-4d84-bbaf-66259b3ea6e0#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 3,
-    "modified": "20261231T115043Z"
-  },
   "c03a4bad2630977f6d3cc303c04372fe@fuori-programma-cosenza": {
     "title": "AVENGERS: DOOMSDAY",
     "venueId": "citrigno",
@@ -167,6 +154,19 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261231T004941Z"
+  },
+  "30baaf4185b37cc3a810a98d8d4c53da@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T16:00:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 160,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
   },
   "6029712006d38564878c04604b1c27a8@fuori-programma-cosenza": {
     "title": "ROCKY SONO IO",
@@ -506,6 +506,32 @@
     "sequence": 0,
     "modified": "20261231T004941Z"
   },
+  "47ceb9411d9891bfbffb50f76f2b4089@fuori-programma-cosenza": {
+    "title": "ROCKY SONO IO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T19:45:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 128,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
+  },
+  "c7cb24cb76a6f03825193b6484427237@fuori-programma-cosenza": {
+    "title": "ROCKY SONO IO",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T22:10:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 128,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
+  },
   "7caf9f9103c34e2391a9c9d16dc51b82@fuori-programma-cosenza": {
     "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
     "venueId": "andromeda-river",
@@ -752,6 +778,19 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261231T004941Z"
+  },
+  "61d0dfc54465df47f20b67321904ba35@fuori-programma-cosenza": {
+    "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T16:00:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 98,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
   },
   "217e5201fb5d83fb2a93aaf0bea2611a@fuori-programma-cosenza": {
     "title": "JUMANJI: OPEN WORLD",
@@ -1207,6 +1246,32 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261231T004941Z"
+  },
+  "c54300c0898d969beebfc3178d3ee8f8@fuori-programma-cosenza": {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T18:45:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 136,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
+  },
+  "1d8a09c1c4105c87e398381cb8c68a9d@fuori-programma-cosenza": {
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T21:15:00",
+    "room": "Sala A",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 136,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
   },
   "cac73accdef254547dc653c304c1cf40@fuori-programma-cosenza": {
     "title": "BENTORNATI AL SUD",
@@ -2443,6 +2508,19 @@
     "sequence": 0,
     "modified": "20261231T004941Z"
   },
+  "27a48a0dfb74721a4be404bb493ba774@fuori-programma-cosenza": {
+    "title": "SALUTE!",
+    "venueId": "garden",
+    "venue": "Garden",
+    "start": "2027-01-05T18:00:00",
+    "room": "Sala B",
+    "location": "Via Torino 8/20, Rende (CS)",
+    "minutes": 96,
+    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27633",
+    "status": "CONFIRMED",
+    "sequence": 0,
+    "modified": "20270101T010709Z"
+  },
   "f62002fa3b7f9b730ae57b1194002ee2@fuori-programma-cosenza": {
     "title": "VIETATO AI MINORATI",
     "venueId": "citrigno",
@@ -2702,6 +2780,19 @@
     "status": "CONFIRMED",
     "sequence": 0,
     "modified": "20261229T193206Z"
+  },
+  "2a2c699a920a2f69cb356062d0f0e232@fuori-programma-cosenza": {
+    "title": "AVENGERS: DOOMSDAY",
+    "venueId": "andromeda-river",
+    "venue": "Andromeda River",
+    "start": "2026-12-31T16:00:00",
+    "room": "Sala 5",
+    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
+    "minutes": 160,
+    "url": "https://zumpano.andromeda.andromedacinema.it/film/81401/1b936803-f022-4d84-bbaf-66259b3ea6e0#theater-init",
+    "status": "CONFIRMED",
+    "sequence": 3,
+    "modified": "20261231T115043Z"
   },
   "7a7217bcbc0b8a1174dddc6237588b95@fuori-programma-cosenza": {
     "title": "ROCKY SONO IO",
@@ -17926,71 +18017,6 @@
     "sequence": 3,
     "modified": "20261202T182848Z"
   },
-  "c8a11cbed064b6c19880d943748ae938@fuori-programma-cosenza": {
-    "title": "TI PRESENTO I FOTTER",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T22:15:00",
-    "room": "Sala 4",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 106,
-    "url": "https://zumpano.andromeda.18tickets.it/film/93844/10d32a68-59c3-4b6a-8061-f55f6961cb6c#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261127T051642Z"
-  },
-  "99011d57023fb14dc368c383a03d7e33@fuori-programma-cosenza": {
-    "title": "IL FUOCO CHE TI PORTI DENTRO",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-01T21:15:00",
-    "room": "Sala 2",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 103,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/112204/59eefce8-c247-4129-a243-723ea8c1302f#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261130T204533Z"
-  },
-  "c41f0f79a2f615ba29ab53ab18b9b3a3@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T22:20:00",
-    "room": "Sala 2",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 91,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/93908/7e79eed0-e6fd-445c-a528-a9a2386a15b4#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261201T133644Z"
-  },
-  "f0ac0ca01836093a001683938726939e@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-01T20:30:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 91,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/113986/ab957348-51e0-449f-81db-9132109d78e5#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261129T222735Z"
-  },
-  "6d3b3827f4989ba982fad06544d02203@fuori-programma-cosenza": {
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-01T22:15:00",
-    "room": "Sala B",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 91,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27186",
-    "status": "CONFIRMED",
-    "sequence": 1,
-    "modified": "20261129T010018Z"
-  },
   "bbed6eef332059ad69f7ff4fa1475202@fuori-programma-cosenza": {
     "title": "LA NOTTE DELLE FRAGOLE",
     "venueId": "garden",
@@ -18004,45 +18030,6 @@
     "sequence": 2,
     "modified": "20261202T133104Z"
   },
-  "d6776b32c34a1352bb60f0d9f40c3da7@fuori-programma-cosenza": {
-    "title": "LORENZO - L'INCREDIBILE AVVENTURA DI JOVANOTTI",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-01T21:30:00",
-    "room": "Sala 2",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 84,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/114118/85d65c64-cc6b-47d4-9948-94e046d5bbfa#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261124T043527Z"
-  },
-  "53289780fe0aec18f24935d79391c111@fuori-programma-cosenza": {
-    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T21:15:00",
-    "room": "Sala 1",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 188,
-    "url": "https://zumpano.andromeda.18tickets.it/film/92557/ca30b2f3-2ffd-425c-bbdd-db8f0b3ed9c4#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 4,
-    "modified": "20261201T120354Z"
-  },
-  "8e792830bc33fabc770e2f24071daa42@fuori-programma-cosenza": {
-    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-    "venueId": "unical",
-    "venue": "Unical Cinema",
-    "start": "2026-12-01T20:30:00",
-    "room": "Sala 1",
-    "location": "Piazza Vermicelli, Campus Universitario, Arcavacata di Rende (CS)",
-    "minutes": 188,
-    "url": "https://unical.cosenzacinema.18tickets.it/film/111610/0c4ca2c7-604f-4a61-897d-750de84bfd81#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261124T043527Z"
-  },
   "c9805187ae2399144497973e270fb9ac@fuori-programma-cosenza": {
     "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
     "venueId": "unical",
@@ -18055,71 +18042,6 @@
     "status": "CANCELLED",
     "sequence": 1,
     "modified": "20261202T133104Z"
-  },
-  "1437d755750522371cdf0295e7722e95@fuori-programma-cosenza": {
-    "title": "HUNGER GAMES L'ALBA SULLA MIETITURA",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-01T21:15:00",
-    "room": "Sala A",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 188,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27133",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261127T023711Z"
-  },
-  "823c9bde9f0389d6a7eca9fa81f1be8d@fuori-programma-cosenza": {
-    "title": "KEN IL GUERRIERO - IL FILM (40°ANNIVERSARIO)",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T22:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 110,
-    "url": "https://zumpano.andromeda.18tickets.it/film/97472/04821aed-aeb6-4bd1-94dc-eb0b560bba93#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261130T204533Z"
-  },
-  "58aafa438f2418d87a9a80893a99f873@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T21:45:00",
-    "room": "Sala 5",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 118,
-    "url": "https://zumpano.andromeda.andromedacinema.it/film/88595/06dccc7a-bb3f-442c-bbda-0705a8fc0969#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 2,
-    "modified": "20261201T133644Z"
-  },
-  "d39281bdca609423b369d62efe3b49ce@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "citrigno",
-    "venue": "Citrigno",
-    "start": "2026-12-01T22:15:00",
-    "room": "Sala 1",
-    "location": "Via Adige 13, Cosenza (CS)",
-    "minutes": 118,
-    "url": "https://citrigno.cosenzacinema.18tickets.it/film/109894/e0ef9811-c542-419c-9adb-65ba1047f306#theater-init",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261129T222735Z"
-  },
-  "9d38fa22a3225470e4b7b6d2a328f0b3@fuori-programma-cosenza": {
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "venueId": "garden",
-    "venue": "Garden",
-    "start": "2026-12-01T22:00:00",
-    "room": "Sala Garden",
-    "location": "Via Torino 8/20, Rende (CS)",
-    "minutes": 118,
-    "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27106",
-    "status": "CONFIRMED",
-    "sequence": 0,
-    "modified": "20261127T023711Z"
   },
   "07bf5a3809e14b48d1f0d5260f854da4@fuori-programma-cosenza": {
     "title": "LOOK BACK",
@@ -18146,19 +18068,6 @@
     "status": "CANCELLED",
     "sequence": 1,
     "modified": "20261202T133104Z"
-  },
-  "d64b0745e1d0d69573a212d7adfdb91f@fuori-programma-cosenza": {
-    "title": "KEN IL GUERRIERO - IL FILM (40° ANNIVERSARIO) V.O.",
-    "venueId": "andromeda-river",
-    "venue": "Andromeda River",
-    "start": "2026-12-01T22:00:00",
-    "room": "Sala 3",
-    "location": "c/o River Village, Via Beato Francesco Marino 47, Zumpano (CS)",
-    "minutes": 110,
-    "url": "https://zumpano.andromeda.18tickets.it/film/96449/11ac4c87-44a7-4f41-87b2-df5e65fe1e87#theater-init",
-    "status": "CANCELLED",
-    "sequence": 1,
-    "modified": "20261130T204533Z"
   },
   "26c67517ce7345fe5884a21edeb8aff9@fuori-programma-cosenza": {
     "title": "KEN IL GUERRIERO - IL FILM (40° ANNIVERSARIO) V.O.",

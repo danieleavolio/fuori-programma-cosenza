@@ -3,15 +3,15 @@
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/avengers-doomsday/",
-      "rating": 2.7,
-      "ratingCount": 44,
+      "rating": 2.69,
+      "ratingCount": 45,
       "reviewCount": 13,
       "criticsRating": 2.42,
-      "audienceRating": 3.18,
+      "audienceRating": 3.14,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -457,7 +457,7 @@
       "releaseDateIT": "2026-12-25",
       "checkedAt": "2026-12-19T03:29:47.984851+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
@@ -520,9 +520,9 @@
       "criticsRating": 2.15,
       "audienceRating": 3.33,
       "releaseDateIT": "2026-12-17",
-      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "idiavolithedevils:1971": {
     "data": {},
@@ -537,9 +537,9 @@
       "reviewCount": 5,
       "criticsRating": 2.5,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "salute:2026": {
     "data": {
@@ -551,9 +551,9 @@
       "criticsRating": 2.78,
       "audienceRating": 4.07,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "jumanjiopenword:2026": {
     "data": {},
@@ -590,12 +590,12 @@
       "reviewCount": 4,
       "criticsRating": 3.5,
       "releaseDateIT": "2027-01-01",
-      "checkedAt": "2026-12-31T00:49:28.410714+00:00"
+      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
     },
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   },
   "vietatoaiminorati:2026": {
     "data": {},
-    "retryAt": "2027-01-01T00:49:28.410714+00:00"
+    "retryAt": "2027-01-02T01:06:50.542593+00:00"
   }
 }
