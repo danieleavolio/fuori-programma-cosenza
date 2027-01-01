@@ -149,43 +149,6 @@
   "events": [
     {
       "type": "now",
-      "venue": "garden",
-      "title": "Scrooge e gli Spiriti del Natale",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/88595/standard_572dcf22-2bf3-4bd1-b76b-d2b5d3a463ce.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/scrooge-e-gli-spiriti-del-natale-2026",
-      "detail": {
-        "from": "2026-12-11",
-        "days": 4,
-        "genres": [
-          "Commedia",
-          "Fantasy"
-        ],
-        "duration": "1h 58m"
-      },
-      "key": "now|garden|scrooge e gli spiriti del natale",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "now",
-      "venue": "garden",
-      "title": "Dune - Parte Tre",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/76088/standard_d58b5478-7d8e-46e8-9516-36d73e568bed.png",
-      "url": "https://fuoriprogramma.dpdns.org/film/dune-parte-tre-2026",
-      "detail": {
-        "from": "2026-12-11",
-        "days": 5,
-        "genres": [
-          "Fantascienza"
-        ],
-        "duration": "2h 20m"
-      },
-      "key": "now|garden|dune parte tre",
-      "since": "2026-12-11T09:59:28.919Z",
-      "at": "2026-12-11T09:59:28.926Z"
-    },
-    {
-      "type": "now",
       "venue": "andromeda-river",
       "title": "Nella Gioia e nel Dolore",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
