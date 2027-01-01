@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:56:28.212017+00:00",
+  "updatedAt": "2027-01-01T12:03:29.640207+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -2229,12 +2229,12 @@
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-cinema-italia-tieri/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "announced-failed",
       "venue": "unical",
-      "message": "Nessuna data annunciata valida trovata su https://cosenzacinema.it/programmazione-sale-unical/"
+      "message": "Remote end closed connection without response"
     },
     {
       "type": "coming-soon-failed",
