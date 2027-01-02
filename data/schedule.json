@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:27:31.827662+00:00",
+  "updatedAt": "2027-01-02T15:00:38.853077+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -408,222 +408,6 @@
     },
     {
       "id": "3",
-      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/103214",
-      "duration": "1h 38m",
-      "tags": [],
-      "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/103214",
-        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632",
-        "unical": "https://unical.cosenzacinema.18tickets.it/film/122632",
-        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-      },
-      "genres": [
-        "Animazione",
-        "Avventura",
-        "Commedia",
-        "Fantascienza",
-        "Famiglia"
-      ],
-      "director": "John Rice",
-      "year": "2026",
-      "language": "Italiano",
-      "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell, Danny Mc ...",
-      "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8",
-      "synopsis": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
-      "shows": [
-        {
-          "date": "02/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/103214/d35295de-d0a9-4875-9f1f-9351acd59225#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "03/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala 1",
-              "url": "https://zumpano.andromeda.18tickets.it/film/103214/a96f9679-b682-4d20-b4c4-0965369ea308#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
-          "date": "02/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/a1528b2b-81e4-45a2-ba43-fbaef489a310#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "03/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/42b6dfa9-80d0-482c-a3a9-f69a0f2d40e7#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "04/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/c40bfc59-2cbe-4b73-914f-0ae5b0f0a6ca#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "05/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/696b51f5-142e-489f-a802-e37539174f56#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "06/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/59025671-0da1-4c0f-97cd-7972bee7c84f#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "02/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/7f137b2c-7b74-4130-9f63-6298073dff8e#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "03/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/fa79df67-2c01-4b6e-8742-facd95964f01#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "04/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/64adde72-229d-45fa-96f0-cac71c1773db#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "05/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/44025351-a3ae-40cf-bf3e-c42232f2c408#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "06/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/60c84b9f-9d46-4159-81cc-5a82aa41cb03#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "02/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "03/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "04/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
-          "date": "05/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-            }
-          ],
-          "venue": "garden"
-        }
-      ],
-      "announcedDates": [],
-      "firstSeenAt": "2026-12-29T02:45:04.065479+00:00",
-      "external": {
-        "source": "MYmovies",
-        "url": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
-        "rating": 3.0,
-        "reviewCount": 2,
-        "releaseDateIT": "2027-01-01",
-        "checkedAt": "2027-01-02T04:27:31.828087+00:00"
-      },
-      "releaseDateIT": "2027-01-01"
-    },
-    {
-      "id": "4",
       "title": "JUMANJI: OPEN WORLD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/100772/standard_3dbbf4de-d02d-4c8d-8da4-da7b8a535507.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/100772",
@@ -773,7 +557,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "5",
+      "id": "4",
       "title": "NELLA GIOIA E NEL DOLORE",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/98759",
@@ -952,7 +736,7 @@
       "releaseDateIT": "2026-12-17"
     },
     {
-      "id": "6",
+      "id": "5",
       "title": "BENTORNATI AL SUD",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/99023/standard_06a91471-e988-4797-a76d-ffb20024fe80.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/99023",
@@ -1245,7 +1029,7 @@
       "releaseDateIT": "2026-12-25"
     },
     {
-      "id": "7",
+      "id": "6",
       "title": "WERWULF",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101069/standard_4bdb5769-e69d-487d-add9-5bf38f9d8ca2.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101069",
@@ -1466,7 +1250,7 @@
       "releaseDateIT": "2027-01-01"
     },
     {
-      "id": "8",
+      "id": "7",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
       "url": "https://zumpano.andromeda.18tickets.it/film/101102",
@@ -1713,6 +1497,211 @@
         "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2026-12-25"
+    },
+    {
+      "id": "8",
+      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA.",
+      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/103214/standard_78c06674-970a-460e-b4f6-dc1f1562ee24.jpg",
+      "url": "https://zumpano.andromeda.18tickets.it/film/103214",
+      "duration": "1h 38m",
+      "tags": [],
+      "venueUrls": {
+        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/103214",
+        "cinema-teatro-italia": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632",
+        "unical": "https://unical.cosenzacinema.18tickets.it/film/122632",
+        "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+      },
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Fantascienza",
+        "Famiglia"
+      ],
+      "director": "John Rice",
+      "year": "2026",
+      "language": "Italiano",
+      "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell, Danny Mc ...",
+      "trailer": "https://www.youtube.com/watch?v=qxgWThuCrU8",
+      "synopsis": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+      "shows": [
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala 1",
+              "url": "https://zumpano.andromeda.18tickets.it/film/103214/a96f9679-b682-4d20-b4c4-0965369ea308#theater-init"
+            }
+          ],
+          "venue": "andromeda-river"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/a1528b2b-81e4-45a2-ba43-fbaef489a310#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/42b6dfa9-80d0-482c-a3a9-f69a0f2d40e7#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/c40bfc59-2cbe-4b73-914f-0ae5b0f0a6ca#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/696b51f5-142e-489f-a802-e37539174f56#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "",
+              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122632/59025671-0da1-4c0f-97cd-7972bee7c84f#theater-init"
+            }
+          ],
+          "venue": "cinema-teatro-italia"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/7f137b2c-7b74-4130-9f63-6298073dff8e#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/fa79df67-2c01-4b6e-8742-facd95964f01#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/64adde72-229d-45fa-96f0-cac71c1773db#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/44025351-a3ae-40cf-bf3e-c42232f2c408#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "06/01/2027",
+          "shows": [
+            {
+              "time": "16:30",
+              "room": "Sala 1",
+              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/60c84b9f-9d46-4159-81cc-5a82aa41cb03#theater-init"
+            }
+          ],
+          "venue": "unical"
+        },
+        {
+          "date": "02/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "03/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "04/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+            }
+          ],
+          "venue": "garden"
+        },
+        {
+          "date": "05/01/2027",
+          "shows": [
+            {
+              "time": "16:00",
+              "room": "Sala B",
+              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
+            }
+          ],
+          "venue": "garden"
+        }
+      ],
+      "announcedDates": [],
+      "firstSeenAt": "2026-12-29T02:45:04.065479+00:00",
+      "external": {
+        "source": "MYmovies",
+        "url": "https://www.mymovies.it/film/2026/angry-birds-3-terremoto-in-famiglia/",
+        "rating": 3.0,
+        "reviewCount": 2,
+        "releaseDateIT": "2027-01-01",
+        "checkedAt": "2027-01-02T04:27:31.828087+00:00"
+      },
+      "releaseDateIT": "2027-01-01"
     },
     {
       "id": "9",
