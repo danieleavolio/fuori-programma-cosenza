@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:56:14.554713+00:00",
+  "updatedAt": "2027-01-02T03:38:15.027447+00:00",
   "venues": [
     {
       "id": "andromeda-river",
@@ -90,17 +90,6 @@
           "venue": "andromeda-river"
         },
         {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "17:00",
-              "room": "Sala 3",
-              "url": "https://zumpano.andromeda.18tickets.it/film/81401/62d6575f-d922-4a46-bc8c-80ac5cee860a#theater-init"
-            }
-          ],
-          "venue": "andromeda-river"
-        },
-        {
           "date": "02/01/2027",
           "shows": [
             {
@@ -143,28 +132,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "21:45",
-              "room": "Sala 2",
-              "url": "https://citrigno.cosenzacinema.18tickets.it/film/98245/ecc2a35b-037e-46da-b23c-0ff3bb48ee18#theater-init"
-            }
-          ],
-          "venue": "citrigno"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=26452"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "02/01/2027",
@@ -222,7 +189,7 @@
         "criticsRating": 2.42,
         "audienceRating": 3.14,
         "releaseDateIT": "2026-12-16",
-        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+        "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2026-12-16"
     },
@@ -360,38 +327,6 @@
             }
           ],
           "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "20:15",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/9b2b11f7-daf8-4351-838b-06bcfc9f05eb#theater-init"
-            },
-            {
-              "time": "22:30",
-              "room": "",
-              "url": "https://cinemateatroitalia.cosenzacinema.18tickets.it/film/122665/9ff5a647-bb62-418f-8253-a04aedb2caf9#theater-init"
-            }
-          ],
-          "venue": "cinema-teatro-italia"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "19:45",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635"
-            },
-            {
-              "time": "22:10",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27635"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "02/01/2027",
@@ -631,28 +566,6 @@
           "venue": "unical"
         },
         {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "16:30",
-              "room": "Sala 1",
-              "url": "https://unical.cosenzacinema.18tickets.it/film/122632/30ccf5b4-d72c-4587-9aa8-f33ee663359a#theater-init"
-            }
-          ],
-          "venue": "unical"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27632"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "02/01/2027",
           "shows": [
             {
@@ -855,7 +768,7 @@
         "reviewCount": 5,
         "criticsRating": 2.5,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+        "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -959,22 +872,6 @@
           "venue": "cinema-teatro-italia"
         },
         {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "18:45",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634"
-            },
-            {
-              "time": "21:15",
-              "room": "Sala A",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27634"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "02/01/2027",
           "shows": [
             {
@@ -1045,12 +942,12 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
         "rating": 2.49,
-        "ratingCount": 51,
+        "ratingCount": 53,
         "reviewCount": 18,
         "criticsRating": 2.15,
         "audienceRating": 3.33,
         "releaseDateIT": "2026-12-17",
-        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+        "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2026-12-17"
     },
@@ -1231,32 +1128,6 @@
             }
           ],
           "venue": "citrigno"
-        },
-        {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "16:00",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "18:10",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "20:20",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            },
-            {
-              "time": "22:30",
-              "room": "Sala Garden",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27533"
-            }
-          ],
-          "venue": "garden"
         },
         {
           "date": "02/01/2027",
@@ -1586,10 +1457,11 @@
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/werwulf/",
         "rating": 4.25,
+        "ratingCount": 5,
         "reviewCount": 4,
         "criticsRating": 3.5,
         "releaseDateIT": "2027-01-01",
-        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+        "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2027-01-01"
     },
@@ -1597,11 +1469,11 @@
       "id": "8",
       "title": "SALUTE!",
       "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/101102/standard_2ee2c6c2-6573-40d8-ba2c-a833fa5882bf.jpg",
-      "url": "https://zumpano.andromeda.18tickets.it/film/101102",
+      "url": "https://zumpano.andromeda.andromedacinema.it/film/101102",
       "duration": "1h 36m",
       "tags": [],
       "venueUrls": {
-        "andromeda-river": "https://zumpano.andromeda.18tickets.it/film/101102",
+        "andromeda-river": "https://zumpano.andromeda.andromedacinema.it/film/101102",
         "citrigno": "https://citrigno.cosenzacinema.18tickets.it/film/121478",
         "unical": "https://unical.cosenzacinema.18tickets.it/film/121478",
         "garden": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27633"
@@ -1622,7 +1494,7 @@
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/101102/72790c17-4d75-45f9-86ab-3221a587370f#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/101102/72790c17-4d75-45f9-86ab-3221a587370f#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1633,7 +1505,7 @@
             {
               "time": "21:45",
               "room": "Sala 5",
-              "url": "https://zumpano.andromeda.18tickets.it/film/101102/07bedb78-0480-4ffa-8e10-2789c8b6c354#theater-init"
+              "url": "https://zumpano.andromeda.andromedacinema.it/film/101102/07bedb78-0480-4ffa-8e10-2789c8b6c354#theater-init"
             }
           ],
           "venue": "andromeda-river"
@@ -1783,17 +1655,6 @@
           "venue": "unical"
         },
         {
-          "date": "01/01/2027",
-          "shows": [
-            {
-              "time": "18:00",
-              "room": "Sala B",
-              "url": "https://www.anyticket.it/anyticketprod/Web/SchedaEvento.aspx?partner=GARD&IDSpettacolo=27633"
-            }
-          ],
-          "venue": "garden"
-        },
-        {
           "date": "02/01/2027",
           "shows": [
             {
@@ -1843,13 +1704,13 @@
       "external": {
         "source": "MYmovies",
         "url": "https://www.mymovies.it/film/2026/salute/",
-        "rating": 3.28,
-        "ratingCount": 24,
+        "rating": 3.24,
+        "ratingCount": 27,
         "reviewCount": 10,
         "criticsRating": 2.78,
-        "audienceRating": 4.07,
+        "audienceRating": 3.94,
         "releaseDateIT": "2026-12-25",
-        "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+        "checkedAt": "2027-01-02T03:38:15.027831+00:00"
       },
       "releaseDateIT": "2026-12-25"
     },
@@ -2091,30 +1952,6 @@
     }
   ],
   "warnings": [
-    {
-      "type": "carried-over",
-      "venue": "andromeda-river",
-      "date": "01/01/2027",
-      "title": "AVENGERS: DOOMSDAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "citrigno",
-      "date": "01/01/2027",
-      "title": "AVENGERS: DOOMSDAY"
-    },
-    {
-      "type": "carried-over",
-      "venue": "cinema-teatro-italia",
-      "date": "01/01/2027",
-      "title": "ROCKY SONO IO"
-    },
-    {
-      "type": "carried-over",
-      "venue": "unical",
-      "date": "01/01/2027",
-      "title": "ANGRY BIRDS 3 - TERREMOTO IN FAMIGLIA."
-    },
     {
       "type": "announced-failed",
       "venue": "cinema-teatro-italia",

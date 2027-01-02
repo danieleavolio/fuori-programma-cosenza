@@ -9,9 +9,9 @@
       "criticsRating": 2.42,
       "audienceRating": 3.14,
       "releaseDateIT": "2026-12-16",
-      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+      "checkedAt": "2027-01-02T03:38:15.027831+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "ilgattocolcappello:2026": {
     "data": {
@@ -457,7 +457,7 @@
       "releaseDateIT": "2026-12-25",
       "checkedAt": "2026-12-19T03:29:47.984851+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "minotaurnellabirintodelpotereminotaure:2026": {
     "data": {},
@@ -515,14 +515,14 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
       "rating": 2.49,
-      "ratingCount": 51,
+      "ratingCount": 53,
       "reviewCount": 18,
       "criticsRating": 2.15,
       "audienceRating": 3.33,
       "releaseDateIT": "2026-12-17",
-      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+      "checkedAt": "2027-01-02T03:38:15.027831+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "idiavolithedevils:1971": {
     "data": {},
@@ -537,23 +537,23 @@
       "reviewCount": 5,
       "criticsRating": 2.5,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+      "checkedAt": "2027-01-02T03:38:15.027831+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "salute:2026": {
     "data": {
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/salute/",
-      "rating": 3.28,
-      "ratingCount": 24,
+      "rating": 3.24,
+      "ratingCount": 27,
       "reviewCount": 10,
       "criticsRating": 2.78,
-      "audienceRating": 4.07,
+      "audienceRating": 3.94,
       "releaseDateIT": "2026-12-25",
-      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+      "checkedAt": "2027-01-02T03:38:15.027831+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "jumanjiopenword:2026": {
     "data": {},
@@ -587,15 +587,16 @@
       "source": "MYmovies",
       "url": "https://www.mymovies.it/film/2026/werwulf/",
       "rating": 4.25,
+      "ratingCount": 5,
       "reviewCount": 4,
       "criticsRating": 3.5,
       "releaseDateIT": "2027-01-01",
-      "checkedAt": "2027-01-01T01:06:50.542593+00:00"
+      "checkedAt": "2027-01-02T03:38:15.027831+00:00"
     },
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   },
   "vietatoaiminorati:2026": {
     "data": {},
-    "retryAt": "2027-01-02T01:06:50.542593+00:00"
+    "retryAt": "2027-01-03T03:38:15.027831+00:00"
   }
 }
