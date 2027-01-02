@@ -64,7 +64,7 @@
     "last|unical|detective conan l angelo ribelle dell autostrada|2026-12-12": "2026-12-11T09:59:28.919Z",
     "last|unical|kiki consegne a domicilio|2026-12-12": "2026-12-11T09:59:28.919Z",
     "last|unical|you can see everything|2026-12-15": "2026-12-11T09:59:28.919Z",
-    "now|andromeda-river|nella gioia e nel dolore": "2026-12-26T14:38:43.549Z",
+    "now|andromeda-river|nella gioia e nel dolore": "2027-01-02T15:01:13.034Z",
     "last|andromeda-river|spider man brand new day|2026-12-15": "2026-12-12T04:58:29.796Z",
     "last|andromeda-river|ti presento i fotter|2026-12-15": "2026-12-12T04:58:29.796Z",
     "last|andromeda-river|shrek 25 anniversario|2026-12-15": "2026-12-12T04:58:29.796Z",
@@ -147,24 +147,6 @@
   },
   "pending": [],
   "events": [
-    {
-      "type": "now",
-      "venue": "andromeda-river",
-      "title": "Nella Gioia e nel Dolore",
-      "poster": "https://cdn.18tickets.net/ccroma/uploads/film/playbill/98759/standard_c5441730-3d64-4b3d-83c2-795656a1d330.jpg",
-      "url": "https://fuoriprogramma.dpdns.org/film/nella-gioia-e-nel-dolore-2026",
-      "detail": {
-        "from": "2026-12-17",
-        "days": 2,
-        "genres": [
-          "Dramma"
-        ],
-        "duration": "1h 30m"
-      },
-      "key": "now|andromeda-river|nella gioia e nel dolore",
-      "since": "2026-12-12T04:58:29.796Z",
-      "at": "2026-12-12T04:59:30.754Z"
-    },
     {
       "type": "now",
       "venue": "citrigno",
